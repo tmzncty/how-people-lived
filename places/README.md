@@ -64,6 +64,14 @@ Key lesson: appliance ownership, utility infrastructure and executable consumer 
 
 ## United Kingdom
 
+### Walthamstow workmen's-train commute, 1901–1903
+
+[`united-kingdom/london/walthamstow-workmens-trains-1901-1903.md`](united-kingdom/london/walthamstow-workmens-trains-1901-1903.md)
+
+Reconstructs cheap Great Eastern Railway commuting as a combined fare-and-timetable system: low cash prices could be paired with early departures, restricted ticket validity, crowding and unpaid waiting before work.
+
+Key lesson: transport affordability is not only a fare-to-wage ratio; schedule compatibility and time costs determine whether a nominally cheap service is actually usable.
+
 ### Bolton food shopping and household routine, summer 1939
 
 [`united-kingdom/bolton-food-shopping-1939.md`](united-kingdom/bolton-food-shopping-1939.md)
