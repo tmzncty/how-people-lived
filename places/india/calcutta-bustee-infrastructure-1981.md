@@ -26,7 +26,7 @@ The dates and denominators are not interchangeable. A count of water points in o
 
 ## The Beltolla Road case: infrastructure counted at ground level
 
-Gupta's *Urban Housing in India* reproduces a CMDA inventory for **39/39-B Beltolla Road, Calcutta** as an example of an unimproved bustee. The source records:
+Gupta's *Urban Housing in India* reproduces a CMDA inventory for **39/39-B Beltolla Road, Calcutta** as an example of an unimproved bustee. The inventory is not dated in the reproduced passage; the explicitly dated 1981 household scene below is Darapara, not Beltolla. The source records:
 
 | Item | Recorded value |
 |---|---:|
@@ -40,7 +40,7 @@ Gupta's *Urban Housing in India* reproduces a CMDA inventory for **39/39-B Belto
 | primary schools | **1** |
 | water points | **10** |
 
-Source: Devendra B. Gupta, *Urban Housing in India*, World Bank Staff Working Paper No. 730 (1985), section “Bustees of Calcutta,” reproducing CMDA material: <https://documents1.worldbank.org/curated/en/116811468774964940/pdf/multi0page.pdf>.
+Source: Devendra B. Gupta, *Urban Housing in India*, World Bank Staff Working Paper No. 730 (1985), printed p. 103 (PDF p. 123), section “Bustees of Calcutta,” reproducing CMDA material: <https://documents1.worldbank.org/curated/en/116811468774964940/pdf/multi0page.pdf>.
 
 A few transparent arithmetic ratios help show the scale without pretending to measure actual queuing:
 

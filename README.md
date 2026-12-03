@@ -39,6 +39,13 @@ It is also a **context companion for reading literature**. If a novel mentions a
 - [Pandemic Everyday-Life Index](INDEX-pandemic.md)
 - [Gen-Z / Post-2000 Ordinary-Life Index](INDEX-gen-z.md)
 
+### Death, loss and household continuity
+
+- [Living with death: mortality, bereavement, burial and ordinary life](topics/living-with-death-mortality-bereavement-burial-and-ordinary-life.md)
+- [Death as household work](topics/death-as-household-work-posthumous-identity-and-kinless-administration-china-1958-2026.zh-CN.md)
+- [A piano teacher, institutional evaluation, and contested memory after death: Bai Baoguo, 2026](topics/bai-baoguo-art-teaching-evaluation-public-letter-and-death-2026.zh-CN.md) — a source-separated case note on art teaching, metrics, public claims and grief
+- [From a person to a record: Nazino, administrative sorting, forced movement and statistical disappearance](topics/from-person-to-record-administrative-sorting-deportation-and-statistical-disappearance-nazino-1933.zh-CN.md)
+
 ### Literature
 
 - [Literature Context Notes](literature/README.md)
@@ -141,6 +148,10 @@ See: [Generational Life-Course Index](INDEX-generations.md).
 - how often people traveled and how far
 - what information reached them, and how quickly
 - what people feared, hoped for, saved for, or expected from adulthood
+- how often death entered families and friendship networks
+- who cared for the dying, handled bodies and organized burial or cremation
+- how households reorganized after losing a child, parent, spouse or worker
+- how ordinary life resumed after war, epidemic, famine or disaster
 - what choices were realistically available
 - what was normal, luxurious, shameful, dangerous or impossible
 

@@ -24,7 +24,95 @@ Uses rural durable-goods data to show that refrigerators and washing machines re
 
 Key lesson: national technological existence does not erase urban-rural distribution.
 
+## Indonesia
+
+### Kawah Ijen sulfur miners, labor and tourism, c. 2010–2026
+
+[`indonesia/kawah-ijen-sulfur-miners-labor-tourism-2010-2026.zh-CN.md`](indonesia/kawah-ijen-sulfur-miners-labor-tourism-2010-2026.zh-CN.md)
+
+Reconstructs the coexistence of manually collected volcanic sulfur, heavy human transport, measured SO₂ exposure and a mature geotourism economy at Kawah Ijen. It follows the reuse of miners' wheeled sulfur carts as tourist “taxis,” and audits the widely repeated but weakly sourced claim that miners' average life expectancy is below 50.
+
+Key lesson: global industrial technology can already exist while a local work routine remains organized around terrain, capital, bodies and alternative income. Older labor does not simply survive unchanged; it can be recombined into new service markets.
+
+## Japan
+
+### Household durables at the Tokyo Olympics, 1964
+
+[`japan/household-durables-tokyo-olympics-1964.md`](japan/household-durables-tokyo-olympics-1964.md)
+
+Reconstructs the uneven household diffusion of television, washing machines and refrigerators around the 1964 Tokyo Olympics.
+
+Key lesson: the “three sacred treasures” were not one synchronized adoption event. Television could already coordinate national behavior while refrigerators were still in a rapid household transition.
+
+## Soviet Union
+
+### Urban household utilities and durables, c. 1975
+
+[`soviet-union/urban-household-1975.md`](soviet-union/urban-household-1975.md)
+
+Anchors a mid-1970s urban household in official housing-infrastructure, durable-stock, wage and city floor-area series while keeping their incompatible denominators explicit.
+
+Key lesson: appliance ownership, utility infrastructure and executable consumer access are separate clocks. A washing-machine count does not by itself imply a fully automatic laundry system.
+
+## United Kingdom
+
+### Bolton food shopping and household routine, summer 1939
+
+[`united-kingdom/bolton-food-shopping-1939.md`](united-kingdom/bolton-food-shopping-1939.md)
+
+Uses the Mass-Observation Worktown food-and-shopping interviews to reconstruct daily local provisioning, stable shop relationships, household budgeting, childcare constraints and one household-specific food-spending anchor immediately before wartime rationing.
+
+Key lesson: food access was a repeated time-and-labor interface, not merely a question of whether goods were sold. In this non-random interview set, neighborhood shops were woven into daily household routine; prevalence beyond the sample remains unresolved.
+
 ## United States
+
+### Lower East Side public bathing, 1901–1902
+
+[`united-states/lower-east-side-public-bath-1901-1902.md`](united-states/lower-east-side-public-bath-1901-1902.md)
+
+Reconstructs bathing as an externalized household service for New York tenement residents around the opening of the Rivington Street Municipal Bath.
+
+Key lesson: a household can live inside a modern water-and-sewer city while the final usable bathing interface remains outside the dwelling, turning cleanliness into a trip, queue and timed public service.
+
+### Chicago women in candy factories, 1908–1910
+
+[`united-states/chicago-women-candy-factories-1908-1910.md`](united-states/chicago-women-candy-factories-1908-1910.md)
+
+Uses the 1910 federal investigation of eight Chicago candy factories to reconstruct the gap between a roughly mid-50-hour normal week and holiday rush schedules that could extend adult women's work into the night and, in some establishments, toward 90 hours a week.
+
+Key lesson: historical working time needs a seasonal distribution, not one weekly average. The production calendar could transform the same job into a different daily life for several weeks of the year.
+
+### New York City public telephone access, 1911–1912
+
+[`united-states/new-york-public-telephone-1911-1912.md`](united-states/new-york-public-telephone-1911-1912.md)
+
+Reconstructs the coin-operated public telephone as a temporary network interface for people who could not be assumed to have a telephone terminating in their own dwelling.
+
+Key lesson: ability to originate a call, ability to be reached at a known place, and continuous household reachability are different adoption stages. A mass-scale public network can make a technology usable without making it privately owned.
+
+### New York City employed-family housing, 1934–1936
+
+[`united-states/new-york-employed-household-housing-1934-1936.md`](united-states/new-york-employed-household-housing-1934-1936.md)
+
+Uses the BLS wage-earner and clerical-worker expenditure survey to reconstruct rent bundles, rooms, heat, hot water, sanitation, lighting, cooking, refrigeration and telephone access among families that remained attached to employment during the Depression.
+
+Key lesson: an apartment could have indoor running water and electric light while central heat, hot tap water, mechanical refrigeration, private toilet use and telephone service remained separate, income-stratified adoption clocks. The survey excludes relief-dependent families, so its denominator must not be mistaken for all New Yorkers.
+
+### Detroit wartime housing pressure, 1940–1944
+
+[`united-states/detroit-wartime-housing-1940-1944.md`](united-states/detroit-wartime-housing-1940-1944.md)
+
+Reconstructs the collision between wartime labor migration and a racially segmented housing market, using Census Bureau migration, vacancy and crowding evidence plus the 1942 Sojourner Truth Homes move-in crisis.
+
+Key lesson: a dwelling can exist, be completed and even be leased without becoming executable household access. For wartime Black Detroiters, the effective housing inventory was constrained by vacancy, habitability, racial exclusion and the physical ability to occupy the unit.
+
+### Rural Tennessee radio access, 1930–1931
+
+[`united-states/tennessee-rural-radio-1930-1931.md`](united-states/tennessee-rural-radio-1930-1931.md)
+
+Reconstructs the thin early distribution of radio among Tennessee rural-farm families and the battery-powered technical path around missing household mains electricity.
+
+Key lesson: commercial availability and technical executability can outrun affordability and social distribution; radio did not require the grid, but that did not make it ordinary.
 
 ### 1930s household refrigeration transition
 
