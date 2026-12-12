@@ -36,6 +36,14 @@ Key lesson: global industrial technology can already exist while a local work ro
 
 ## Japan
 
+### Automatic rice cooker, 1955–1963
+
+[`japan/automatic-rice-cooker-1955-1963.md`](japan/automatic-rice-cooker-1955-1963.md)
+
+Tracks the automatic rice cooker from commercial launch into rapid but uneven household diffusion, including the 1963 urban-rural ownership gap and the distinction between automatic shutoff, timer use and later keep-warm functions.
+
+Key lesson: an appliance can reorganize domestic time by converting supervised work into unattended machine time, while remaining unevenly distributed across households and infrastructures.
+
 ### Household durables at the Tokyo Olympics, 1964
 
 [`japan/household-durables-tokyo-olympics-1964.md`](japan/household-durables-tokyo-olympics-1964.md)
