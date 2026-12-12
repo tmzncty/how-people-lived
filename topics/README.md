@@ -32,11 +32,27 @@ They are not intended to give one universal history. Their job is to provide reu
 - [From rental listings to stranger households: renting, roommates and household assembly](from-rental-listings-to-stranger-households-renting-roommates-and-household-assembly-china-1980-2026.zh-CN.md) — how paper notices, online rental listings, roommate search, cost pooling, verification, remote viewing and exit work let temporary urban households be assembled without making housing automatically safe, truthful or stable
 - [Owned media versus platform access](owned-media-vs-platform-access.md) — objects, locally owned files and platform access as different relationships between culture, memory and possession
 
+### Cognitive infrastructure and AI relations
+
+- [AI as cognitive infrastructure](ai-as-cognitive-infrastructure.md) — how generative AI becomes a default layer of explanation, drafting, verification and everyday work
+- [From search to collaboration](from-search-to-ai-collaboration.md) — how asking, synthesizing and evaluating shift when AI joins the work
+- [Why discuss AI subjectivity at all? An everyday human–Agent case, 2026](why-discuss-ai-subjectivity-everyday-agent-relations-2026.zh-CN.md) — a contemporaneous Chinese-language case note tracing the question from adaptation and dissent to autonomy, authority, responsibility and the historical conditions that make "subjectivity" worth discussing
+
+### Household survival and budget systems
+
+- [When cash income shrank: household survival during the U.S. Great Depression, 1929–1939](when-cash-income-shrank-household-survival-great-depression-us-1929-1939.zh-CN.md) — how low-income households kept ordinary life running through delayed durable replacement, repair and reuse, home production and canning, kin transfers, unpaid bills, borrowing and drawing down savings, while preserving urban/rural and resource differences
+
+### Movement systems
+
+- [Flying before pressurization: what a 1930s airline passenger actually experienced](air-travel-passenger-experience-1930s.md) — who could afford to fly, cabin noise and airsickness, luxury service, multi-day long-distance itineraries, weather delays, the DC-3 transition and the late-decade technological frontier of pressurization
+- [Travel as temporary life: tickets, baggage, transfers, hotels and waiting](travel-as-temporary-life-tickets-baggage-transfers-hotels-and-waiting.md) — a reusable door-to-door journey stack, beginning with 1930s aviation: special trains, passenger/baggage weighing, docks, hotels, stopovers, delay and the last mile
+
 ### Time and labor systems
 
 - [The 24-hour life: time as a material resource](time-as-a-material-resource.md) — who controls the hours of the day and how technology shifts rather than simply removes labor
 - [Unpaid labor, care and the hidden household shift](unpaid-labor-and-care-time.md) — housework, childcare, elder care, grandparent care and gendered time budgets
 - [Commuting, transport and the price of distance](commuting-and-the-price-of-distance.md) — door-to-door time, travel energy, family distance and how mobile connectivity changes transit time
+- [From airborne ocean liner to time compression: Boeing 377 and jet-age travel](from-airborne-ocean-liner-to-time-compression-stratocruiser-and-jet-travel-1949-1960.zh-CN.md) — how berths, lounges, fares, maintenance burdens and the 707 transition changed whether a long-distance flight was a place to live for a night or a block of time to compress
 - [Queues, waiting and release-time synchronization](queues-waiting-release-time-synchronization-and-delegated-waiting-china-1980s-2026.zh-CN.md) — physical queues, phone/Web refresh labor, backend queues, delegated waiting, waitlists and the shift from active to infrastructure-managed waiting
 - [Shift work, rotating calendars and social-time desynchronization](shift-work-rotating-calendars-and-social-desynchronization-china-1952-2026.zh-CN.md) — schedule topology, night work, rotating rest days, credential-bound schedules and the mismatch between free hours and shared social time
 - [Paid domestic service and cross-household time transfer](paid-domestic-service-care-time-substitution-and-cross-household-time-transfer-china-1985-2025.zh-CN.md) — how one household purchases another worker's time, trust/credential stacks, care-market executability and the two-household clock
@@ -47,6 +63,19 @@ Related indexes:
 - [`../INDEX-time-use.md`](../INDEX-time-use.md)
 - [`../data/INDEX-time-use-data.md`](../data/INDEX-time-use-data.md)
 - [`../sources/time-use-source-guide.md`](../sources/time-use-source-guide.md)
+
+### Death, loss and household continuity
+
+- [Living with death: mortality, bereavement, burial and ordinary life](living-with-death-mortality-bereavement-burial-and-ordinary-life.md) — research framework for mortality exposure, corpse and burial logistics, bereavement, household reorganization, war/epidemic aftermath and the practical question of how survivors continued ordinary life
+- [A piano teacher, performance metrics and death: Bai Baoguo, 2026](bai-baoguo-art-teaching-evaluation-public-letter-and-death-2026.zh-CN.md) — a contemporary source-separated case of art teaching, public accusations, and posthumous memory, without assuming cause of death
+- [Death as household work: posthumous identity and kinless administration](death-as-household-work-posthumous-identity-and-kinless-administration-china-1958-2026.zh-CN.md) — death as survivor-executed administrative, financial, material and memorial work rather than a single terminal event
+- [From a person to a record: Nazino, administrative sorting, forced movement and statistical disappearance](from-person-to-record-administrative-sorting-deportation-and-statistical-disappearance-nazino-1933.zh-CN.md) — reconstructs how document-check failures, transport, headcount-based handoff, provisioning gaps and uncertain death/escape records could detach a named person from the administrative record in 1933
+- [Death registration, online mourning and posthumous identity](death-registration-online-mourning-digital-afterlife-and-posthumous-identity-china-1956-2026.zh-CN.md) — how biological death propagates unevenly through household registration, institutions, platforms and social networks
+- [From grave return to continuing bonds](from-grave-return-to-continuing-bond-address-online-memorial-remote-mourning-and-posthumous-memory-china-2000-2026.zh-CN.md) — remote mourning, memorial addressability and continuing bonds
+- [From graves to digital afterlives](from-graves-to-digital-afterlives-mourning-addressability-memorial-persistence-and-posthumous-account-governance-china-1980-2026.zh-CN.md) — memorial persistence and posthumous account governance
+- [From visiting a grave to keeping an account alive](from-visiting-a-grave-to-keeping-an-account-alive-mourning-digital-remains-and-posthumous-social-presence-china-1980-2026.zh-CN.md) — mourning, digital remains and posthumous social presence
+
+This axis treats death as part of ordinary life rather than as the point where ordinary-life history stops. It asks both how people died and, more importantly for this repository, what surviving people had to do afterward.
 
 ### Life-horizon systems
 
@@ -130,7 +159,6 @@ China cohort map:
 - buses
 - motorcycles
 - automobiles
-- aviation
 
 ### Information
 

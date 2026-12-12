@@ -1144,6 +1144,232 @@ class RepositoryValidatorTests(unittest.TestCase):
                 any("missing local link target" in error for error in errors), errors
             )
 
+    def test_chinese_page_must_link_an_existing_chinese_target(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            self.make_fixture(root)
+            topics = root / "topics"
+            topics.mkdir()
+            (topics / "alpha.md").write_text("# Alpha\n", encoding="utf-8")
+            (topics / "alpha.zh-CN.md").write_text("# 甲\n", encoding="utf-8")
+            (topics / "english-only.md").write_text("# Only\n", encoding="utf-8")
+            chinese_page = topics / "beta.zh-CN.md"
+            chinese_page.write_text(
+                "# 乙\n\n[甲](alpha.md)\n[Only](english-only.md)\n",
+                encoding="utf-8",
+            )
+
+            errors = validate_repository(root)
+
+            self.assertEqual(len(errors), 1, errors)
+            self.assertIn("link the Chinese version that exists", errors[0])
+            self.assertIn("alpha.md -> alpha.zh-CN.md", errors[0])
+
+            chinese_page.write_text(
+                "# 乙\n\n[甲](alpha.zh-CN.md)\n[Only](english-only.md)\n",
+                encoding="utf-8",
+            )
+            errors, _ = validate_markdown_links(root)
+            self.assertEqual(errors, [])
+
+    def test_only_gfm_fence_indentation_hides_markdown_links(self) -> None:
+        cases = (
+            ("flush left", "", True),
+            ("one space", " ", True),
+            ("two spaces", "  ", True),
+            ("three spaces", "   ", True),
+            ("four spaces", "    ", False),
+            ("tab", "\t", False),
+            ("non-breaking space", "\u00a0", False),
+        )
+        for marker in ("```", "~~~"):
+            for name, prefix, is_fence in cases:
+                with self.subTest(marker=marker, indentation=name):
+                    with tempfile.TemporaryDirectory() as directory:
+                        root = Path(directory)
+                        self.make_fixture(root)
+                        (root / "README.md").write_text(
+                            f"{prefix}{marker}\n"
+                            "[Missing](does-not-exist.md)\n"
+                            f"{prefix}{marker}\n",
+                            encoding="utf-8",
+                        )
+
+                        errors, checked = validate_markdown_links(root)
+
+                        if is_fence:
+                            self.assertEqual(errors, [])
+                            self.assertEqual(checked, 0)
+                        else:
+                            self.assertEqual(checked, 1)
+                            self.assertTrue(
+                                any(
+                                    "missing local link target" in error
+                                    for error in errors
+                                ),
+                                errors,
+                            )
+
+    def test_four_space_marker_cannot_close_a_gfm_fence(self) -> None:
+        for marker in ("```", "~~~"):
+            with self.subTest(marker=marker):
+                with tempfile.TemporaryDirectory() as directory:
+                    root = Path(directory)
+                    self.make_fixture(root)
+                    (root / "README.md").write_text(
+                        f"{marker}\n"
+                        f"    {marker}\n"
+                        "[Inside](missing-inside.md)\n"
+                        f"{marker}\n"
+                        "[Outside](missing-outside.md)\n",
+                        encoding="utf-8",
+                    )
+
+                    errors, checked = validate_markdown_links(root)
+
+                    self.assertEqual(checked, 1)
+                    self.assertTrue(
+                        any("missing-outside.md" in error for error in errors),
+                        errors,
+                    )
+                    self.assertFalse(
+                        any("missing-inside.md" in error for error in errors),
+                        errors,
+                    )
+
+    def test_gfm_fence_closers_require_sufficient_length_and_no_info(self) -> None:
+        for character in ("`", "~"):
+            opener = character * 4
+            for name, pseudo_closer in (
+                ("shorter marker", character * 3),
+                ("trailing info", f"{opener} not-a-closer"),
+            ):
+                with self.subTest(character=character, closer=name):
+                    with tempfile.TemporaryDirectory() as directory:
+                        root = Path(directory)
+                        self.make_fixture(root)
+                        (root / "README.md").write_text(
+                            f"{opener}\n"
+                            f"{pseudo_closer}\n"
+                            "[Inside](missing-inside.md)\n"
+                            f"{character * 5}\n"
+                            "[Outside](missing-outside.md)\n",
+                            encoding="utf-8",
+                        )
+
+                        errors, checked = validate_markdown_links(root)
+
+                        self.assertEqual(checked, 1)
+                        self.assertTrue(
+                            any("missing-outside.md" in error for error in errors),
+                            errors,
+                        )
+                        self.assertFalse(
+                            any("missing-inside.md" in error for error in errors),
+                            errors,
+                        )
+
+    def test_backtick_fence_info_cannot_contain_backticks(self) -> None:
+        cases = (
+            ("backtick", "```yaml`invalid", "```", False),
+            ("tilde control", "~~~yaml`valid", "~~~", True),
+        )
+        for name, opener, closer, is_fence in cases:
+            with self.subTest(case=name):
+                with tempfile.TemporaryDirectory() as directory:
+                    root = Path(directory)
+                    self.make_fixture(root)
+                    (root / "README.md").write_text(
+                        f"{opener}\n" "[Missing](does-not-exist.md)\n" f"{closer}\n",
+                        encoding="utf-8",
+                    )
+
+                    errors, checked = validate_markdown_links(root)
+
+                    if is_fence:
+                        self.assertEqual(errors, [])
+                        self.assertEqual(checked, 0)
+                    else:
+                        self.assertEqual(checked, 1)
+                        self.assertTrue(
+                            any(
+                                "missing local link target" in error for error in errors
+                            ),
+                            errors,
+                        )
+
+    def test_non_commonmark_separators_do_not_split_fence_lines(self) -> None:
+        separators = (
+            ("vertical tab", "\v"),
+            ("form feed", "\f"),
+            ("file separator", "\x1c"),
+            ("group separator", "\x1d"),
+            ("record separator", "\x1e"),
+            ("next line", "\x85"),
+            ("line separator", "\u2028"),
+            ("paragraph separator", "\u2029"),
+        )
+        for marker in ("```", "~~~"):
+            for name, separator in separators:
+                with self.subTest(marker=marker, separator=name):
+                    with tempfile.TemporaryDirectory() as directory:
+                        root = Path(directory)
+                        self.make_fixture(root)
+                        (root / "README.md").write_bytes(
+                            (
+                                f"{marker} text\n"
+                                "[Inside A](missing-inside-a.md)\n"
+                                f"{marker}{separator}not-a-closer\n"
+                                "[Inside B](missing-inside-b.md)\n"
+                                f"{marker}\n"
+                                "[Outside](missing-outside.md)\n"
+                            ).encode("utf-8")
+                        )
+
+                        errors, checked = validate_markdown_links(root)
+
+                        self.assertEqual(checked, 1)
+                        self.assertEqual(
+                            errors,
+                            [
+                                "README.md:6: missing local link target: "
+                                "missing-outside.md"
+                            ],
+                        )
+
+    def test_cr_lf_and_crlf_split_fence_lines(self) -> None:
+        for name, line_ending in (
+            ("CR", "\r"),
+            ("LF", "\n"),
+            ("CRLF", "\r\n"),
+        ):
+            for marker in ("```", "~~~"):
+                with self.subTest(line_ending=name, marker=marker):
+                    with tempfile.TemporaryDirectory() as directory:
+                        root = Path(directory)
+                        self.make_fixture(root)
+                        document = line_ending.join(
+                            (
+                                f"{marker} text",
+                                "[Inside](missing-inside.md)",
+                                marker,
+                                "[Outside](missing-outside.md)",
+                                "",
+                            )
+                        )
+                        (root / "README.md").write_bytes(document.encode("utf-8"))
+
+                        errors, checked = validate_markdown_links(root)
+
+                        self.assertEqual(checked, 1)
+                        self.assertEqual(
+                            errors,
+                            [
+                                "README.md:4: missing local link target: "
+                                "missing-outside.md"
+                            ],
+                        )
+
     def test_balanced_and_angle_inline_destinations_are_supported(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
@@ -1178,6 +1404,95 @@ class RepositoryValidatorTests(unittest.TestCase):
 
             self.assertEqual(errors, [])
             self.assertEqual(checked, 0)
+
+    def test_invalid_percent_encoded_paths_are_rejected_deterministically(
+        self,
+    ) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "replacement-\ufffd.md").write_text(
+                "# Replacement character\n",
+                encoding="utf-8",
+            )
+            (root / "README.md").write_text(
+                "[Uppercase invalid byte](replacement-%FF.md)\n"
+                "[Lowercase invalid byte](replacement-%ff.md)\n"
+                "[Mixed invalid UTF-8](mixed-%E4%B8%AD-%FF.md)\n"
+                "[Overlong encoding](overlong-%C0%AF.md)\n"
+                "[Surrogate encoding](surrogate-%ED%A0%80.md)\n"
+                "[Out-of-range encoding](out-of-range-%F4%90%80%80.md)\n"
+                "[Truncated encoding](truncated-%E2%82.md)\n"
+                "[Embedded NUL](embedded%00nul.md)\n",
+                encoding="utf-8",
+            )
+
+            errors, checked = validate_markdown_links(root)
+
+            self.assertEqual(checked, 8)
+            self.assertEqual(
+                errors,
+                [
+                    "README.md:1: invalid local link target: "
+                    "replacement-%FF.md (invalid UTF-8 percent encoding)",
+                    "README.md:2: invalid local link target: "
+                    "replacement-%ff.md (invalid UTF-8 percent encoding)",
+                    "README.md:3: invalid local link target: "
+                    "mixed-%E4%B8%AD-%FF.md (invalid UTF-8 percent encoding)",
+                    "README.md:4: invalid local link target: "
+                    "overlong-%C0%AF.md (invalid UTF-8 percent encoding)",
+                    "README.md:5: invalid local link target: "
+                    "surrogate-%ED%A0%80.md (invalid UTF-8 percent encoding)",
+                    "README.md:6: invalid local link target: "
+                    "out-of-range-%F4%90%80%80.md "
+                    "(invalid UTF-8 percent encoding)",
+                    "README.md:7: invalid local link target: "
+                    "truncated-%E2%82.md (invalid UTF-8 percent encoding)",
+                    "README.md:8: invalid local link target: "
+                    "embedded%00nul.md (decoded path contains NUL)",
+                ],
+            )
+
+    def test_valid_percent_encoded_paths_preserve_link_components(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            nested = root / "nested"
+            nested.mkdir()
+            (root / "root-\u4e2d.md").write_text("# Root\n", encoding="utf-8")
+            (root / "replacement-\ufffd.md").write_text(
+                "# Replacement character\n",
+                encoding="utf-8",
+            )
+            (nested / "\u6df7\u5408-\u4e2d.md").write_text(
+                "# Mixed\n",
+                encoding="utf-8",
+            )
+            (nested / "literal-%GG.md").write_text(
+                "# Literal percent\n",
+                encoding="utf-8",
+            )
+            (nested / "encoded-%.md").write_text(
+                "# Encoded percent\n",
+                encoding="utf-8",
+            )
+            (nested / "source.md").write_text(
+                '[Uppercase](/root-%E4%B8%AD.md?raw=%FF#part "Title %FF")\n'
+                "[Lowercase](/root-%e4%b8%ad.md#part?raw=%ff)\n"
+                "[Mixed raw and encoded](\u6df7\u5408-%E4%B8%AD.md)\n"
+                "[Uppercase encoded slash](%2Froot-%E4%B8%AD.md)\n"
+                "[Lowercase encoded slash](%2froot-%e4%b8%ad.md)\n"
+                "[Encoded replacement](%2Freplacement-%EF%BF%BD.md)\n"
+                "[Lowercase replacement](%2freplacement-%ef%bf%bd.md)\n"
+                "[Literal invalid escape](literal-%GG.md)\n"
+                "[Encoded percent](encoded-%25.md)\n"
+                "[Fragment only](#part-%FF)\n"
+                "[Query only](?raw=%FF#part)\n",
+                encoding="utf-8",
+            )
+
+            errors, checked = validate_markdown_links(root)
+
+            self.assertEqual(errors, [])
+            self.assertEqual(checked, 9)
 
     def test_windows_absolute_markdown_destinations_are_rejected(self) -> None:
         for target in ("C:/missing.md", r"C:\missing.md"):

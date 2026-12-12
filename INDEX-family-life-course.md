@@ -6,7 +6,7 @@ The purpose is not to treat family as a fixed institution.
 
 It asks:
 
-> **How were partnership, household formation, children, parent support, grandchild care and old age connected in different periods?**
+> **How were partnership, household formation, children, parent support, grandchild care, old age, bereavement and household continuity connected in different periods?**
 
 ## Marriage and household formation
 
@@ -68,6 +68,41 @@ Key questions:
 
 This topic should be read together with grandparent care and paid domestic service rather than treating formal childcare as a complete substitute for either.
 
+## Paid domestic service as household and care infrastructure
+
+- [From “finding a nanny” to domestic-service platforms: paid household labor, care addressability, time outsourcing and trust infrastructure](topics/paid-domestic-service-care-labor-addressability-household-time-outsourcing-and-trust-infrastructure-china-1984-2026.zh-CN.md)
+
+Paid domestic service is not merely a consumer service. It can determine whether another adult can stay in paid work, migrate, care for several generations, or keep a household running through illness, childbirth or schedule mismatch.
+
+Key questions:
+
+- Is the need for childcare, eldercare, patient care, cooking or cleaning being met by kin, an institution, a paid worker, or a portfolio of all three?
+- Is the worker live-in, daytime, hourly or shared across households?
+- Who finds whom: relatives, neighborhood organizations, an agency, telephone hotline, Web profile, messaging service or platform?
+- Does a digital profile make the worker independently digitally capable, or is an agency worker acting as a proxy?
+- Which identity, training, health, insurance or background fields are actually verified, and which remain claims?
+- Does online matching reduce only search and interview cost, or also improve continuity after the worker enters the home?
+- Whose time and health absorb the household's newly purchased flexibility?
+
+This topic should be read with childcare, grandparent care, migration, informal work and later-life care. A dual-earner household can be sustained by a third person's paid labor, and that labor should not disappear from the life-course model.
+
+## Distributed parenting and remote care
+
+- [From “parents on the phone” to mediated co-presence: care bandwidth, caregiver relay and the physical-actuator gap](topics/remote-parenting-left-behind-children-care-bandwidth-and-mediated-copresence-china-1995-2026.zh-CN.md) — how telephone, school video rooms, QQ/WeChat, asynchronous voice, location, transfers and shared digital activity let migrant parents keep participating in family life while grandparents, teachers and other nearby adults remained necessary for embodied care
+
+A geographically separated household should not be modeled as either simply “together” or “broken apart.” Ask which parental functions can travel through communication and payment rails, and which still require a person next to the child.
+
+Key questions:
+
+- Who can receive and act on a remote parent's instruction?
+- Does the child have a private device, a grandparent's phone, or only a school/shared terminal?
+- Can parent and child communicate asynchronously when migrant work hours prevent live calls?
+- Does video create useful co-presence, or can seeing an absent parent sometimes sharpen awareness of separation?
+- Can money, online shopping or location sharing solve the problem, or is a nearby caregiver still needed to carry out the physical task?
+- Can a care problem become large enough to reverse a migration decision?
+
+This topic should be read together with communication, remittances, grandparent care, schooling and migration rather than treating “more bandwidth” as a complete substitute for co-residence.
+
 ## Grandparents as infrastructure
 
 - [Grandparent care and later life across Chinese generations](places/china/generations/by-domain/grandparent-care-and-later-life.md)
@@ -95,6 +130,30 @@ CHARLS 2018 retirement rates for ages 60–64 were about:
 - rural: 26.1%.
 
 So age 60 can mean retirement, continued work, agricultural labor, grandchild care or several of these at once.
+
+## Death, bereavement and household continuity
+
+- [Living with death: mortality, bereavement, burial and ordinary life](topics/living-with-death-mortality-bereavement-burial-and-ordinary-life.md)
+- [Death as household work: posthumous identity and kinless administration](topics/death-as-household-work-posthumous-identity-and-kinless-administration-china-1958-2026.zh-CN.md)
+- [Death registration, online mourning and posthumous identity](topics/death-registration-online-mourning-digital-afterlife-and-posthumous-identity-china-1956-2026.zh-CN.md)
+- [Bai Baoguo, 2026: teacher labor, evaluation, and public memory after a death](topics/bai-baoguo-art-teaching-evaluation-public-letter-and-death-2026.zh-CN.md) — distinguish a confirmed death, contested letter, and unresolved causal questions
+
+A family life course does not end neatly at retirement. Members die at different ages, and each death can redistribute:
+
+- income;
+- domestic labor;
+- childcare and elder care;
+- housing;
+- inheritance and debt;
+- administrative work;
+- ritual and memory;
+- the composition of the household itself.
+
+For earlier periods, mortality must also be treated as an environment in which people lived. Ask how often a person could expect to lose siblings, children, parents, spouses or friends; where people died; who handled the body; how burial space worked; and how surviving households continued work after loss.
+
+Key question:
+
+> **When someone died, what practical work began for everyone who remained alive?**
 
 ## Co-residence and living nearby
 
@@ -206,6 +265,20 @@ ask:
 - Did grandchild care begin or increase?
 - Was a pension enough to support independent living?
 - Did adult children still send money?
+
+When someone says:
+
+> “He/she died.”
+
+ask:
+
+- Where did the person die, and who was present?
+- Who handled, transported and buried or cremated the body?
+- How much work, money and time did the funeral require?
+- Which income, care work or household role disappeared?
+- Who took over that work the next day?
+- Did children, a spouse or older relatives have to move or change household?
+- How long did mourning remain part of the household calendar?
 
 ## Core historical insight
 

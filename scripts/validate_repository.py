@@ -13,7 +13,7 @@ import re
 import sys
 from collections.abc import Iterator
 from pathlib import Path
-from urllib.parse import unquote
+from urllib.parse import unquote_to_bytes
 
 MANIFEST_RELATIVE_PATH = Path("data/dataset-manifest.json")
 SCHEMA_RELATIVE_PATH = Path("schemas/dataset-manifest.schema.json")
@@ -29,6 +29,11 @@ REFERENCE_DEFINITION_PATTERN = re.compile(r"^[ \t]{0,3}\[[^\]\n]+\]:")
 URI_SCHEME_PATTERN = re.compile(r"^[A-Za-z][A-Za-z0-9+.-]*:")
 WINDOWS_ABSOLUTE_PATH_PATTERN = re.compile(r"^[A-Za-z]:[\\/]")
 MARKDOWN_DESTINATION_ESCAPE_PATTERN = re.compile(r"\\([\\()])")
+CHINESE_SUFFIX = ".zh-CN.md"
+MARKDOWN_FENCE_OPEN_PATTERN = re.compile(
+    r"^ {0,3}(?P<marker>`{3,}|~{3,})(?P<info>[^\r\n]*)$"
+)
+MARKDOWN_FENCE_CLOSE_PATTERN = re.compile(r"^ {0,3}(?P<marker>`{3,}|~{3,})[ \t]*$")
 REQUIRED_MANIFEST_FIELDS = {"$schema", "schema_version", "datasets"}
 REQUIRED_DATASET_FIELDS = {
     "id",
@@ -158,6 +163,10 @@ class StrictJsonError(ValueError):
 
 class MarkdownLinkSyntaxError(ValueError):
     """Raised when an inline Markdown destination is not closed."""
+
+
+class MarkdownLinkPathError(ValueError):
+    """Raised when a local Markdown destination cannot name a Git path."""
 
 
 def _reject_duplicate_json_keys(
@@ -609,20 +618,33 @@ def validate_dataset_manifest(root: Path) -> tuple[list[str], int]:
 
 
 def _markdown_lines_outside_fences(path: Path) -> Iterator[tuple[int, str]]:
-    fence: str | None = None
-    for line_number, line in enumerate(
-        path.read_text(encoding="utf-8").splitlines(), start=1
-    ):
-        stripped = line.lstrip()
-        if stripped.startswith(("```", "~~~")):
-            marker = stripped[:3]
-            if fence is None:
-                fence = marker
-            elif marker == fence:
-                fence = None
+    fence_marker: str | None = None
+    fence_length = 0
+    # Universal-newline decoding normalizes CR, LF, and CRLF to "\n".
+    # Split only that delimiter; CommonMark does not treat other separators as lines.
+    markdown_lines = path.read_text(encoding="utf-8").split("\n")
+    if markdown_lines[-1] == "":
+        markdown_lines.pop()
+    for line_number, line in enumerate(markdown_lines, start=1):
+        if fence_marker is None:
+            opener = MARKDOWN_FENCE_OPEN_PATTERN.fullmatch(line)
+            if opener is not None:
+                marker = opener.group("marker")
+                info = opener.group("info")
+                if marker[0] != "`" or "`" not in info:
+                    fence_marker = marker[0]
+                    fence_length = len(marker)
+                    continue
+        else:
+            closer = MARKDOWN_FENCE_CLOSE_PATTERN.fullmatch(line)
+            if closer is not None:
+                marker = closer.group("marker")
+                if marker[0] == fence_marker and len(marker) >= fence_length:
+                    fence_marker = None
+                    fence_length = 0
+            # Content and non-matching marker lines inside a fence are inert.
             continue
-        if fence is None:
-            yield line_number, line
+        yield line_number, line
 
 
 def _inline_markdown_targets(line: str) -> Iterator[str]:
@@ -709,6 +731,42 @@ def _inline_markdown_targets(line: str) -> Iterator[str]:
     yield from (target for _, target in targets)
 
 
+def _decode_markdown_path(path_part: str) -> str:
+    """Decode a URL path without replacing bytes that are not valid UTF-8."""
+
+    try:
+        decoded = unquote_to_bytes(path_part).decode("utf-8")
+    except UnicodeDecodeError as exc:
+        raise MarkdownLinkPathError("invalid UTF-8 percent encoding") from exc
+    if "\0" in decoded:
+        raise MarkdownLinkPathError("decoded path contains NUL")
+    return decoded
+
+
+def _chinese_mirror_name(source: Path, target: Path) -> str | None:
+    """Return the Chinese sibling a Chinese page should link instead.
+
+    Repository convention: a ``.zh-CN.md`` page links the ``.zh-CN.md`` target
+    whenever that file exists, so a Chinese reader stays inside the Chinese set.
+    The rule only applies when the Chinese file is actually present, so pages
+    may still link documents that exist in English only.
+    """
+
+    if not source.name.endswith(CHINESE_SUFFIX):
+        return None
+    if target.name.endswith(CHINESE_SUFFIX):
+        return None
+    if not target.name.endswith(".md"):
+        return None
+    mirrored = target.with_name(target.name[: -len(".md")] + CHINESE_SUFFIX)
+    try:
+        if mirrored.is_file():
+            return mirrored.name
+    except OSError:
+        return None
+    return None
+
+
 def validate_markdown_links(root: Path) -> tuple[list[str], int]:
     """Validate canonical inline Markdown link destinations used by the repository."""
 
@@ -776,8 +834,15 @@ def validate_markdown_links(root: Path) -> tuple[list[str], int]:
                     path_part = target.split("#", 1)[0].split("?", 1)[0]
                     if not path_part:
                         continue
-                    path_part = unquote(path_part)
                     checked += 1
+                    try:
+                        path_part = _decode_markdown_path(path_part)
+                    except MarkdownLinkPathError as exc:
+                        errors.append(
+                            f"{display_path}:{line_number}: invalid local link "
+                            f"target: {target} ({exc})"
+                        )
+                        continue
                     try:
                         if path_part.startswith("/"):
                             resolved = (root / path_part.lstrip("/")).resolve()
@@ -800,6 +865,15 @@ def validate_markdown_links(root: Path) -> tuple[list[str], int]:
                         errors.append(
                             f"{display_path}:{line_number}: missing local link target: {target}"
                         )
+                    else:
+                        chinese_mirror = _chinese_mirror_name(
+                            resolved_markdown_path, resolved
+                        )
+                        if chinese_mirror is not None:
+                            errors.append(
+                                f"{display_path}:{line_number}: link the Chinese "
+                                f"version that exists: {target} -> {chinese_mirror}"
+                            )
         except UnicodeError as exc:
             errors.append(f"{display_path}: cannot decode as UTF-8: {exc}")
         except OSError as exc:
