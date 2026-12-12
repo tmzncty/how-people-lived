@@ -180,7 +180,7 @@ Initial sequence:
 - [x] Atlantic steamship passenger, 1870s — first Liverpool–New York steerage/emigrant-system pass; cabin-class and wage-affordability comparison still needed
 - [x] U.S. urban household, 1930s refrigeration transition
 - [x] U.S. 1920–1940 urban/farm electrification divide
-- [ ] British household, late 1930s, using Mass Observation material
+- [x] British household, late 1930s, using Mass Observation material — first Bolton/Worktown pass
 - [ ] U.S. factory worker, c. 1910
 - [ ] Japanese urban household, 1960s
 - [ ] Soviet urban household, 1970s
