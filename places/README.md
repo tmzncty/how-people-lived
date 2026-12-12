@@ -72,6 +72,16 @@ Uses the Mass-Observation Worktown food-and-shopping interviews to reconstruct d
 
 Key lesson: food access was a repeated time-and-labor interface, not merely a question of whether goods were sold. In this non-random interview set, neighborhood shops were woven into daily household routine; prevalence beyond the sample remains unresolved.
 
+## Transatlantic routes
+
+### Liverpool–New York steerage passenger, c. 1875
+
+[`transatlantic/liverpool-new-york-steerage-c1875.md`](transatlantic/liverpool-new-york-steerage-c1875.md)
+
+Reconstructs a steerage crossing as a chained migration system: Liverpool ticket and equipment costs, communal berth and meal rules, a documented 12-day 1875 voyage, Castle Garden processing, baggage handling, communication and onward rail ticketing.
+
+Key lesson: by the 1870s steam passage could be a mature, behaviorally integrated transport service without making the passenger's daily living conditions private or modern.
+
 ## United States
 
 ### Lower East Side public bathing, 1901–1902
