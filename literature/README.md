@@ -107,3 +107,7 @@ Do not reduce literature to historical illustration.
 The goal is the opposite: preserve the literary work as literature while restoring both the **material assumptions that the original text did not need to explain** and the **material/social practice through which the work itself came into people's lives**.
 
 A plot has infrastructure, a household has hidden labor, information has a bandwidth, and literature itself has a production and distribution system. Recovering those constraints often makes old fiction stranger and more intelligible at the same time — and makes literary history part of the history of how people actually lived.
+
+## Cultural works as lived practice
+
+For songs, television, theatre and other shared works, see the [Cultural Life, Shared Works, and Memory Index](../INDEX-cultural-life.md) and the [cultural-work life-slice template](../templates/cultural-work-life-slice.md). Separate release history from who actually encountered a work, in what setting, and how later memories differ from contemporary evidence.
