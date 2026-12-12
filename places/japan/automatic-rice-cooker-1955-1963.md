@@ -16,7 +16,7 @@ This is deliberately narrower than a general note on the Japanese urban househol
 | 10 Dec. 1955 | Toshiba automatic electric rice cooker goes on sale | commercial availability begins for the successful automatic household design |
 | 1955 launch | ¥3,200 | initial cash price; IEEE reports this as roughly one-third of average monthly salary |
 | 1959 | 19.6% household ownership | still a minority household technology nationally |
-| 1960 | 31.0% in one Central Research Services series | rapid diffusion, but not yet a majority in that series |
+| 1960 | 31.0% in a later transcription of one Central Research Services series; population is not established here | do not read this as a national estimate |
 | 1963 | 52.9% urban / 25.0% rural | strong spatial/social unevenness survives after national diffusion has accelerated |
 | 1969 | 55.2% electric rice cooker ownership; 98.1% when electric and gas rice cookers are combined | the cooking function became nearly universal through more than one energy path |
 
@@ -44,15 +44,15 @@ A contemporary-consumerism study also quotes period discussion putting the elect
 
 ### 5. Actual social distribution
 
-Diffusion was fast but uneven. Central Research Services' retrospective gives **19.6% household ownership in 1959** and **55.2% in 1969**. A separate scholarly reconstruction using the same research tradition reports **31.0% in 1960**, and, importantly, **52.9% in cities versus 25.0% in rural areas in 1963**.
+Diffusion was fast but uneven. Central Research Services' retrospective gives **19.6% household ownership in 1959** and **55.2% in 1969**. A separate scholarly reconstruction using the same research tradition transcribes **31.0% in 1960** without establishing the denominator here, and, importantly, **52.9% in cities versus 25.0% in rural areas in 1963**.
 
 The urban/rural split matters more than a single national adoption date. In 1963 an urban household and a rural household could inhabit different cooking-technology worlds even though the appliance had existed commercially for eight years.
 
 ### 6. Mass adoption
 
-There is no defensible single year in which the rice cooker suddenly became universal. The evidence instead describes a steep diffusion curve. The electric appliance remained below a majority nationally around the beginning of the 1960s in the Central Research Services series; by the end of the decade electric plus gas rice cookers were close to universal.
+There is no defensible single year in which the rice cooker suddenly became universal. The evidence instead describes a steep diffusion curve. The sources document uneven adoption around the beginning of the 1960s; by the end of the decade electric plus gas rice cookers were close to universal in the reported survey.
 
-This also cautions against a familiar retrospective claim that "half of all households" owned an automatic electric cooker by 1959/1960. Toshiba's corporate history says the product had reached about half of households four years after launch, while the survey series gives 19.6% for 1959 and 31.0% for 1960. The discrepancy is retained here rather than harmonized away. It may reflect different definitions, survey populations, dates, or a corporate retrospective estimate. Until the underlying original tables are reconciled, the survey series is preferable for quantitative distribution.
+This also cautions against a familiar retrospective claim that "half of all households" owned an automatic electric cooker by 1959/1960. Toshiba's corporate history says the product had reached about half of households four years after launch, while the retrospective survey reports 19.6% for 1959. The later transcription's 31.0% for 1960 is not a directly comparable national estimate. The discrepancy is retained here rather than harmonized away. It may reflect different definitions, survey populations, dates, or a corporate retrospective estimate. Until the underlying original tables are reconciled, the survey series is preferable for quantitative distribution.
 
 ### 7. Effect on real behavior
 
