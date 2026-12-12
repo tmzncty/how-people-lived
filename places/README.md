@@ -36,6 +36,14 @@ Key lesson: global industrial technology can already exist while a local work ro
 
 ## Japan
 
+### Automatic rice cooker, 1955–1963
+
+[`japan/automatic-rice-cooker-1955-1963.md`](japan/automatic-rice-cooker-1955-1963.md)
+
+Tracks the automatic rice cooker from commercial launch into rapid but uneven household diffusion, including the 1963 urban-rural ownership gap and the distinction between automatic shutoff, timer use and later keep-warm functions.
+
+Key lesson: an appliance can reorganize domestic time by converting supervised work into unattended machine time, while remaining unevenly distributed across households and infrastructures.
+
 ### Household durables at the Tokyo Olympics, 1964
 
 [`japan/household-durables-tokyo-olympics-1964.md`](japan/household-durables-tokyo-olympics-1964.md)
@@ -63,6 +71,16 @@ Key lesson: appliance ownership, utility infrastructure and executable consumer 
 Uses the Mass-Observation Worktown food-and-shopping interviews to reconstruct daily local provisioning, stable shop relationships, household budgeting, childcare constraints and one household-specific food-spending anchor immediately before wartime rationing.
 
 Key lesson: food access was a repeated time-and-labor interface, not merely a question of whether goods were sold. In this non-random interview set, neighborhood shops were woven into daily household routine; prevalence beyond the sample remains unresolved.
+
+## Transatlantic routes
+
+### Liverpool–New York steerage passenger, c. 1875
+
+[`transatlantic/liverpool-new-york-steerage-c1875.md`](transatlantic/liverpool-new-york-steerage-c1875.md)
+
+Reconstructs a steerage crossing as a chained migration system: Liverpool ticket and equipment costs, communal berth and meal rules, a documented 12-day 1875 voyage, Castle Garden processing, baggage handling, communication and onward rail ticketing.
+
+Key lesson: by the 1870s steam passage could be a mature, behaviorally integrated transport service without making the passenger's daily living conditions private or modern.
 
 ## United States
 
@@ -97,6 +115,14 @@ Key lesson: ability to originate a call, ability to be reached at a known place,
 Uses the BLS wage-earner and clerical-worker expenditure survey to reconstruct rent bundles, rooms, heat, hot water, sanitation, lighting, cooking, refrigeration and telephone access among families that remained attached to employment during the Depression.
 
 Key lesson: an apartment could have indoor running water and electric light while central heat, hot tap water, mechanical refrigeration, private toilet use and telephone service remained separate, income-stratified adoption clocks. The survey excludes relief-dependent families, so its denominator must not be mistaken for all New Yorkers.
+
+### Detroit wartime housing pressure, 1940–1944
+
+[`united-states/detroit-wartime-housing-1940-1944.md`](united-states/detroit-wartime-housing-1940-1944.md)
+
+Reconstructs the collision between wartime labor migration and a racially segmented housing market, using Census Bureau migration, vacancy and crowding evidence plus the 1942 Sojourner Truth Homes move-in crisis.
+
+Key lesson: a dwelling can exist, be completed and even be leased without becoming executable household access. For wartime Black Detroiters, the effective housing inventory was constrained by vacancy, habitability, racial exclusion and the physical ability to occupy the unit.
 
 ### Rural Tennessee radio access, 1930–1931
 

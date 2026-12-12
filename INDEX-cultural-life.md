@@ -138,7 +138,7 @@ Use [`templates/cultural-work-life-slice.md`](templates/cultural-work-life-slice
 - [Grassroots VOCALOID creation and short social distance, China, 2016–2018](topics/grassroots-vocaloid-creation-and-short-social-distance-china-2016-2018.zh-CN.md)
 - [Exams, Educational Gates and Life-Course Transitions Index](INDEX-exams.md)
 - [Exam-season music source guide](sources/exam-season-music-source-guide-china.zh-CN.md)
-- [Graduation Notice / 《毕业通知》 case](topics/graduation-notice-song-campus-memory-and-virtual-singer-production-china-2023.zh-CN.md)
+- [Graduation Notice / 《毕业通知》 case](topics/graduation-notice-2023-campus-memory-virtual-singer-case.zh-CN.md)
 
 ### Literature context
 
