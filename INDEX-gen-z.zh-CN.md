@@ -22,6 +22,8 @@
 
 ## 跨时期主题
 
+- [从解构崇高到重估行动的可能：《高考恋爱一百天》的十年后日谈与青年生活视野（2014—2026）](topics/gaokao-love-decadal-afterlife-and-youth-agency-china-2014-2026.zh-CN.md) —— 对照作品及续作、反鸡汤文化、行动机会、多重历史时钟与读者重读；含证据边界和后续论坛语料研究设计。
+
 - [AI 作为认知基础设施](topics/ai-as-cognitive-infrastructure.zh-CN.md)
 - [从搜索到协作：当第一步变成向 AI 提问，什么变了？](topics/from-search-to-ai-collaboration.zh-CN.md)
 - [从按时的信息到环境化的信息](topics/from-scheduled-to-ambient-information.zh-CN.md)
