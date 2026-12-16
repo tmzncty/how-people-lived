@@ -22,6 +22,8 @@ For comparison across cohorts, see [Generational Life-Course Index](INDEX-genera
 
 ## Cross-period topics
 
+- [Gaokao Love 100 Days: decadal afterlife and youth agency in China, 2014–2026 (Chinese)](topics/gaokao-love-decadal-afterlife-and-youth-agency-china-2014-2026.zh-CN.md) — anti-success rhetoric, actionable futures, versioned endings, and multiple historical clocks.
+
 - [AI as cognitive infrastructure](topics/ai-as-cognitive-infrastructure.md)
 - [From search to collaboration: what changes when the first step is asking AI?](topics/from-search-to-ai-collaboration.md)
 - [From scheduled information to ambient information](topics/from-scheduled-to-ambient-information.md)
