@@ -36,6 +36,7 @@ They are not intended to give one universal history. Their job is to provide reu
 
 - [AI as cognitive infrastructure](ai-as-cognitive-infrastructure.md) — how generative AI becomes a default layer of explanation, drafting, verification and everyday work
 - [From search to collaboration](from-search-to-ai-collaboration.md) — how asking, synthesizing and evaluating shift when AI joins the work
+- [How did people write reports in 'ancient times'? Future archaeology of the generative-AI transition, 2026](pre-generative-ai-report-writing-as-future-archaeology-2026.zh-CN.md) — a Chinese-language case note separating satire, tool capabilities and the redistribution of report-writing labor
 - [Why discuss AI subjectivity at all? An everyday human–Agent case, 2026](why-discuss-ai-subjectivity-everyday-agent-relations-2026.zh-CN.md) — a contemporaneous Chinese-language case note tracing the question from adaptation and dissent to autonomy, authority, responsibility and the historical conditions that make "subjectivity" worth discussing
 
 ### Household survival and budget systems
