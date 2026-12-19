@@ -56,6 +56,12 @@
 
 ## 英国
 
+### 加的夫学校午餐与假期供餐，1947–1951
+
+[研究笔记](united-kingdom/cardiff-school-dinners-holiday-access-1947-1951.zh-CN.md)
+
+利用同时代议会行政统计比较加的夫与威尔士的学校午餐就餐率、收费及假期供餐中断，区分学期内利用与持续的家庭供餐可及性。
+
 ### 博尔顿的食品购物与家庭日常，1939 年夏
 
 [`united-kingdom/bolton-food-shopping-1939.zh-CN.md`](united-kingdom/bolton-food-shopping-1939.zh-CN.md)
