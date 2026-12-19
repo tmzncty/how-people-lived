@@ -72,6 +72,12 @@ Reconstructs cheap Great Eastern Railway commuting as a combined fare-and-timeta
 
 Key lesson: transport affordability is not only a fare-to-wage ratio; schedule compatibility and time costs determine whether a nominally cheap service is actually usable.
 
+### Cardiff school dinners and holiday access, 1947–1951 (Chinese original)
+
+[Research note](united-kingdom/cardiff-school-dinners-holiday-access-1947-1951.zh-CN.md)
+
+Uses contemporary parliamentary returns to compare school-dinner participation, charges and holiday-service interruption in Cardiff and Wales. The evidence distinguishes term-time use from continuous household access.
+
 ### Bolton food shopping and household routine, summer 1939
 
 [`united-kingdom/bolton-food-shopping-1939.md`](united-kingdom/bolton-food-shopping-1939.md)
