@@ -140,6 +140,14 @@ Reconstructs the overlap between delivered ice, household iceboxes and growing e
 
 Key lesson: a new appliance replaces not only an object but a service network and a set of household routines.
 
+### Garrett County bookmobile access and winter interruption, 1948–1951
+
+[`united-states/garrett-county-bookmobile-seasonal-access-1948-1951.zh-CN.md`](united-states/garrett-county-bookmobile-seasonal-access-1948-1951.zh-CN.md)
+
+Reconstructs a rural library interface from local newspaper procurement evidence and Maryland education reports: scheduled book delivery to communities and schools, seasonal suspension, and the creation of a fixed headquarters.
+
+Key lesson: a public knowledge resource may be geographically closer without being continuously available; service calendars and weather constrain borrowing separately from the existence of books.
+
 ## How future place entries should be organized
 
 A place entry should not attempt to summarize an entire society at once.
