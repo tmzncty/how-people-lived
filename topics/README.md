@@ -13,6 +13,7 @@ They are not intended to give one universal history. Their job is to provide reu
 - [Lighting and electrification](lighting-and-electrification.md) — candles, oil, gas, electric light, wiring, rural/urban electrification and the changing usable night
 - [Water, sanitation and toilets](water-sanitation-and-toilets.md) — carrying water, plumbing, shared facilities, sewers, bathing and the labor hidden behind a tap
 - [Cooking fuel and stoves](cooking-fuel-and-stoves.md) — wood, coal, gas, oil and electricity as household energy systems rather than just stove types
+- [Bathing and hot water](bathing-and-hot-water.md) — hot water, tubs, boilers/geysers, public baths and the transition from weekly bath to daily shower
 - [Post, telegraph and information delay](post-telegraph-and-information-delay.md) — collection schedules, last-mile delivery, telegrams and lived information speed
 - [Communication and the cost of living far away](communication-and-the-cost-of-living-far-away.md) — how telephone access, job information and family contact can make migration itself easier
 - [Money across distance: remittance, family support and financial reachability](money-across-distance-remittance-family-support-and-financial-reachability-china-1980-2026.zh-CN.md) — how postal/electronic remittance, rural card cash-out, Web/mobile payment, kinship delegation and institutional transfers changed whether people living away could continue supporting family at home
