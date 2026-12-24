@@ -50,6 +50,7 @@ They are not intended to give one universal history. Their job is to provide reu
 ### Movement systems
 
 - [Bicycles and ordinary mobility](bicycles-and-ordinary-mobility.md) — a bicycle turned a 6 km walk into a 25-minute trip: prices against wages, loads, children, parking and theft in the 1890s US/UK, China and the Netherlands/Denmark
+- [Tram and streetcar: how a rail in the street changed the ordinary radius and timetable](tram-and-streetcar.md) — 1878–1908 UK Board of Trade series and the US 1902 Census of Street and Electric Railways: a flat 5-cent fare, 22% free transfers, 8.22 mph Chicago schedule speed, 35% of a day's passengers in five peak hours, "the poor can not spare the time for railway rides"; Shanghai 1908–1975 and Beijing 1924–1966
 - [Flying before pressurization: what a 1930s airline passenger actually experienced](air-travel-passenger-experience-1930s.md) — who could afford to fly, cabin noise and airsickness, luxury service, multi-day long-distance itineraries, weather delays, the DC-3 transition and the late-decade technological frontier of pressurization
 - [Travel as temporary life: tickets, baggage, transfers, hotels and waiting](travel-as-temporary-life-tickets-baggage-transfers-hotels-and-waiting.md) — a reusable door-to-door journey stack, beginning with 1930s aviation: special trains, passenger/baggage weighing, docks, hotels, stopovers, delay and the last mile
 
