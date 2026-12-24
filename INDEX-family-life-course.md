@@ -53,7 +53,7 @@ Source:
 
 ## Childcare as work infrastructure
 
-- [From nurseries to childcare points: childcare slots, care-time compatibility and parental work executability](topics/childcare-slots-care-time-compatibility-and-parental-work-executability-china-1952-2026.zh-CN.md)
+- [From nurseries to childcare points: childcare slots, care-time compatibility and parental work executability](topics/childcare-slots-care-time-compatibility-and-parental-work-executability-china-1952-2026.md)
 
 Childcare is not only a child-development question. It can determine whether adults can keep a job, migrate, survive school holidays, or return to work after birth.
 
@@ -134,7 +134,7 @@ So age 60 can mean retirement, continued work, agricultural labor, grandchild ca
 ## Death, bereavement and household continuity
 
 - [Living with death: mortality, bereavement, burial and ordinary life](topics/living-with-death-mortality-bereavement-burial-and-ordinary-life.md)
-- [Death as household work: posthumous identity and kinless administration](topics/death-as-household-work-posthumous-identity-and-kinless-administration-china-1958-2026.zh-CN.md)
+- [Death as household work: posthumous identity and kinless administration](topics/death-as-household-work-posthumous-identity-and-kinless-administration-china-1958-2026.md)
 - [Death registration, online mourning and posthumous identity](topics/death-registration-online-mourning-digital-afterlife-and-posthumous-identity-china-1956-2026.zh-CN.md)
 - [Bai Baoguo, 2026: teacher labor, evaluation, and public memory after a death](topics/bai-baoguo-art-teaching-evaluation-public-letter-and-death-2026.zh-CN.md) — distinguish a confirmed death, contested letter, and unresolved causal questions
 

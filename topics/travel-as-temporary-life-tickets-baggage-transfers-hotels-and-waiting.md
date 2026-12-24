@@ -25,7 +25,7 @@ Related:
 
 - [Flying before pressurization: what a 1930s airline passenger actually experienced](air-travel-passenger-experience-1930s.md)
 - [Commuting, transport and the price of distance](commuting-and-the-price-of-distance.md)
-- [From ticket window to virtual waitlist: rail ticketing and mobility executability](from-ticket-window-to-virtual-waitlist-rail-ticketing-and-mobility-executability-china-1980-2026.zh-CN.md)
+- [From ticket window to virtual waitlist: rail ticketing and mobility executability](from-ticket-window-to-virtual-waitlist-rail-ticketing-and-mobility-executability-china-1980-2026.md)
 
 ## 1. A journey can begin long before the vehicle you think you are taking
 

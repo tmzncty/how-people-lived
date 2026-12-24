@@ -166,7 +166,7 @@ This matters especially for students, migrant workers, travelers and collective-
 
 The detailed source slice is:
 
-- [`../sources/contemporaneous-prepaid-ip-telephone-cards-public-phone-bars-and-portable-long-distance-access-china-1999-2008.zh-CN.md`](../sources/contemporaneous-prepaid-ip-telephone-cards-public-phone-bars-and-portable-long-distance-access-china-1999-2008.zh-CN.md)
+- [`../sources/contemporaneous-prepaid-ip-telephone-cards-public-phone-bars-and-portable-long-distance-access-china-1999-2008.zh-CN.md`](../sources/contemporaneous-prepaid-ip-telephone-cards-public-phone-bars-and-portable-long-distance-access-china-1999-2008.md)
 
 Two distinctions should remain visible in future life slices:
 
@@ -199,7 +199,7 @@ someone pages me
 
 The detailed research slice is:
 
-- [`../sources/contemporaneous-pager-callback-choreography-and-web-email-bridges-china-1998-2001.zh-CN.md`](../sources/contemporaneous-pager-callback-choreography-and-web-email-bridges-china-1998-2001.zh-CN.md)
+- [`../sources/contemporaneous-pager-callback-choreography-and-web-email-bridges-china-1998-2001.zh-CN.md`](../sources/contemporaneous-pager-callback-choreography-and-web-email-bridges-china-1998-2001.md)
 
 This adds two distinctions to the communication timeline:
 
