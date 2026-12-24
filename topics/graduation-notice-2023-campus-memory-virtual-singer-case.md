@@ -7,7 +7,7 @@
 **Material:** WOVOP / Jiangqixuan, "Graduation Notice" (Biye Tongzhi), sung by Luo Tianyi, Yuezheng Ling, Yanhe and Yuezheng Longya  
 **Question:** what can a 2023 Chinese-language virtual-singer graduation song leave for campus life history, platform culture history and generational memory?
 
-This is a follow-up case note to [the "period song archive" from "Beijing East Road Days" to "Past Songs"](songs-as-everyday-life-archives-china-2010-2020.zh-CN.md).
+This is a follow-up case note to [the "period song archive" from "Beijing East Road Days" to "Past Songs"](songs-as-everyday-life-archives-china-2010-2020.md).
 
 It does not treat "Graduation Notice" as "the average mentality of students in 2023", but as a kind of **cultural recognisability material**: which campus scenes the creators thought would let listeners recognise "graduation" immediately, and what kind of digital production and platform distribution they used to organize that memory.
 
@@ -114,7 +114,7 @@ The repository's existing 2010 life slice records that "Beijing East Road Days" 
 See:
 
 - [Nanjing, 2010: future horizons of selective city high-school graduates](../places/china/nanjing-selective-high-school-graduate-future-horizons-2010.zh-CN.md)
-- [When a song becomes a period archive](songs-as-everyday-life-archives-china-2010-2020.zh-CN.md)
+- [When a song becomes a period archive](songs-as-everyday-life-archives-china-2010-2020.md)
 
 "Graduation Notice", by contrast, does not need a real class standing together in front of a microphone.
 

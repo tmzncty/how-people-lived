@@ -4,7 +4,7 @@ Research date: 2026-12-17. AI-assisted compilation, research notes, not a comple
 
 ## Scope and existing research
 
-This note supplements [the exam life history of the original work and the humanities-class arc](gaokao-love-100-days-and-humanities-class-interactive-exam-life-china-2014-2018.zh-CN.md) and [from the expansive future to the contingent future](from-expansive-future-to-contingent-future-2005-2026.zh-CN.md), without repeating their detailed institutional and statistical accounts. The cut is how the meaning of young people's action changes in the release, continuation and reception of the same cultural work across ten years. Only public material and plot summaries of the work are used; no private interviews, identities, device records or original chats are made public. The novel is fictional evidence; creators' statements, media reports, surveys and audience feedback are handled separately.
+This note supplements [the exam life history of the original work and the humanities-class arc](gaokao-love-100-days-and-humanities-class-interactive-exam-life-china-2014-2018.md) and [from the expansive future to the contingent future](from-expansive-future-to-contingent-future-2005-2026.zh-CN.md), without repeating their detailed institutional and statistical accounts. The cut is how the meaning of young people's action changes in the release, continuation and reception of the same cultural work across ten years. Only public material and plot summaries of the work are used; no private interviews, identities, device records or original chats are made public. The novel is fictional evidence; creators' statements, media reports, surveys and audience feedback are handled separately.
 
 ## 1. Three ages of reading
 
@@ -68,7 +68,7 @@ Stratified by 2012—2016, 2017—2019, 2020—2022, 2023—2024 and 2025—2026
 - S7 Production team's Steam announcement (launch controversy and updates): https://steamcommunity.com/app/347620/allnews/?l=schinese
 - S8 The Paper, 2019-05-13, Tieba historical posts temporarily inaccessible: https://m.thepaper.cn/yidian_promDetail.jsp?contid=3448442&from=yidian
 - S9 Ministry of Education, 2020-03-31, announcement on the national gaokao schedule: https://www.moe.gov.cn/jyb_xwfb/xw_zt/moe_357/jyzt_2020n/2020_zt03/yw/202003/t20200331_436662.html
-- [Existing entry and sources for the original work and its spin-off](gaokao-love-100-days-and-humanities-class-interactive-exam-life-china-2014-2018.zh-CN.md)
+- [Existing entry and sources for the original work and its spin-off](gaokao-love-100-days-and-humanities-class-interactive-exam-life-china-2014-2018.md)
 - [Long-term changes in future horizons and statistical sources](from-expansive-future-to-contingent-future-2005-2026.zh-CN.md)
 - [From search to AI collaboration](from-search-to-ai-collaboration.md)
 

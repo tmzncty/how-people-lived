@@ -14,6 +14,7 @@
 - [水、卫生设施与厕所](water-sanitation-and-toilets.zh-CN.md) — 挑水、管道、共用设施、下水道、洗浴，以及水龙头背后隐藏的劳动
 - [炊事燃料与炉灶](cooking-fuel-and-stoves.zh-CN.md) — 把木柴、煤炭、煤气、燃油与电力视为家庭能源系统，而不只是炉灶类型
 - [洗澡与热水](bathing-and-hot-water.zh-CN.md) — 热水、澡盆、锅炉／即热热水器、公共浴室，以及从每周一浴到每日淋浴的转变
+- [布、针线与成衣：普通人怎样穿上衣服，1850–1985](clothing-textiles-sewing-and-ready-to-wear.zh-CN.md) — 布料与服装价格对比工资、家庭缝制与缝纫机、修补与旧衣传递、成衣与邮购、制服、换季衣柜与鞋履（美国、英格兰、中国）
 - [邮政、电报与信息延迟](post-telegraph-and-information-delay.zh-CN.md) — 收件班次、最后一公里投递、电报，以及被亲身感知的信息速度
 - [通信与远方的生计成本](communication-and-the-cost-of-living-far-away.zh-CN.md) — 电话接入、工作信息与家庭联系如何让迁移本身变得更容易
 - [跨越距离的钱：汇款、家庭供养与金融可达性](money-across-distance-remittance-family-support-and-financial-reachability-china-1980-2026.zh-CN.md) — 邮政／电子汇款、农村银行卡取现、Web／移动支付、亲缘代办与制度性转移，如何改变在外生活的人能否继续供养家中

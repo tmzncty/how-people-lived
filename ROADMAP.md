@@ -52,12 +52,12 @@ Build topic notes that can be reused across many life slices.
 
 ### Clothing
 
-- [ ] textile prices
-- [ ] sewing and mending
-- [ ] ready-to-wear adoption
-- [ ] shoes
-- [ ] school/work uniforms
-- [ ] seasonal wardrobes
+- [x] textile prices — first note: US mail-order cloth prices, Rowntree York clothing minimums, China per-capita cloth quantities
+- [x] sewing and mending — same note: home sewing, sewing-machine entry and mending/hand-me-downs
+- [x] ready-to-wear adoption — same note: ready-made and mail order, urban first
+- [x] shoes — same note: boots/shoes prices and repair versus replacement; Chinese shoe evidence thin
+- [x] school/work uniforms — same note; school-uniform price data remain a gap
+- [x] seasonal wardrobes — same note: one winter coat as capital item
 
 ## Phase 3 — Time, work and money
 
