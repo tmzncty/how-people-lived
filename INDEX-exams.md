@@ -7,7 +7,7 @@ The current China-focused research line begins with **zhongkao / junior-secondar
 ## Start here
 
 - [考试季为什么会有自己的歌：中考、高考、毕业与人生分流的声音史，中国，1994–2026](topics/exam-season-soundscape-zhongkao-gaokao-china-1994-2026.md)
-- [从“喊楼”到送考：中高考如何被做成一套集体仪式，中国，2010–2026](topics/from-shout-building-to-exam-sendoff-ritualization-china-2010-2026.zh-CN.md) — traces student-led shout-building, final evening study, school institutionalization, “civilized” rituals, zhongkao/gaokao overlap and singing as an attention-management tool
+- [从“喊楼”到送考：中高考如何被做成一套集体仪式，中国，2010–2026](topics/from-shout-building-to-exam-sendoff-ritualization-china-2010-2026.md) — traces student-led shout-building, final evening study, school institutionalization, “civilized” rituals, zhongkao/gaokao overlap and singing as an attention-management tool
 - [《高考恋爱一百天》与《文科班篇》：把高考前一百天做成可以选择、可以失败、可以回看的生活](topics/gaokao-love-100-days-and-humanities-class-interactive-exam-life-china-2014-2018.zh-CN.md) — uses a visual novel and its official humanities-class spin-off to study countdown time, mock exams, tutoring, exam hotels, branching futures, media life and the gradual dissolution of a graduating class
 - [Exam-season music source guide](sources/exam-season-music-source-guide-china.md)
 - [Machine-readable exam-season song/event sample](data/china-exam-season-song-events.csv)
@@ -19,7 +19,7 @@ The current China-focused research line begins with **zhongkao / junior-secondar
 - [Parents and children's futures](topics/parents-and-childrens-futures.md)
 - [School-to-work transition as a life stage](topics/school-to-work-transition-as-a-life-stage.md)
 - [Career gaps, holding states and re-entry](topics/career-gaps-holding-states-reentry-and-discontinuous-life-courses-china-1997-2026.zh-CN.md) — includes exam preparation as a holding state
-- [Education re-entry, adult continuing learning and recursive life courses](topics/education-reentry-adult-continuing-learning-and-recursive-life-courses-china-1979-2026.zh-CN.md)
+- [Education re-entry, adult continuing learning and recursive life courses](topics/education-reentry-adult-continuing-learning-and-recursive-life-courses-china-1979-2026.md)
 
 ## Research program
 
@@ -64,7 +64,7 @@ Build life slices around:
 
 The exam should be studied as a **multi-month household and institutional process**, not only the hours spent in the exam room.
 
-The [shout-building and exam-sendoff deep dive](topics/from-shout-building-to-exam-sendoff-ritualization-china-2010-2026.zh-CN.md) now separates student-led rituals, school-curated rituals, song-as-signal, pressure-release claims, exam-day sendoff and inter-grade transmission.
+The [shout-building and exam-sendoff deep dive](topics/from-shout-building-to-exam-sendoff-ritualization-china-2010-2026.md) now separates student-led rituals, school-curated rituals, song-as-signal, pressure-release claims, exam-day sendoff and inter-grade transmission.
 
 The [*Gaokao.Love.100Days* / *Humanities Class* case](topics/gaokao-love-100-days-and-humanities-class-interactive-exam-life-china-2014-2018.zh-CN.md) adds a cultural-work layer: it asks how a hundred-day countdown can be represented as both a **decision system** and a **dense ordinary-life sequence** of mock exams, tutoring, classroom clearance, hotel booking, media use, family negotiation and peer-network dissolution.
 

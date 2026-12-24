@@ -670,9 +670,9 @@ Only a personal communication record spanning two or three decades like this can
 
 - [Communication and the cost of living far away](communication-and-the-cost-of-living-far-away.md)
 - [From scheduled information to ambient information](from-scheduled-to-ambient-information.md)
-- [Shared-terminal Internet access and place-bound connectivity](shared-terminal-internet-access-place-bound-connectivity-and-device-optionality-china-1987-2023.zh-CN.md)
-- [Home broadband and address-bound connectivity](home-broadband-address-bound-connectivity-installation-and-household-network-readiness-china-1999-2026.zh-CN.md)
-- [Queues, waiting and release-time synchronization](queues-waiting-release-time-synchronization-and-delegated-waiting-china-1980s-2026.zh-CN.md)
+- [Shared-terminal Internet access and place-bound connectivity](shared-terminal-internet-access-place-bound-connectivity-and-device-optionality-china-1987-2023.md)
+- [Home broadband and address-bound connectivity](home-broadband-address-bound-connectivity-installation-and-household-network-readiness-china-1999-2026.md)
+- [Queues, waiting and release-time synchronization](queues-waiting-release-time-synchronization-and-delegated-waiting-china-1980s-2026.md)
 
 For old-web technical states and archival gaps, see also the corresponding research note in `tmzncty/old-web-archaeology`:
 

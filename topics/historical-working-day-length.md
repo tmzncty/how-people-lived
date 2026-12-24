@@ -178,14 +178,14 @@ Adapted from the repository's seven-layer ladder for a work-time institution rat
 
 - [Time as a material resource](time-as-a-material-resource.md): the 24-hour allocation framework this note supplies working hours to.
 - [Commuting and the price of distance](commuting-and-the-price-of-distance.md): the travel block, including the 2018 and 2024 Chinese travel figures.
-- [Shift work, rotating calendars and social desynchronization, China 1952-2026](shift-work-rotating-calendars-and-social-desynchronization-china-1952-2026.zh-CN.md): why the same number of hours can fall in different places on the clock.
+- [Shift work, rotating calendars and social desynchronization, China 1952-2026](shift-work-rotating-calendars-and-social-desynchronization-china-1952-2026.md): why the same number of hours can fall in different places on the clock.
 - [Chicago women in candy factories, 1908-1910](../places/united-states/chicago-women-candy-factories-1908-1910.md): the seasonal rush week in full detail.
 - [Southern cotton mill family, 1908-1910](../places/united-states/southern-cotton-mill-family-1908-1910.md): a full-time cotton week near 59 hours.
 - [Bolton worktown working household, 1937-1938](../places/united-kingdom/bolton-worktown-working-household-1937-1938.md): a 1938 weaver's 48-hour attendance week and what piece rates did to it.
 - [Retirement as a life stage](retirement-as-a-life-stage.md): the other end of the working-year question.
 - [Multiple jobholding and schedule multiplexing](multiple-jobholding-side-work-income-stacking-and-schedule-multiplexing-china-1989-2026.zh-CN.md): how a second job fills the hours a first job leaves.
-- [Opening hours and asynchronous life administration](opening-hours-temporal-executability-and-asynchronous-life-administration-china-1987-2026.zh-CN.md): whether a rest day can be used depends on shops, banks and offices.
-- [Childcare slots and parental work executability](childcare-slots-care-time-compatibility-and-parental-work-executability-china-1952-2026.zh-CN.md): how a work schedule matches school and care hours.
+- [Opening hours and asynchronous life administration](opening-hours-temporal-executability-and-asynchronous-life-administration-china-1987-2026.md): whether a rest day can be used depends on shops, banks and offices.
+- [Childcare slots and parental work executability](childcare-slots-care-time-compatibility-and-parental-work-executability-china-1952-2026.md): how a work schedule matches school and care hours.
 - [Workplace location decoupling and work boundaries](workplace-location-decoupling-telecommuting-remote-work-and-work-boundaries-china-2000-2026.zh-CN.md): what happens to the boundary when the workplace leaves the building.
 - [Technology exists, does a person have it?](../foundations/technology-existence-vs-adoption.md): the ladder adapted in section 11.
 

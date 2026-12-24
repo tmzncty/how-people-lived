@@ -113,16 +113,16 @@ Keep entries centered on education, occupation, family, housing, consumption, ho
 - [x] rural parental educational aspirations, Gansu, early 2000s
 - [x] urban household saving and future burdens, 1995–2005
 - [ ] urban household, c. 1995: children, housing, transport, appliances and neighborhood life
-- [x] urban young adult, c. 2005: first job, housing, computers/mobile phones, marriage and parental transfers — [completed profile](places/china/urban-young-adult-life-horizons-2005.zh-CN.md)
+- [x] urban young adult, c. 2005: first job, housing, computers/mobile phones, marriage and parental transfers — [completed profile](places/china/urban-young-adult-life-horizons-2005.md)
 - [x] migrant worker, c. 1995 and c. 2005: dormitory, wages, communication, remittances and return plans — [completed profile](places/china/migrant-worker-life-horizons-1995-2005.zh-CN.md)
-- [x] first-generation university student, c. 2000–2005 — [completed profile](places/china/first-generation-university-student-life-horizons-2000-2005.zh-CN.md)
+- [x] first-generation university student, c. 2000–2005 — [completed profile](places/china/first-generation-university-student-life-horizons-2000-2005.md)
 - [ ] first commercial-home buyer cohort
 - [ ] marriage and housing readiness by city and income
 - [ ] first voluntary job-change narratives
 - [ ] rural parents, c. 1995: how migration changes hopes for children
 - [ ] adulthood milestones across 1980 / 1990 / 2000 / 2005 with timing data
 - [ ] parental financial support for housing, 2000–2010
-- [x] transition from parent-supported education to child-supported old age — [completed synthesis: support overlap and channel-specific reversal](topics/intergenerational-support-overlap-flow-reversal-and-multigenerational-horizons-china-1989-2024.zh-CN.md)
+- [x] transition from parent-supported education to child-supported old age — [completed synthesis: support overlap and channel-specific reversal](topics/intergenerational-support-overlap-flow-reversal-and-multigenerational-horizons-china-1989-2024.md)
 
 ### Cross-period comparison files
 
@@ -139,8 +139,8 @@ Keep entries centered on education, occupation, family, housing, consumption, ho
 - [x] When does communication reduce the social cost of migration?
 - [ ] When does migration become a normal stage rather than a permanent rupture?
 - [ ] When does a parent's support for a child extend from childhood into housing and early marriage?
-- [x] When does the child-to-parent flow reverse? — [answer: no single household-wide flip; reversals are channel- and event-specific](topics/intergenerational-support-overlap-flow-reversal-and-multigenerational-horizons-china-1989-2024.zh-CN.md)
-- [x] How many future generations is one household financially planning for at once? — [three-generation overlap is directly visible in 2007, 2019 and 2024 evidence](topics/intergenerational-support-overlap-flow-reversal-and-multigenerational-horizons-china-1989-2024.zh-CN.md)
+- [x] When does the child-to-parent flow reverse? — [answer: no single household-wide flip; reversals are channel- and event-specific](topics/intergenerational-support-overlap-flow-reversal-and-multigenerational-horizons-china-1989-2024.md)
+- [x] How many future generations is one household financially planning for at once? — [three-generation overlap is directly visible in 2007, 2019 and 2024 evidence](topics/intergenerational-support-overlap-flow-reversal-and-multigenerational-horizons-china-1989-2024.md)
 
 ## Historical-break method
 

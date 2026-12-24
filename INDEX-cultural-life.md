@@ -31,7 +31,7 @@ This is the existing literature-context method used in:
 For screen fiction, the repository already has a more explicit representation method:
 
 - [Fiction as ordinary-life evidence: narrative baselines, class normalization, and latent identity stacks](topics/fiction-as-ordinary-life-evidence-narrative-baselines-and-latent-identity-stacks.md) — introduces F1/F2/F3/F4 representation roles and pilot cases including *Home with Kids / 家有儿女*, *Big-Eared Tutu / 大耳朵图图*, *Malcolm in the Middle* and *Everybody Hates Chris*.
-- [《温州一家人》：把一家人拆开以后](topics/wenzhou-family-retrospective-period-drama-mobility-family-separation-and-life-horizons-1980s-2012.zh-CN.md) — a standalone F4 retrospective-period case on migration, entrepreneurship, family separation and life horizons.
+- [《温州一家人》：把一家人拆开以后](topics/wenzhou-family-retrospective-period-drama-mobility-family-separation-and-life-horizons-1980s-2012.md) — a standalone F4 retrospective-period case on migration, entrepreneurship, family separation and life horizons.
 
 ### 2. Work as lived cultural practice
 
@@ -130,15 +130,15 @@ Use [`templates/cultural-work-life-slice.md`](templates/cultural-work-life-slice
 ### Screen fiction and representation
 
 - [Fiction as ordinary-life evidence: narrative baselines, class normalization, and latent identity stacks](topics/fiction-as-ordinary-life-evidence-narrative-baselines-and-latent-identity-stacks.md) — screen-fiction method plus *家有儿女*, *大耳朵图图* and U.S. sitcom pilot comparisons.
-- [《温州一家人》：把一家人拆开以后](topics/wenzhou-family-retrospective-period-drama-mobility-family-separation-and-life-horizons-1980s-2012.zh-CN.md) — retrospective television drama as evidence for how 2012 narrativized three decades of migration, entrepreneurship and family separation.
+- [《温州一家人》：把一家人拆开以后](topics/wenzhou-family-retrospective-period-drama-mobility-family-separation-and-life-horizons-1980s-2012.md) — retrospective television drama as evidence for how 2012 narrativized three decades of migration, entrepreneurship and family separation.
 
 ### Songs, sound and cultural production
 
 - [Songs as everyday-life archives: from *Beijing East Road* to *Past Song*, 2010–2020](topics/songs-as-everyday-life-archives-china-2010-2020.zh-CN.md)
-- [Grassroots VOCALOID creation and short social distance, China, 2016–2018](topics/grassroots-vocaloid-creation-and-short-social-distance-china-2016-2018.zh-CN.md)
+- [Grassroots VOCALOID creation and short social distance, China, 2016–2018](topics/grassroots-vocaloid-creation-and-short-social-distance-china-2016-2018.md)
 - [Exams, Educational Gates and Life-Course Transitions Index](INDEX-exams.md)
 - [Exam-season music source guide](sources/exam-season-music-source-guide-china.md)
-- [Graduation Notice / 《毕业通知》 case](topics/graduation-notice-2023-campus-memory-virtual-singer-case.zh-CN.md)
+- [Graduation Notice / 《毕业通知》 case](topics/graduation-notice-2023-campus-memory-virtual-singer-case.md)
 
 ### Literature context
 

@@ -70,7 +70,7 @@ This topic should be read together with grandparent care and paid domestic servi
 
 ## Paid domestic service as household and care infrastructure
 
-- [From “finding a nanny” to domestic-service platforms: paid household labor, care addressability, time outsourcing and trust infrastructure](topics/paid-domestic-service-care-labor-addressability-household-time-outsourcing-and-trust-infrastructure-china-1984-2026.zh-CN.md)
+- [From “finding a nanny” to domestic-service platforms: paid household labor, care addressability, time outsourcing and trust infrastructure](topics/paid-domestic-service-care-labor-addressability-household-time-outsourcing-and-trust-infrastructure-china-1984-2026.md)
 
 Paid domestic service is not merely a consumer service. It can determine whether another adult can stay in paid work, migrate, care for several generations, or keep a household running through illness, childbirth or schedule mismatch.
 
@@ -88,7 +88,7 @@ This topic should be read with childcare, grandparent care, migration, informal 
 
 ## Distributed parenting and remote care
 
-- [From “parents on the phone” to mediated co-presence: care bandwidth, caregiver relay and the physical-actuator gap](topics/remote-parenting-left-behind-children-care-bandwidth-and-mediated-copresence-china-1995-2026.zh-CN.md) — how telephone, school video rooms, QQ/WeChat, asynchronous voice, location, transfers and shared digital activity let migrant parents keep participating in family life while grandparents, teachers and other nearby adults remained necessary for embodied care
+- [From “parents on the phone” to mediated co-presence: care bandwidth, caregiver relay and the physical-actuator gap](topics/remote-parenting-left-behind-children-care-bandwidth-and-mediated-copresence-china-1995-2026.md) — how telephone, school video rooms, QQ/WeChat, asynchronous voice, location, transfers and shared digital activity let migrant parents keep participating in family life while grandparents, teachers and other nearby adults remained necessary for embodied care
 
 A geographically separated household should not be modeled as either simply “together” or “broken apart.” Ask which parental functions can travel through communication and payment rails, and which still require a person next to the child.
 

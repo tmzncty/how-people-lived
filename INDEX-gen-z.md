@@ -22,13 +22,13 @@ For comparison across cohorts, see [Generational Life-Course Index](INDEX-genera
 
 ## Cross-period topics
 
-- [Gaokao Love 100 Days: decadal afterlife and youth agency in China, 2014–2026 (Chinese)](topics/gaokao-love-decadal-afterlife-and-youth-agency-china-2014-2026.zh-CN.md) — anti-success rhetoric, actionable futures, versioned endings, and multiple historical clocks.
+- [Gaokao Love 100 Days: decadal afterlife and youth agency in China, 2014–2026 (Chinese)](topics/gaokao-love-decadal-afterlife-and-youth-agency-china-2014-2026.md) — anti-success rhetoric, actionable futures, versioned endings, and multiple historical clocks.
 
 - [AI as cognitive infrastructure](topics/ai-as-cognitive-infrastructure.md)
 - [From search to collaboration: what changes when the first step is asking AI?](topics/from-search-to-ai-collaboration.md)
 - [From scheduled information to ambient information](topics/from-scheduled-to-ambient-information.md)
 - [Songs as everyday-life archives: from *Beijing East Road* to *Past Song*, 2010–2020](topics/songs-as-everyday-life-archives-china-2010-2020.zh-CN.md) — uses songs to recover media objects, youth time horizons, platform transitions and the moment a generation begins treating its own recent past as history
-- [*Graduation Notice* (2023): when graduation memory is sung by virtual singers](topics/graduation-notice-2023-campus-memory-virtual-singer-case.zh-CN.md) — a focused case on campus-memory scenes, virtual-singer production, platform semantics, deletion/re-upload and the limits of treating a song as a cohort survey
+- [*Graduation Notice* (2023): when graduation memory is sung by virtual singers](topics/graduation-notice-2023-campus-memory-virtual-singer-case.md) — a focused case on campus-memory scenes, virtual-singer production, platform semantics, deletion/re-upload and the limits of treating a song as a cohort survey
 - [Optionality as a life goal](topics/optionality-as-a-life-goal.md)
 - [When did liking your job become a reason to leave?](topics/when-did-liking-your-job-become-a-reason-to-leave.md)
 
