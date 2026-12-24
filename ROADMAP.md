@@ -141,7 +141,7 @@ Death should not appear only as the final endpoint of a life course. Build compa
 - [x] establish the living-with-death research framework
 - [x] connect modern death administration and digital afterlife notes
 - [ ] age-specific mortality and life-table source guide
-- [ ] infant and child death as household experience
+- [x] infant and child death as household experience — first comparative note (England and Wales, US, China, c. 1900–2024)
 - [ ] widowhood, orphanhood and replacement household labor
 - [ ] dying at home versus institutional dying
 - [ ] body handling, funeral labor and funeral cost by place/period
