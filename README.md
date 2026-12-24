@@ -42,9 +42,9 @@ It is also a **context companion for reading literature**. If a novel mentions a
 ### Death, loss and household continuity
 
 - [Living with death: mortality, bereavement, burial and ordinary life](topics/living-with-death-mortality-bereavement-burial-and-ordinary-life.md)
-- [Death as household work](topics/death-as-household-work-posthumous-identity-and-kinless-administration-china-1958-2026.zh-CN.md)
+- [Death as household work](topics/death-as-household-work-posthumous-identity-and-kinless-administration-china-1958-2026.md)
 - [A piano teacher, institutional evaluation, and contested memory after death: Bai Baoguo, 2026](topics/bai-baoguo-art-teaching-evaluation-public-letter-and-death-2026.zh-CN.md) — a source-separated case note on art teaching, metrics, public claims and grief
-- [From a person to a record: Nazino, administrative sorting, forced movement and statistical disappearance](topics/from-person-to-record-administrative-sorting-deportation-and-statistical-disappearance-nazino-1933.zh-CN.md)
+- [From a person to a record: Nazino, administrative sorting, forced movement and statistical disappearance](topics/from-person-to-record-administrative-sorting-deportation-and-statistical-disappearance-nazino-1933.md)
 
 ### Literature
 

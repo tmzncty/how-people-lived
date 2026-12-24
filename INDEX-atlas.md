@@ -50,7 +50,7 @@ Follow:
 Start with:
 
 - [Living with death: mortality, bereavement, burial and ordinary life](topics/living-with-death-mortality-bereavement-burial-and-ordinary-life.md)
-- [Death as household work](topics/death-as-household-work-posthumous-identity-and-kinless-administration-china-1958-2026.zh-CN.md)
+- [Death as household work](topics/death-as-household-work-posthumous-identity-and-kinless-administration-china-1958-2026.md)
 
 This branch asks a question that a life-course atlas can otherwise accidentally hide:
 
