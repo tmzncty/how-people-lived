@@ -58,6 +58,7 @@ They are not intended to give one universal history. Their job is to provide reu
 
 - [The 24-hour life: time as a material resource](time-as-a-material-resource.md) — who controls the hours of the day and how technology shifts rather than simply removes labor
 - [The working day and the working year: hours, rest days and the usable day, 1600s–2026](historical-working-day-length.md) — 12–14 hour factory days, the eight-hour movement, China's 1994/1995 44-to-40-hour and two-day-weekend rules, and 49.0/48.6 measured weekly hours against a 40-hour standard
+- [Retirement, pensions and old age: Britain, Germany, the United States and China, 1889–2025](retirement.md) — statutory pension ages vs actual exit from work, contributory and non-contributory schemes, rural old age without retirement, replacement rates and family support
 - [Unpaid labor, care and the hidden household shift](unpaid-labor-and-care-time.md) — housework, childcare, elder care, grandparent care and gendered time budgets
 - [Commuting, transport and the price of distance](commuting-and-the-price-of-distance.md) — door-to-door time, travel energy, family distance and how mobile connectivity changes transit time
 - [From airborne ocean liner to time compression: Boeing 377 and jet-age travel](from-airborne-ocean-liner-to-time-compression-stratocruiser-and-jet-travel-1949-1960.md) — how berths, lounges, fares, maintenance burdens and the 707 transition changed whether a long-distance flight was a place to live for a night or a block of time to compress
