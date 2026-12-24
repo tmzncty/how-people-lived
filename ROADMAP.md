@@ -47,7 +47,7 @@ Build topic notes that can be reused across many life slices.
 - [x] cooling and electric fans — first note (US/China fan and air-conditioner ownership, prices; pre-machine cooling)
 - [x] lighting: candle, oil, gas, electric — first general note
 - [ ] furniture
-- [ ] sleeping arrangements
+- [x] sleeping arrangements — first comparative note (England and Wales, US, northern China)
 - [ ] rent and home ownership
 
 ### Clothing
