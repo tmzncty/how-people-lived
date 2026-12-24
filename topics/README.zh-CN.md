@@ -16,6 +16,7 @@
 - [洗澡与热水](bathing-and-hot-water.zh-CN.md) — 热水、澡盆、锅炉／即热热水器、公共浴室，以及从每周一浴到每日淋浴的转变
 - [布、针线与成衣：普通人怎样穿上衣服，1850–1985](clothing-textiles-sewing-and-ready-to-wear.zh-CN.md) — 布料与服装价格对比工资、家庭缝制与缝纫机、修补与旧衣传递、成衣与邮购、制服、换季衣柜与鞋履（美国、英格兰、中国）
 - [房屋取暖与燃料](heating-houses-and-fuel.zh-CN.md) — 明火、炉灶与集中供暖；煤改气／油的燃料转换；室温、燃料支出与谁在搬煤（美国、英国、中国北方）
+- [睡在哪里：谁共用一张床、一间房和一铺炕](sleeping-arrangements.zh-CN.md) — 共床与法定房间／面积标准、中国北方的炕、从共用房间到多余卧室的转变，以及时间利用调查关于睡眠与夜间照护记录了什么、没记录什么（英格兰与威尔士、美国、中国）
 - [纳凉与电风扇](cooling-and-electric-fans.zh-CN.md) — 遮荫、门廊、手扇与拉扇劳动、冰与冷饮、美中两地的电风扇与窗式空调，附保有量和价格锚点
 - [邮政、电报与信息延迟](post-telegraph-and-information-delay.zh-CN.md) — 收件班次、最后一公里投递、电报，以及被亲身感知的信息速度
 - [通信与远方的生计成本](communication-and-the-cost-of-living-far-away.zh-CN.md) — 电话接入、工作信息与家庭联系如何让迁移本身变得更容易
