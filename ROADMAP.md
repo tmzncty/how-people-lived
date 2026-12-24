@@ -34,7 +34,7 @@ Build topic notes that can be reused across many life slices.
 - [ ] ovens, stoves and rice cookers by region
 - [x] water supply and carrying water — first general note
 - [x] toilets, sewage and waste removal — first general note
-- [ ] bathing and hot water
+- [x] bathing and hot water — first comparative note (US/UK plumbing, baths and heaters; China urban water-heater ownership)
 - [ ] dishwashing
 - [ ] food markets and shopping frequency
 - [ ] canning, salting, drying, pickling and iceboxes
