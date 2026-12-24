@@ -20,7 +20,7 @@ hearing there are opportunities in another city
 It overlaps with existing topics in the repository, but the unit of research is different:
 
 - [`communication-and-the-cost-of-living-far-away.md`](communication-and-the-cost-of-living-far-away.md) studies how communications lower the cost of living away from home;
-- [`searchable-city-routefinding-local-search-and-navigation-china-1983-2026.zh-CN.md`](searchable-city-routefinding-local-search-and-navigation-china-1983-2026.zh-CN.md) studies how unfamiliar cities became searchable and calculable;
+- [`searchable-city-routefinding-local-search-and-navigation-china-1983-2026.zh-CN.md`](searchable-city-routefinding-local-search-and-navigation-china-1983-2026.md) studies how unfamiliar cities became searchable and calculable;
 - [`when-did-changing-jobs-become-normal.md`](when-did-changing-jobs-become-normal.md) studies how changing employer changed from a major rupture into an ordinary career move;
 - this topic studies: **when the city itself became an operable variable in career choice.**
 

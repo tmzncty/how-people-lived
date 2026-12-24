@@ -64,8 +64,8 @@ In real schools, the hundred-day oath rally, countdown boards, hundred-day mobil
 
 This repository has already preserved such institutional time in the following studies:
 
-- [Why the examination season has its own songs: a sound history of the zhongkao, gaokao, graduation and the sorting of life paths, China, 1994–2026](exam-season-soundscape-zhongkao-gaokao-china-1994-2026.zh-CN.md)
-- [From "shouting at the building" to seeing candidates off: how the zhongkao and gaokao were made into a set of collective rituals, China, 2010–2026](from-shout-building-to-exam-sendoff-ritualization-china-2010-2026.zh-CN.md)
+- [Why the examination season has its own songs: a sound history of the zhongkao, gaokao, graduation and the sorting of life paths, China, 1994–2026](exam-season-soundscape-zhongkao-gaokao-china-1994-2026.md)
+- [From "shouting at the building" to seeing candidates off: how the zhongkao and gaokao were made into a set of collective rituals, China, 2010–2026](from-shout-building-to-exam-sendoff-ritualization-china-2010-2026.md)
 
 "Gaokao Love 100 Days" does something further and rather special:
 
@@ -678,8 +678,8 @@ A private archive can preserve platform content that has disappeared, but the pr
 ## Related repository material
 
 - [Exams, Educational Gates and Life-Course Transitions Index](../INDEX-exams.md)
-- [Why the examination season has its own songs: a sound history of the zhongkao, gaokao, graduation and the sorting of life paths, China, 1994–2026](exam-season-soundscape-zhongkao-gaokao-china-1994-2026.zh-CN.md)
-- [From "shouting at the building" to seeing candidates off: how the zhongkao and gaokao were made into a set of collective rituals, China, 2010–2026](from-shout-building-to-exam-sendoff-ritualization-china-2010-2026.zh-CN.md)
+- [Why the examination season has its own songs: a sound history of the zhongkao, gaokao, graduation and the sorting of life paths, China, 1994–2026](exam-season-soundscape-zhongkao-gaokao-china-1994-2026.md)
+- [From "shouting at the building" to seeing candidates off: how the zhongkao and gaokao were made into a set of collective rituals, China, 2010–2026](from-shout-building-to-exam-sendoff-ritualization-china-2010-2026.md)
 - [Nanjing, 2010: future horizons of graduates of a selective urban high school](../places/china/nanjing-selective-high-school-graduate-future-horizons-2010.zh-CN.md)
 - [When did university become an ordinary life option?](when-did-university-become-an-ordinary-life-option.md)
 - [Parents and children's futures](parents-and-childrens-futures.md)

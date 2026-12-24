@@ -6,7 +6,7 @@
 **Time:** 2016—2018, with particular attention to the platform ecology around 2017  
 **Question:** When a song no longer had to enter a record company, find a real singer and go through a professional recording system before it could have a "voice", what new creative possibilities did ordinary internet users gain? And what changed in the social distance between creators, listeners and commenters?
 
-This note is a companion explanation to [When a song becomes an archive of an era](songs-as-everyday-life-archives-china-2010-2020.zh-CN.md). The former mainly discussed what information about daily life songs can preserve; this one asks further: **why could that era grow so many songs that differ greatly from each other.**
+This note is a companion explanation to [When a song becomes an archive of an era](songs-as-everyday-life-archives-china-2010-2020.md). The former mainly discussed what information about daily life songs can preserve; this one asks further: **why could that era grow so many songs that differ greatly from each other.**
 
 This is not to romanticise "amateur creation" as more authentic than commercial music, nor to prove that every listener knew a creator. What really deserves preserving is a relation of production: in part of the Chinese-language VOCALOID community of the mid-2010s, the producers and consumers of works were not steadily divided into two distant groups.
 
@@ -288,7 +288,7 @@ It focuses on: **whether an ordinary person at that time really had the practica
 
 ## Related entries
 
-- [When a song becomes an archive of an era: from "The Days on Beijing East Road" to "Songs of the Past"](songs-as-everyday-life-archives-china-2010-2020.zh-CN.md)
+- [When a song becomes an archive of an era: from "The Days on Beijing East Road" to "Songs of the Past"](songs-as-everyday-life-archives-china-2010-2020.md)
 - [Owned media versus platform access](owned-media-vs-platform-access.md)
 - [From reader letters to personal pages: self-publishing and platformed public identity](personal-homepages-self-publishing-and-platformed-public-identity-china-1980-2026.md)
 - [Stranger life scripts, forums and alternative life-course visibility](stranger-life-scripts-forums-peer-advice-and-alternative-life-course-visibility-china-1980-2026.zh-CN.md)
