@@ -680,7 +680,7 @@ A private archive can preserve platform content that has disappeared, but the pr
 - [Exams, Educational Gates and Life-Course Transitions Index](../INDEX-exams.md)
 - [Why the examination season has its own songs: a sound history of the zhongkao, gaokao, graduation and the sorting of life paths, China, 1994–2026](exam-season-soundscape-zhongkao-gaokao-china-1994-2026.md)
 - [From "shouting at the building" to seeing candidates off: how the zhongkao and gaokao were made into a set of collective rituals, China, 2010–2026](from-shout-building-to-exam-sendoff-ritualization-china-2010-2026.md)
-- [Nanjing, 2010: future horizons of graduates of a selective urban high school](../places/china/nanjing-selective-high-school-graduate-future-horizons-2010.zh-CN.md)
+- [Nanjing, 2010: future horizons of graduates of a selective urban high school](../places/china/nanjing-selective-high-school-graduate-future-horizons-2010.md)
 - [When did university become an ordinary life option?](when-did-university-become-an-ordinary-life-option.md)
 - [Parents and children's futures](parents-and-childrens-futures.md)
 - [Owned media versus platform access](owned-media-vs-platform-access.md)

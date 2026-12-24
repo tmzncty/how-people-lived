@@ -121,7 +121,7 @@ To avoid writing this case as abstract commentary on institutions, verifiable ev
 ## 7. Connections to existing research in the repository
 
 - [Living with death: mortality, bereavement, bodily disposal and ordinary life](living-with-death-mortality-bereavement-burial-and-ordinary-life.md): this note adds the post-death public narrative and occupational memory to its life-course and social consequences.
-- [How much work remains after death](death-as-household-work-posthumous-identity-and-kinless-administration-china-1958-2026.zh-CN.md): that note deals with the posthumous affairs of relatives and institutions; this note deals with the boundaries of evidence, complaint and public memory after death.
+- [How much work remains after death](death-as-household-work-posthumous-identity-and-kinless-administration-china-1958-2026.md): that note deals with the posthumous affairs of relatives and institutions; this note deals with the boundaries of evidence, complaint and public memory after death.
 - [From "knowing you have rights" to "actually being able to end a work relationship"](from-labor-rights-information-to-claim-executability-workplace-disputes-evidence-and-employment-exit-china-1993-2026.zh-CN.md): compares whether a worker can obtain documents, appeal and seek review; the legal relationship of university employment cannot be directly equated with an ordinary enterprise employment relationship.
 - [After diagnosis, how life scripts are rewritten](chronic-illness-parallel-calendars-patient-peer-networks-and-life-course-rerouting-china-1989-2026.zh-CN.md): notes that health and occupational schedules may affect each other, but the mechanism of that topic must not be applied directly to this teacher.
 

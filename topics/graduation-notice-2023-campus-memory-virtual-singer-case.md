@@ -113,7 +113,7 @@ The repository's existing 2010 life slice records that "Beijing East Road Days" 
 
 See:
 
-- [Nanjing, 2010: future horizons of selective city high-school graduates](../places/china/nanjing-selective-high-school-graduate-future-horizons-2010.zh-CN.md)
+- [Nanjing, 2010: future horizons of selective city high-school graduates](../places/china/nanjing-selective-high-school-graduate-future-horizons-2010.md)
 - [When a song becomes a period archive](songs-as-everyday-life-archives-china-2010-2020.md)
 
 "Graduation Notice", by contrast, does not need a real class standing together in front of a microphone.

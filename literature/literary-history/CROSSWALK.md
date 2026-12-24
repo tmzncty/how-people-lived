@@ -1,7 +1,7 @@
 # Literary history → history of everyday life: research mapping table
 
 Status: working crosswalk / research routing map  
-Parent: [`README.zh-CN.md`](README.zh-CN.md)
+Parent: [`README.zh-CN.md`](README.md)
 
 This table is neither a new literary-history catalogue nor another copy of what is in `The-Paper-Cosmos`. Its function is: when a "human question" appears in literary history, to judge what historical question it should be converted into in `how-people-lived`, what evidence should be sought, and which kind of research page it should finally land on.
 
@@ -62,7 +62,7 @@ The four cards can be merged into one page, or split apart when there is enough 
 
 ### Literary practice
 
-- [`../practices/README.zh-CN.md`](../practices/README.zh-CN.md): an outline of literary practice.
+- [`../practices/README.zh-CN.md`](../practices/README.md): an outline of literary practice.
 - [`../../topics/from-mail-submission-to-serialized-platform-authorship-publishing-addressability-reader-feedback-and-second-careers-china-1980-2026.zh-CN.md`](../../topics/from-mail-submission-to-serialized-platform-authorship-publishing-addressability-reader-feedback-and-second-careers-china-1980-2026.zh-CN.md): from postal submission to platform serialisation.
 
 ### Generational memory and "possible lives"
