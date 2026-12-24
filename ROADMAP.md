@@ -81,7 +81,7 @@ The aim is to be able to answer: **where did a person's 24 hours go?**
 - [x] bicycles — first note (1890s US/UK prices, China ownership series, Netherlands/Denmark present-day)
 - [x] horse omnibus — initial London evidence
 - [ ] horse and carriage more broadly
-- [ ] tram and streetcar
+- [x] tram and streetcar — first comparative note (US 1902 census, UK 1878–1908, Shanghai/Beijing/Tianjin/Harbin)
 - [ ] railway classes and fares — first workmen's-fare/schedule case added; broader class and fare coverage still needed
 - [ ] steamship classes and timetables
 - [ ] buses
