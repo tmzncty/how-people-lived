@@ -15,6 +15,8 @@
 - [炊事燃料与炉灶](cooking-fuel-and-stoves.zh-CN.md) — 把木柴、煤炭、煤气、燃油与电力视为家庭能源系统，而不只是炉灶类型
 - [洗澡与热水](bathing-and-hot-water.zh-CN.md) — 热水、澡盆、锅炉／即热热水器、公共浴室，以及从每周一浴到每日淋浴的转变
 - [布、针线与成衣：普通人怎样穿上衣服，1850–1985](clothing-textiles-sewing-and-ready-to-wear.zh-CN.md) — 布料与服装价格对比工资、家庭缝制与缝纫机、修补与旧衣传递、成衣与邮购、制服、换季衣柜与鞋履（美国、英格兰、中国）
+- [房屋取暖与燃料](heating-houses-and-fuel.zh-CN.md) — 明火、炉灶与集中供暖；煤改气／油的燃料转换；室温、燃料支出与谁在搬煤（美国、英国、中国北方）
+- [纳凉与电风扇](cooling-and-electric-fans.zh-CN.md) — 遮荫、门廊、手扇与拉扇劳动、冰与冷饮、美中两地的电风扇与窗式空调，附保有量和价格锚点
 - [邮政、电报与信息延迟](post-telegraph-and-information-delay.zh-CN.md) — 收件班次、最后一公里投递、电报，以及被亲身感知的信息速度
 - [通信与远方的生计成本](communication-and-the-cost-of-living-far-away.zh-CN.md) — 电话接入、工作信息与家庭联系如何让迁移本身变得更容易
 - [跨越距离的钱：汇款、家庭供养与金融可达性](money-across-distance-remittance-family-support-and-financial-reachability-china-1980-2026.zh-CN.md) — 邮政／电子汇款、农村银行卡取现、Web／移动支付、亲缘代办与制度性转移，如何改变在外生活的人能否继续供养家中
@@ -47,6 +49,7 @@
 
 ### 移动系统
 
+- [自行车与普通人的移动](bicycles-and-ordinary-mobility.zh-CN.md) — 自行车如何把 6 公里步行变成 25 分钟行程：1890s 美英、中国与荷兰／丹麦的价格—工资比、载货、带孩子、停车与失窃
 - [增压座舱之前坐飞机：1930 年代航空公司旅客真正经历了什么](air-travel-passenger-experience-1930s.zh-CN.md) — 谁负担得起飞行、机舱噪音与晕机、奢华服务、多日长途行程、天气延误、DC-3 转型，以及该年代末期的增压技术前沿
 - [作为临时生活的旅行：车票、行李、换乘、旅馆与等待](travel-as-temporary-life-tickets-baggage-transfers-hotels-and-waiting.zh-CN.md) — 一套可复用的门到门旅程栈，从 1930 年代航空讲起：专列、旅客／行李过磅、码头、旅馆、中途停留、延误与最后一公里
 
