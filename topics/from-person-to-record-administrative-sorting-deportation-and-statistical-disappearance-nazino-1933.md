@@ -410,7 +410,7 @@ This is what really puts the "administrative system" back into ordinary people's
 - [Living with Death: Mortality, Bereavement, Burial, and Ordinary Life](living-with-death-mortality-bereavement-burial-and-ordinary-life.md)
 - [How Much Work Remains After Death: Family Closure, Posthumous Identity, Online Memorials, and Support When There Are No Close Relatives](death-as-household-work-posthumous-identity-and-kinless-administration-china-1958-2026.md)
 - [Commuting, Transport, and the Price of Distance](commuting-and-the-price-of-distance.md)
-- [Queues, Waiting, Release, Time Synchronization, and Delegated Waiting](queues-waiting-release-time-synchronization-and-delegated-waiting-china-1980s-2026.zh-CN.md)
+- [Queues, Waiting, Release, Time Synchronization, and Delegated Waiting](queues-waiting-release-time-synchronization-and-delegated-waiting-china-1980s-2026.md)
 
 Nazino reminds this repository:
 

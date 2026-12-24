@@ -2,7 +2,7 @@
 
 > Research question: when cooking, cleaning, looking after children, and accompanying the elderly and the sick are no longer fully done by co-resident relatives, how does a household find someone willing to enter a private dwelling? And for domestic workers, how did the route move from introductions by acquaintances, street offices and labour companies to cross-city platforms, digital records, training certificates and searchable credibility records?
 
-This note complements [`childcare-slots-care-time-compatibility-and-parental-work-executability-china-1952-2026.zh-CN.md`](childcare-slots-care-time-compatibility-and-parental-work-executability-china-1952-2026.zh-CN.md). Childcare institutions answer "does a care slot exist, and do its opening hours cover working hours"; this note studies another route: **a specific person enters the household and buys time that would otherwise have to be performed in person by family members.**
+This note complements [`childcare-slots-care-time-compatibility-and-parental-work-executability-china-1952-2026.zh-CN.md`](childcare-slots-care-time-compatibility-and-parental-work-executability-china-1952-2026.md). Childcare institutions answer "does a care slot exist, and do its opening hours cover working hours"; this note studies another route: **a specific person enters the household and buys time that would otherwise have to be performed in person by family members.**
 
 It also differs from ordinary recruitment and classified information. Domestic service may take place inside the most private dwelling, in the presence of infants, the sick, the elderly and belongings; matching does not end with a single "job deal" but is an ongoing relationship that needs adjustment and trust.
 

@@ -17,7 +17,7 @@ The central question is:
 - [Leisure, boredom and the disappearance of clean offline time](topics/leisure-boredom-and-the-disappearance-of-offline-time.md)
 - [Shopping, errands and outsourced logistics](topics/shopping-errands-and-outsourced-logistics.md)
 - [From scheduled information to ambient information](topics/from-scheduled-to-ambient-information.md)
-- [Opening hours, temporal executability and asynchronous life administration, China 1987–2026](topics/opening-hours-temporal-executability-and-asynchronous-life-administration-china-1987-2026.zh-CN.md)
+- [Opening hours, temporal executability and asynchronous life administration, China 1987–2026](topics/opening-hours-temporal-executability-and-asynchronous-life-administration-china-1987-2026.md)
 
 ## Source and data guides
 
@@ -150,7 +150,7 @@ ATMs, mailboxes, web forms, self-service terminals and online queues can change 
 
 See:
 
-- [Opening hours, temporal executability and asynchronous life administration, China 1987–2026](topics/opening-hours-temporal-executability-and-asynchronous-life-administration-china-1987-2026.zh-CN.md)
+- [Opening hours, temporal executability and asynchronous life administration, China 1987–2026](topics/opening-hours-temporal-executability-and-asynchronous-life-administration-china-1987-2026.md)
 
 ## Questions for cohort history
 

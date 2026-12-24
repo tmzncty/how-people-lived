@@ -61,13 +61,13 @@ Build topic notes that can be reused across many life slices.
 
 ## Phase 3 — Time, work and money
 
-- [ ] historical working-day length
+- [x] historical working-day length — first cross-period note (England/US factory day; China statutory and measured week)
 - [ ] commuting — first Walthamstow/Liverpool Street workmen's-train micro-slice added; broader coverage still needed
 - [ ] household budgets
 - [ ] wage-to-price comparisons
 - [ ] paid domestic service
 - [ ] child labor / children's household work where relevant
-- [ ] weekends and days off
+- [x] weekends and days off — same note; Chinese 1994/1995 two-day-weekend rules and the 2018 diary contrast
 - [ ] retirement
 - [ ] time-use surveys
 

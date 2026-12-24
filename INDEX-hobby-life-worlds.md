@@ -9,9 +9,9 @@ Method entry points:
 - [Hobby life worlds and discretionary life](foundations/hobby-life-worlds-and-discretionary-life.md)
 - [Time as a material resource](topics/time-as-a-material-resource.md)
 - [Leisure, boredom and the disappearance of offline time](topics/leisure-boredom-and-the-disappearance-of-offline-time.md)
-- [From hobby networks to "dazi"](topics/from-hobby-networks-to-dazi-interest-addressability-activity-companionship-and-copresence-china-1980-2026.zh-CN.md)
+- [From hobby networks to "dazi"](topics/from-hobby-networks-to-dazi-interest-addressability-activity-companionship-and-copresence-china-1980-2026.md)
 - [Owned media versus platform access](topics/owned-media-vs-platform-access.md)
-- [Secondhand circulation and possession liquidity](topics/secondhand-circulation-possession-liquidity-and-household-reversibility-china-1987-2026.zh-CN.md)
+- [Secondhand circulation and possession liquidity](topics/secondhand-circulation-possession-liquidity-and-household-reversibility-china-1987-2026.md)
 
 ---
 

@@ -150,7 +150,7 @@ Key lesson: a new appliance replaces not only an object but a service network an
 
 ### Garrett County bookmobile access and winter interruption, 1948–1951
 
-[`united-states/garrett-county-bookmobile-seasonal-access-1948-1951.zh-CN.md`](united-states/garrett-county-bookmobile-seasonal-access-1948-1951.zh-CN.md)
+[`united-states/garrett-county-bookmobile-seasonal-access-1948-1951.zh-CN.md`](united-states/garrett-county-bookmobile-seasonal-access-1948-1951.md)
 
 Reconstructs a rural library interface from local newspaper procurement evidence and Maryland education reports: scheduled book delivery to communities and schools, seasonal suspension, and the creation of a fixed headquarters.
 
