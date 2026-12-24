@@ -41,8 +41,8 @@ Build topic notes that can be reused across many life slices.
 
 ### Housing
 
-- [ ] typical floor area by place and period
-- [ ] household crowding
+- [x] typical floor area by place and period — first note: US new-house size, China census floor area, 1891–2021 crowding series
+- [x] household crowding — same note: persons per room, bedroom standard, statutory space standard
 - [x] heating — first comparative note (US/UK fuel switch and central heating; northern China district heating)
 - [x] cooling and electric fans — first note (US/China fan and air-conditioner ownership, prices; pre-machine cooling)
 - [x] lighting: candle, oil, gas, electric — first general note
