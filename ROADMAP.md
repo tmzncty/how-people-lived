@@ -43,8 +43,8 @@ Build topic notes that can be reused across many life slices.
 
 - [ ] typical floor area by place and period
 - [ ] household crowding
-- [ ] heating
-- [ ] cooling and electric fans
+- [x] heating — first comparative note (US/UK fuel switch and central heating; northern China district heating)
+- [x] cooling and electric fans — first note (US/China fan and air-conditioner ownership, prices; pre-machine cooling)
 - [x] lighting: candle, oil, gas, electric — first general note
 - [ ] furniture
 - [ ] sleeping arrangements
@@ -78,7 +78,7 @@ The aim is to be able to answer: **where did a person's 24 hours go?**
 ### Mobility
 
 - [ ] walking range
-- [ ] bicycles
+- [x] bicycles — first note (1890s US/UK prices, China ownership series, Netherlands/Denmark present-day)
 - [x] horse omnibus — initial London evidence
 - [ ] horse and carriage more broadly
 - [ ] tram and streetcar
