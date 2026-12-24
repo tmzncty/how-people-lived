@@ -1,813 +1,813 @@
 # 付费家政、照护时间替代与跨家庭时间转移：中国，1985–2025
 
-Status: research note / cross-period life-course infrastructure study  
-Scope: paid domestic service, nannying, maternity care, cleaning and related in-home care; China-centered with a United States / Care.com comparison  
-Related: `unpaid-labor-and-care-time.md`, `career-interruption-reentry-care-coverage-and-nonblank-gaps-china-1977-2025.zh-CN.md`, `care-path-addressability-appointmentability-and-navigation-labor-china-1953-2025.zh-CN.md`
+状态：研究笔记 / 跨时期人生历程基础设施研究  
+范围：付费家政、保姆、月嫂、保洁及相关上门照护；以中国为中心，辅以美国 / Care.com 对照  
+相关：`unpaid-labor-and-care-time.md`、`career-interruption-reentry-care-coverage-and-nonblank-gaps-china-1977-2025.zh-CN.md`、`care-path-addressability-appointmentability-and-navigation-labor-china-1953-2025.zh-CN.md`
 
-## Research question
+## 研究问题
 
-A household can appear to have “saved time” when one adult no longer performs all cleaning, cooking, childcare or elder care personally.
+当一个成年人不再亲自完成全部的保洁、做饭、育儿或照料老人时，一个家庭看起来像是“省下了时间”。
 
-But where did the work go?
+但这些活去了哪里？
 
-This note treats paid domestic service as a **cross-household time-transfer system** rather than as a consumer convenience category.
+本笔记把付费家政当作一套**跨家庭时间转移系统**，而不是一个消费者便利类别。
 
-A useful chain is:
+一条有用的链条是：
 
-> household care need → search / trust / hiring → another person enters the home → that worker supplies bodily time → employer-household time is released → worker-household time is reduced or rearranged → wages / remittances move in the opposite direction
+> 家庭照护需求 → 搜索 / 信任 / 雇佣 → 另一个人进入这个家 → 这名劳动者供给身体时间 → 雇主家庭的时间被释放 → 劳动者家庭的时间被压缩或重新排布 → 工资 / 汇款朝相反方向移动
 
-The key historical claim is therefore not:
+因此，关键的历史主张不是：
 
-> modernization made housework disappear.
+> 现代化让家务消失了。
 
-It is:
+而是：
 
-> some domestic and care labor became purchasable, transferable across households, and increasingly mediated by organizations and digital systems.
+> 一部分家务与照护劳动变得可以购买、可以跨家庭转移，并且越来越由组织和数字系统中介。
 
-This adds a missing layer to the repository's existing time-use model. Appliances may mechanize tasks; grandparents may transfer unpaid time across generations; paid domestic service can transfer time **between unrelated households**.
-
----
-
-## 1. Core concepts
-
-### 1.1 Cross-household time transfer
-
-When Household A hires a cleaner, nanny, maternity worker or elder-care worker from Household B, Household A may gain:
-
-- time for paid employment;
-- sleep or recovery;
-- childcare continuity;
-- the ability to keep two adult careers running;
-- time for commuting, education or other household projects.
-
-But those hours are not erased. They become another person's paid working time.
-
-For live-in workers, the transfer can also consume:
-
-- night-time availability;
-- sleep continuity;
-- presence in the worker's own household;
-- time with the worker's own children or parents;
-- migration time and travel-home time.
-
-So “time saving” should be rewritten as:
-
-> **time substitution + redistribution + repricing.**
-
-### 1.2 Household-boundary outsourcing
-
-Domestic work is unusual because marketization does not necessarily move production out of the household.
-
-The labor may still occur:
-
-- in the kitchen;
-- in the bedroom;
-- beside a newborn at 03:00;
-- in an elderly person's bathroom;
-- behind a private apartment door.
-
-What changes is not always the workplace. It is **who performs the work, under what employment relationship, and who bears the time cost**.
-
-### 1.3 Care-market executability
-
-“Domestic service exists” is not enough.
-
-A usable care route requires several states:
-
-1. the household recognizes a need;
-2. a worker or service is discoverable;
-3. schedules overlap;
-4. identity and competence are trusted enough;
-5. price is affordable;
-6. a contract or working agreement is formed;
-7. the worker can physically reach the home;
-8. the household is willing to grant private-home access;
-9. the service actually occurs;
-10. payment and replacement / renewal remain workable.
-
-This makes domestic service a strong case for the project's general rule:
-
-> **availability is not executability.**
-
-### 1.4 Stranger-to-household trust stack
-
-A domestic worker is not merely a labor-market match. The worker enters an intimate private space and may handle children, older people, food, keys, medicines and household possessions.
-
-Historically, trust can therefore be assembled from multiple layers:
-
-- kin / acquaintance recommendation;
-- neighborhood or work-unit introduction;
-- women's federation / labor-service intermediary;
-- identity document;
-- residence / migration document;
-- health certificate;
-- training certificate;
-- employer or agency reference;
-- insurance;
-- online profile;
-- ratings / reviews;
-- video interview;
-- prior repeat service.
-
-No single layer should be treated as proof of complete reliability.
+这为仓库已有的时间使用模型补上了缺失的一层。家电可以把任务机械化；祖辈可以跨代转移无偿时间；而付费家政可以在**没有亲缘关系的家庭之间**转移时间。
 
 ---
 
-# 2. Before mass Internet: organized household service already existed
+## 1. 核心概念
 
-## 2.1 Beijing, 1985: the explicit goal was to remove household burden from workers
+### 1.1 跨家庭时间转移
 
-A *People's Daily* report dated **1985-12-22** described a Beijing Women's Federation / neighborhood-office household-service network with:
+当 A 家庭从 B 家庭雇一名保洁员、保姆、月嫂或养老照护员时，A 家庭可能获得：
 
-- **37 household-service companies**;
-- more than **24,000 service workers**;
-- service to more than **18,000 households**;
-- childcare;
-- care of older and ill people;
-- ordinary housework.
+- 用于有酬就业的时间；
+- 睡眠或恢复；
+- 育儿照护的连续性；
+- 让两条成年人职业线同时运转的能力；
+- 用于通勤、进修或其他家庭项目的时间。
 
-The report explicitly said this arrangement reduced the household-labor burden of many workers.
+但这些小时并没有被抹去。它们变成了另一个人的有酬工作时间。
 
-It also described hospital nursing, moving, changing gas cylinders, mending and other small services. The Beijing Sanba household-service organization had rules for users and workers and reportedly used **electronic computers for management**.
+对住家劳动者来说，这种转移还可能消耗：
 
-Source locator:
+- 夜间在岗的可用性；
+- 睡眠的连续性；
+- 在劳动者自己家庭中的在场；
+- 与自己孩子或父母相处的时间；
+- 迁移时间与返家时间。
 
-- *People's Daily*, 1985-12-22, p.1, “北京市妇联兴办三十七家家务服务公司 两万多名服务员给千家万户送方便”
-- current searchable transcription: https://cn.govopendata.com/renminribao/1985/12/22/1/
+所以“省时间”应该被改写为：
 
-Evidence role: contemporaneous press content, accessed through a later digital transcription.  
-Confidence: high for the article's claims; the current carrier is not the original newspaper image.
+> **时间替代 + 重新分配 + 重新定价。**
 
-### Why this matters
+### 1.2 家庭边界外包
 
-This evidence blocks a common Internet-era hindsight error.
+家政工作之所以特殊，是因为市场化并不一定把生产移出家庭。
 
-The route was not:
+劳动仍然可能发生在：
 
-> offline household self-provision → Internet invents paid domestic care.
+- 厨房里；
+- 卧室里；
+- 凌晨 03:00 的新生儿旁；
+- 一位老人的浴室里；
+- 一扇私人住宅的门后。
 
-It was already:
+改变的并不总是工作场所。改变的是**谁来做这份工作、在什么样的雇佣关系下做，以及谁承担时间成本**。
 
-> care need → institutional intermediary → worker matching → household contract → service.
+### 1.3 照护市场可执行性
 
-Digital networks later changed discovery, records, status visibility and booking; they did not invent household labor exchange.
+“家政服务存在”是不够的。
 
-The computer-management detail is also methodologically important. **Internal computerization can precede public network access.** An institution may use computers to coordinate labor long before ordinary households can search a Web database.
+一条可用的照护路线需要若干状态：
+
+1. 家庭识别出一种需求；
+2. 一名劳动者或一项服务可被发现；
+3. 双方时间表有重叠；
+4. 身份与能力被信任到足够程度；
+5. 价格可负担；
+6. 形成合同或工作约定；
+7. 劳动者能够实际到达这个家；
+8. 家庭愿意授予进入私人住宅的许可；
+9. 服务实际发生；
+10. 付款以及替换 / 续约仍然可行。
+
+这使家政成为本项目一般规则的一个有力案例：
+
+> **可用不等于可执行。**
+
+### 1.4 陌生人进入家庭的信任栈
+
+家政劳动者不只是一次劳动力市场匹配。劳动者进入一个亲密的私人空间，可能接触孩子、老人、食物、钥匙、药品和家庭财物。
+
+因此，从历史上看，信任可以由多个层次装配而成：
+
+- 亲属 / 熟人推荐；
+- 邻里或单位介绍；
+- 妇联 / 劳动服务机构中介；
+- 身份证件；
+- 居住 / 流动证件；
+- 健康证；
+- 培训证书；
+- 雇主或机构推荐信；
+- 保险；
+- 线上档案；
+- 评分 / 评价；
+- 视频面试；
+- 此前的重复服务。
+
+任何单一层次都不应被当作完全可靠的证明。
 
 ---
 
-## 2.2 Beijing, 1986: domestic work required an identity and migration interface
+# 2. 大众互联网之前：有组织的家政服务已经存在
 
-Beijing's `京政办发〔1986〕110号`, published **1986-09-11**, defined and regulated family-service workers.
+## 2.1 北京，1985：明确目标是替职工卸下家务负担
 
-The rules show that becoming a household worker was not simply “finding a family who needs help.” The route could require:
+一篇日期为 **1985-12-22** 的《人民日报》报道描述了一个北京市妇联 / 街道办事处办的家政服务网络，其中包含：
 
-- a letter from the worker's home street / township;
-- a health certificate;
-- identity documentation;
-- photographs;
-- registration through the household-labor service company;
-- for non-Beijing workers, an employer-introduction letter and a temporary-residence permit;
-- documentation from the hiring household;
-- a standardized service contract.
+- **37 家家务服务公司**；
+- **24,000 多名服务员**；
+- 服务 **18,000 多户家庭**；
+- 育儿；
+- 照料老人和病人；
+- 普通家务。
 
-The contract was expected to cover service term, work content / quality, wages and benefits, discipline, termination and liability. Authorized household-service companies were positioned as introducers and mediators.
+报道明确说，这种安排减轻了许多职工的家务劳动负担。
 
-Primary institutional source:
+报道还描述了医院陪护、搬家、换煤气罐、缝补等小型服务。北京三八家务服务组织对用户和服务员都有规则，据报道还使用**电子计算机进行管理**。
 
-- Beijing Municipal Government archive, `京政办发〔1986〕110号`
+来源定位：
+
+- 《人民日报》，1985-12-22，第 1 版，“北京市妇联兴办三十七家家务服务公司 两万多名服务员给千家万户送方便”
+- 当前可搜索的转录文本：https://cn.govopendata.com/renminribao/1985/12/22/1/
+
+证据角色：同时代报刊内容，经后来的数字转录访问。  
+置信度：对该报道自身的主张为高；当前载体不是原版报纸图像。
+
+### 为什么这很重要
+
+这条证据挡住了一个常见的互联网时代后见之明错误。
+
+路线并不是：
+
+> 线下家庭自给 → 互联网发明付费家政照护。
+
+它早已是：
+
+> 照护需求 → 机构中介 → 劳动者匹配 → 家庭合同 → 服务。
+
+数字网络后来改变了发现、记录、状态可见性和预约；它们没有发明家务劳动交换。
+
+“计算机管理”这个细节在方法上也很重要。**内部计算机化可以先于公共网络接入。** 一个机构完全可能在普通家庭能够搜索 Web 数据库之前很久，就已经用计算机来协调劳动力。
+
+---
+
+## 2.2 北京，1986：家政工作需要一套身份与流动接口
+
+1986-09-11 发布的北京 `京政办发〔1986〕110号`，界定并规范了家庭服务员。
+
+这些规则显示，成为一名家政服务员并不只是“找到一个需要帮忙的家庭”。这条路线可能要求：
+
+- 劳动者所在街道 / 乡镇出具的信；
+- 健康证；
+- 身份证明；
+- 照片；
+- 通过家务服务公司登记；
+- 对非北京籍劳动者，还需要雇主介绍信和暂住证；
+- 用工家庭提供的证明文件；
+- 一份标准化的服务合同。
+
+合同预期要覆盖服务期限、工作内容 / 质量、工资与福利、纪律、终止与责任。被授权的家务服务公司被定位为介绍人和中介。
+
+一手制度来源：
+
+- 北京市政府档案，`京政办发〔1986〕110号`
 - https://www.beijing.gov.cn/zhengce/zfwj/zfwj/bgtwj/201905/t20190523_73770.html
 
-Evidence grade: A — original government rule preserved on the municipal portal.  
-Note: the rule is now invalid; it is used here as historical evidence.
+证据等级：A —— 保存在市政府门户上的政府规章原文。  
+注：该规章现已失效；此处仅用作历史证据。
 
-### New mechanism: credentialed household entry
+### 新机制：凭证化的家庭进入
 
-The 1986 route can be modeled as:
+1986 年的路线可以被建模为：
 
-> person willing to work → identity / health / origin evidence → authorized intermediary → migration / residence state where necessary → household-side identity → contract → entry into private home
+> 愿意工作的人 → 身份 / 健康 / 来源证明 → 被授权的介绍机构 → 必要时的流动 / 居住状态 → 家庭一侧的身份 → 合同 → 进入私人住宅
 
-This is a **credential stack before online profiles**.
+这是一套**在线档案出现之前的凭证栈**。
 
-Internet-era worker cards, online certificates and ratings should therefore be studied as later interfaces layered over an older trust problem, not as a completely new phenomenon.
-
----
-
-# 3. Paid care changes both households, not only the hiring household
-
-A household may buy a service because:
-
-- both adults are employed;
-- grandparents are unavailable or live far away;
-- a newborn creates temporary round-the-clock care demand;
-- an older person needs assistance;
-- illness temporarily raises household labor requirements;
-- commuting and work schedules make self-provision impossible.
-
-The worker may enter the same transaction because:
-
-- rural or small-city earnings are insufficient;
-- domestic service provides a route into urban employment;
-- training provides an entry credential;
-- live-in work reduces housing costs at the destination;
-- repeat clients create income continuity;
-- care / cleaning skill becomes a portable occupational asset.
-
-These are two different life-course stories joined by one contract.
-
-Therefore every domestic-service case should reconstruct **both clocks**:
-
-### Hiring household clock
-
-- whose paid work is preserved?
-- whose sleep is restored?
-- who stops doing which task?
-- what childcare / eldercare coverage gap is filled?
-- does the family still perform supervision and coordination?
-
-### Worker household clock
-
-- where does the worker live?
-- who cares for the worker's own children / parents?
-- how often can the worker go home?
-- is the worker live-in or commuting?
-- is night-time availability part of the job?
-- how much time is unpaid standby?
-- does training occur during unpaid time?
-
-The phrase “the family hired help” hides this two-household structure.
+因此，互联网时代的服务员卡、在线证书和评分，应被研究为叠加在一个更古老的信任问题之上的后续接口，而不是一个全新的现象。
 
 ---
 
-# 4. 2005–2012: expansion future — purchased care as a way to run more life projects at once
+# 3. 付费照护改变的是两个家庭，不只是雇主家庭
 
-## 4.1 Guangzhou 2008: shortage and information asymmetry coexisted
+一个家庭可能购买一项服务，因为：
 
-A *Nanfang Metropolis Daily* report dated **2008-01-16** said more than twenty Guangzhou domestic-service companies formed an alliance allowing around 100,000 workers to be dispatched among companies. The report described an estimated live-in nanny shortage of around 70,000 while also noting that information asymmetry could leave workers idle at some companies.
+- 两个成年人都受雇；
+- 祖辈无法帮忙，或住得很远；
+- 新生儿带来临时的全天候照护需求；
+- 一位老人需要协助；
+- 疾病临时抬高了家庭劳动需求；
+- 通勤与工作日程使自给变得不可能。
 
-Households could contact a company or call the community-service hotline `96909`.
+劳动者可能进入同一笔交易，因为：
 
-Source:
+- 农村或小城市的收入不够；
+- 家政提供了一条进入城市就业的路线；
+- 培训提供了一项入行凭证；
+- 住家工作降低了在目的地的住房成本；
+- 重复客户带来收入连续性；
+- 照护 / 清洁技能成为一项可携带的职业资产。
+
+这是被同一份合同连在一起的两个不同的人生历程故事。
+
+因此，每一个家政案例都应重建**两只时钟**：
+
+### 雇主家庭的时钟
+
+- 谁的有酬工作被保住？
+- 谁的睡眠被恢复？
+- 谁不再做哪项任务？
+- 填补了哪一处育儿 / 养老照护的覆盖缺口？
+- 家庭是否仍然在做监督与协调？
+
+### 劳动者家庭的时钟
+
+- 劳动者住在哪里？
+- 谁照料劳动者自己的孩子 / 父母？
+- 劳动者多久能回一次家？
+- 劳动者是住家还是通勤？
+- 夜间在岗是否属于这份工作的一部分？
+- 有多少时间是无偿待命？
+- 培训是否发生在无偿时间之中？
+
+“家里请了人”这一说法掩盖了这种两个家庭的结构。
+
+---
+
+# 4. 2005–2012：扩张型未来——购买照护作为一种同时运转更多生活项目的方式
+
+## 4.1 广州 2008：短缺与信息不对称并存
+
+一篇日期为 **2008-01-16** 的《南方都市报》报道说，二十多家广州家政公司成立联盟，可在公司之间调配大约 100,000 名劳动者。报道描述住家保姆缺口估计约 70,000 人，同时也指出信息不对称可能让劳动者在某些公司闲置。
+
+家庭可以联系公司，或者拨打社区服务热线 `96909`。
+
+来源：
 
 - https://news.sina.com.cn/c/2008-01-16/040313266916s.shtml
 
-Evidence grade: B — contemporaneous newspaper report carried by Sina.
+证据等级：B —— 由新浪转载的同时代报纸报道。
 
-This is a strong counterexample to the assumption that a shortage means every available worker can immediately find a household.
+这是对“短缺就意味着每一位可用的劳动者都能马上找到家庭”这一假设的有力反例。
 
-> **aggregate shortage ≠ executable match.**
+> **总量短缺 ≠ 可执行的匹配。**
 
-Location, reputation, company boundaries, timing and information channels still matter.
+位置、声誉、公司边界、时机和信息渠道仍然重要。
 
-## 4.2 Guangzhou 2008: the worker becomes a queryable record
+## 4.2 广州 2008：劳动者成为一条可查询的记录
 
-On **2008-07-28**, a domestic-service worker information-registration system associated with `96909` went online. Contemporary reports said households could visit `www.96909.com.cn` and query registered workers.
+**2008-07-28**，一个与 `96909` 关联的家政服务员信息登记系统上线。同时代报道说，家庭可以访问 `www.96909.com.cn` 查询已登记的劳动者。
 
-The initial records reportedly included:
+据报道，最初的记录包括：
 
-- age;
-- place of origin;
-- basic identity information;
-- skills;
-- later planned work-history and customer-evaluation fields.
+- 年龄；
+- 籍贯；
+- 基本身份信息；
+- 技能；
+- 后来计划加入的工作历史与客户评价字段。
 
-The system opened with around 3,000 registered workers, many marked as currently waiting for work. Reports said information would be updated frequently and that telephone query remained available for people who did not use the Web.
+系统上线时有约 3,000 名已登记劳动者，其中许多人被标记为当前正在等活。报道说信息会频繁更新，而且对不使用 Web 的人仍然保留电话查询。
 
-Sources:
+来源：
 
-- *Yangcheng Evening News*, 2008-07-29, mirrored by Sina: https://news.sina.com.cn/c/2008-07-29/140014235251s.shtml
-- *Nanfang Daily*, 2008-07-29, mirrored by Sina: https://news.sina.com.cn/c/2008-07-29/024414231312s.shtml
+- 《羊城晚报》，2008-07-29，新浪转载：https://news.sina.com.cn/c/2008-07-29/140014235251s.shtml
+- 《南方日报》，2008-07-29，新浪转载：https://news.sina.com.cn/c/2008-07-29/024414231312s.shtml
 
-Evidence grade: B — contemporaneous press evidence for the service and reported fields.  
-Old-Web technical details such as HTML, browser requirements and charset require actual historical captures.
+证据等级：B —— 关于该服务及其所报道字段的同时代报刊证据。  
+HTML、浏览器要求、字符集等旧网技术细节，需要真实的历史抓取才能确认。
 
-### What changed
+### 改变了什么
 
-The domestic worker was becoming a **searchable labor identity**.
+家政劳动者正在成为一个**可搜索的劳动身份**。
 
-A household no longer had to know only “which agency has someone.” It could potentially ask:
+一个家庭不再只需要知道“哪家中介有人”。它有可能问：
 
-> Which registered person has this number, origin, skill set, work state or record?
+> 哪一位已登记的人有这种号码、籍贯、技能组合、工作状态或记录？
 
-This reduces discovery cost but simultaneously creates a new history problem: the public profile is much easier to archive than the worker's actual service relationship.
-
----
-
-## 4.3 2009: “gold-card” labels did not solve trust
-
-A 2009 *China Youth Daily* report on the nanny market described professional households repeatedly changing domestic workers, unclear “gold / star” nanny classifications, small agencies with little capacity to absorb risk, and unstable social-protection arrangements.
-
-It also described the Beijing Fuping domestic-service route, which had trained and placed more than 13,000 rural women between 2002 and 2008 according to the report.
-
-Source:
-
-- *China Youth Daily*, 2009-03-02, current mirror: https://www.chinanews.com.cn/life/news/2009/03-02/1583787.shtml
-
-Evidence grade: B — contemporaneous reporting with interviews and institutional claims.
-
-### New mechanism: verification labor
-
-The hiring household can outsource cleaning or childcare but cannot fully outsource **the work of deciding whom to trust**.
-
-That work includes:
-
-- visiting agencies;
-- comparing certificates;
-- interviewing;
-- checking references;
-- observing the worker after arrival;
-- replacing a worker when the relationship fails.
-
-A care market can therefore reduce hands-on housework while generating substantial **care-navigation and verification labor**.
+这降低了发现成本，但同时制造了一个新的历史问题：公开档案比劳动者实际的服务关系容易被存档得多。
 
 ---
 
-# 5. 2015–2019: congestion future — domestic time becomes bookable, but trust and scarcity remain
+## 4.3 2009：“金牌”标签没有解决信任
 
-## 5.1 2015: app-era profiles expose “availability” as a changing state
+一篇 2009 年关于保姆市场的《中国青年报》报道描述了：职业家庭反复更换家政服务员、“金 / 星”级保姆分类含义不清、小中介吸收风险的能力很弱、社会保障安排不稳定。
 
-A third-party Android software archive dated **2015-10-12** described `无忧月嫂 app 1.0` as allowing users to browse worker details, reserve / contact maternity workers and view appointment information. Its product description claimed that workers were online, service status was updated, online reservation and video interviews were available, and that identity, health, insurance and training checks were part of the service.
+报道还描述了北京富平家政路线，据该报道在 2002 到 2008 年间培训并安置了 13,000 多名农村女性。
 
-Source:
+来源：
+
+- 《中国青年报》，2009-03-02，当前镜像：https://www.chinanews.com.cn/life/news/2009/03-02/1583787.shtml
+
+证据等级：B —— 包含访谈与机构说法的同时代报道。
+
+### 新机制：核验劳动
+
+雇佣家庭可以把清洁或育儿外包，但无法把**决定该信任谁的工作**完全外包。
+
+这项工作包括：
+
+- 走访中介；
+- 比较证书；
+- 面试；
+- 核查推荐人；
+- 劳动者到岗后观察；
+- 关系失败时更换劳动者。
+
+因此，一个照护市场可以在减少亲手家务的同时，产生大量**照护导航与核验劳动**。
+
+---
+
+# 5. 2015–2019：拥堵型未来——家政时间变得可预约，但信任与稀缺仍然存在
+
+## 5.1 2015：App 时代的档案把“可用”暴露为一个变动的状态
+
+一份日期为 **2015-10-12** 的第三方 Android 软件存档把 `无忧月嫂 app 1.0` 描述为允许用户浏览服务员详情、预约 / 联系月嫂并查看预约信息。它的产品说明声称服务员在线、服务状态更新、可在线预约和视频面试，并且身份、健康、保险与培训核验是服务的一部分。
+
+来源：
 
 - https://www.cr173.com/soft/170542.html
 
-Evidence grade: B for what this 2015 software listing advertised.  
-It is **not** sufficient to prove the exact implementation or to back-project those features to 2008.
+证据等级：B，针对这份 2015 年软件条目所宣传的内容。  
+它**不足以**证明确切的实现方式，也不足以把这些功能回推到 2008 年。
 
-A current App Store description says the associated company / platform was established in May 2008. That is a retrospective company claim and should be treated only as a lead for earlier archive work:
+当前 App Store 的一条描述说，相关公司 / 平台成立于 2008 年 5 月。那是一条公司事后的说法，只应被当作更早存档工作的线索：
 
 - https://apps.apple.com/cn/app/id711993906
 
-### Important boundary
+### 重要边界
 
-`company founded in 2008 ≠ verified 2008 Web interface`
+`公司成立于 2008 ≠ 经核实的 2008 年 Web 界面`
 
-and
+以及
 
-`profile says available ≠ worker remains available when household contacts them`.
+`档案说可用 ≠ 家庭联系时劳动者仍然可用`。
 
-Availability is an ephemeral state with a short half-life.
+可用性是一种半衰期很短的短暂状态。
 
-## 5.2 2017: booking became easy while contract state remained ambiguous
+## 5.2 2017：预约变容易了，合同状态却仍然模糊
 
-A 2017 contemporaneous investigation of app-based domestic service followed a household user with elder- and child-care demands who bought a membership package and booked a three-hour home-cleaning appointment for a precise time. The worker contacted her in advance and arrived on schedule.
+一份 2017 年对 App 家政的同时代调查跟踪了一位有老人和儿童照护需求的家庭用户，她购买了会员套餐，并为精确的时间预约了三小时上门保洁。劳动者提前联系了她，并按时到达。
 
-The same investigation found that some apps exposed detailed service categories and supported online payments, while the tested order did not generate a signed service agreement. Platform claims about identity, health and skill credentials still required careful verification.
+同一调查发现，一些 App 展示细分的服务类别并支持在线支付，但被测试的订单没有生成签署的服务协议。关于身份、健康和技能凭证的平台声明，仍然需要仔细核验。
 
-Source:
+来源：
 
-- *Yanzhao Metropolis Daily*, 2017-12-25, China News mirror: https://www.chinanews.com.cn/m/life/2017/12-25/8408265.shtml
+- 《燕赵都市报》，2017-12-25，中新网镜像：https://www.chinanews.com.cn/m/life/2017/12-25/8408265.shtml
 
-Evidence grade: B — contemporaneous test / interviews.
+证据等级：B —— 同时代实测 / 访谈。
 
-### State distinction
+### 状态区分
 
-> app order created ≠ contract formed ≠ worker arrived ≠ service accepted
+> App 订单已创建 ≠ 合同已形成 ≠ 劳动者已到达 ≠ 服务已被接受
 
-The app can make a household's time slot bookable without making the underlying labor relationship legally or operationally simple.
-
----
-
-## 5.3 The asymmetry of “time saved”
-
-A household that buys three hours of cleaning may release three hours of its own domestic labor.
-
-A household that hires a live-in nanny or maternity worker may release much more: night waking, food preparation, infant monitoring and emergency response.
-
-But the worker's day may become highly fragmented or effectively continuous.
-
-The correct time-use equation is not:
-
-> household saves 3 hours.
-
-It is closer to:
-
-> employer household releases 3 hours of direct labor + retains coordination / supervision → worker contributes 3 hours of paid labor + travel + possible standby → platform / agency adds matching and transaction labor.
-
-For live-in care, the mismatch can be much larger because “on duty” and “free time” are difficult to separate cleanly.
-
-This connects directly to the repository's shift-work finding: **care time substitution can create social-time desynchronization in the worker's own life.**
+App 可以让一个家庭的时段变得可预约，而这并不会让底层的劳动关系在法律或操作上变得简单。
 
 ---
 
-# 6. 2020–2022: contingent future — matching survives while physical service becomes impossible
+## 5.3 “省下的时间”的不对称
 
-## 6.1 Pandemic evidence: matchable did not mean serviceable
+一个购买三小时保洁的家庭，可能释放出自己三小时的家务劳动。
 
-A 2020 *People's Daily Overseas Edition* article reported the paradox clearly: a maternity worker said she had only reached her second client that year, while a Wuhan household simultaneously struggled to find a suitable worker for an older person and child.
+一个雇佣住家保姆或月嫂的家庭，可能释放得更多：夜间起身、备餐、婴儿看护和应急响应。
 
-Platforms described using worker skills, service time and work status to perform automated matching. Online training also expanded while workers were unable to travel or take normal assignments.
+但劳动者的日子可能变得高度碎片化，或者实际上变成连续在岗。
 
-Source:
+正确的时间使用等式不是：
 
-- 2020-08-26: https://finance.people.com.cn/n1/2020/0826/c1004-31836774.html
+> 家庭省下 3 小时。
 
-Evidence grade: B — contemporaneous press / interviews.
+它更接近：
 
-A Wuhan report from June 2020 described a childcare worker who had been stuck in her home county for more than two months; the hiring household later paid for a chartered ride so she could return.
+> 雇主家庭释放 3 小时直接劳动 + 保留协调 / 监督 → 劳动者付出 3 小时有酬劳动 + 路程 + 可能的待命 → 平台 / 中介增加匹配与交易劳动。
 
-Source:
+对住家照护来说，这种不匹配可能大得多，因为“在岗”和“空余时间”很难干净地分开。
 
-- Wuhan Commerce Bureau mirror of *Hubei Daily*, 2020-06-23: https://sw.wuhan.gov.cn/ztzl_26/jgjs/yqfk/202104/t20210421_1672558.shtml
-
-Evidence grade: B.
-
-### New mechanism: physical-access dependency
-
-The pandemic exposed a hard boundary:
-
-> `profile exists + demand exists + algorithm matches = still no care if bodies cannot cross the final distance`.
-
-Domestic service is irreducibly **at-home physical infrastructure**.
-
-When it fails, the labor normally purchased from outside the household returns suddenly to:
-
-- parents;
-- spouses;
-- adult children;
-- grandparents where available;
-- or remains undone.
-
-This is a direct example of a contingency turning paid care back into unpaid family labor.
+这直接接上仓库关于倒班工作的发现：**照护时间替代可以在劳动者自己的生活中制造社会时间的不同步。**
 
 ---
 
-# 7. 2023–2026: defensive future — reliability becomes valuable on both sides
+# 6. 2020–2022：偶发型未来——匹配还在，而上门服务变得不可能
 
-A 2025 *Fujian Daily* field report published on the Fujian provincial government portal provides several current first-person routes showing that domestic service can no longer be modeled only as an informal fallback occupation.
+## 6.1 疫情证据：可匹配不等于可服务
 
-Source:
+一篇 2020 年《人民日报海外版》文章清楚报道了这个悖论：一位月嫂说她那年只接到第二个客户，而与此同时武汉的一户家庭在为老人和孩子寻找合适的服务员上苦苦挣扎。
 
-- 2025-07-08: https://www.fj.gov.cn/xwdt/mszx/202507/t20250708_6962794.htm
+平台描述了使用劳动者技能、服务时间和工作状态进行自动匹配。在线培训也在扩张，而劳动者无法出行或承接正常订单。
 
-Evidence role:
+来源：
 
-- contemporary 2025 first-person evidence for current work and aspirations;
-- retrospective testimony for earlier stages of the workers' lives.
+- 2020-08-26：https://finance.people.com.cn/n1/2020/0826/c1004-31836774.html
 
-## 7.1 Yang Yufang: from small trading to credentialed maternity work
+证据等级：B —— 同时代报道 / 访谈。
 
-The report says Yang Yufang entered a free maternity-care training program in 2018, later spent nearly 20,000 yuan on further training and multiple certificates, and entered an employee-model company in 2020.
+一则 2020 年 6 月的武汉报道描述了一位被困在家乡县里两个多月的育儿嫂；雇佣家庭后来为她包车，使她能够返回。
 
-By 2025 she explicitly valued:
+来源：
 
-- a labor contract;
-- social insurance;
-- employer-liability insurance;
-- the prospect of a pension;
-- a graded skill / wage path.
+- 武汉市商务局转载《湖北日报》，2020-06-23：https://sw.wuhan.gov.cn/ztzl_26/jgjs/yqfk/202104/t20210421_1672558.shtml
 
-This is **defensive career infrastructure**: the worker is not only maximizing the next order's wage, but asking whether the occupation can carry future rights.
+证据等级：B。
 
-## 7.2 Li Liqun: stable repeat clients as an income asset
+### 新机制：物理到达依赖
 
-Li Liqun left supermarket cashier work at the end of 2013 and chose cleaning partly because demand appeared more stable and the company promised dispatch after training. By 2025 the report described 18 stable annual clients, 15 retained for more than five years, and relatively stable monthly earnings.
+疫情暴露出一条硬边界：
 
-This creates another kind of occupational asset:
+> `档案存在 + 需求存在 + 算法完成匹配 = 如果身体无法跨过最后一段距离，仍然没有照护`。
 
-> **a portfolio of repeat household relationships.**
+家政服务不可化约地是一种**上门物理基础设施**。
 
-For a worker, platform/company dispatch can matter most at entry, while long-run stability may come from repeated trust with individual households.
+当它失效时，通常从家庭外部购买的照护劳动会突然退回给：
 
-## 7.3 Young graduates: domestic service can enter the imagined career set
+- 父母；
+- 配偶；
+- 成年子女；
+- 如果有的话，祖辈；
+- 或者干脆没人做。
 
-The same 2025 report interviewed two 22-year-old graduates:
-
-- an assistant-midwifery graduate choosing maternity work because her training was relevant, pay was attractive and the company offered protections;
-- a domestic-science graduate who entered household cleaning through campus recruitment and described a future goal of progressing from frontline work to station management.
-
-This does not prove that young graduates generally prefer domestic service. It proves something narrower but historically significant:
-
-> **professionalized domestic work can be imaginable as an intentional early-career route rather than only as last-resort labor.**
-
-That changes the “defensive future” model. Stability may mean:
-
-- not losing an employer-household's career because care collapses;
-- not losing a worker's income because one household ends a contract;
-- maintaining social insurance;
-- retaining repeat clients;
-- accumulating certificates;
-- having an organizational promotion route.
+这是偶发事件把付费照护变回无偿家庭劳动的一个直接例子。
 
 ---
 
-# 8. The four future regimes through the care market
+# 7. 2023–2026：防守型未来——可靠性在双方都变得有价值
 
-## 2005–2012 — expansion future
+一份 2025 年发表在福建省人民政府门户上的《福建日报》实地报道，提供了若干当下的第一人称路线，说明家政服务不能再只被建模为一种非正式兜底职业。
 
-Hiring paid care can allow an urban household to run several projects at once:
+来源：
 
-> two careers + newborn / child + elder care + city commuting.
+- 2025-07-08：https://www.fj.gov.cn/xwdt/mszx/202507/t20250708_6962794.htm
 
-For the worker, urban domestic service can be an entry route into cash income and migration.
+证据角色：
 
-The main constraint is not only price. It is trust, information asymmetry and whether a usable worker can be found at the needed time.
+- 关于当前工作与愿望的 2025 年当下第一人称证据；
+- 关于劳动者更早人生阶段的回顾性证词。
 
-## 2015–2019 — congestion future
+## 7.1 Yang Yufang：从小生意到有凭证的月嫂工作
 
-Profiles, apps, categories, fixed prices and booking reduce search friction.
+报道说，Yang Yufang 在 2018 年进入一个免费的月嫂培训项目，后来在进一步培训和多个证书上花了近 20,000 元，并于 2020 年进入一家员工制公司。
 
-But households now compare more workers and service types, and workers accumulate certificates, ratings and specialized skills. Attention and trust remain scarce.
+到 2025 年，她明确看重：
 
-Digital convenience can coexist with:
+- 劳动合同；
+- 社会保险；
+- 雇主责任保险；
+- 有养老金的前景；
+- 一种分级技能 / 工资路径。
 
-- worker shortage;
-- long hours;
-- unclear labor relationships;
-- repeated replacement;
-- verification labor.
+这是**防守型职业基础设施**：劳动者不只是在最大化下一单的工资，而是在问这份职业能否承载未来的权利。
 
-## 2020–2022 — contingent future
+## 7.2 Li Liqun：稳定的重复客户作为一项收入资产
 
-The care market can be fully digitally addressable and still fail because workers cannot physically enter homes.
+Li Liqun 在 2013 年底离开超市收银工作，选择保洁，部分原因是需求看起来更稳定，公司也承诺培训后派单。到 2025 年，报道描述了 18 位稳定的年度客户，其中 15 位维持了五年以上，以及相对稳定的月收入。
 
-Care continuity becomes a household contingency problem.
+这造就了另一种职业资产：
 
-## 2023–2026 — defensive future
+> **一个可重复的家庭关系组合。**
 
-Both sides increasingly value continuity:
+对劳动者来说，平台 / 公司的派单在入行时可能最重要，而长期稳定可能来自与各个具体家庭之间的重复信任。
 
-### Household
+## 7.3 年轻毕业生：家政服务可以进入想象中的职业集合
 
-- reliable arrival;
-- verified identity / skill;
-- predictable price;
-- replacement path;
-- stable childcare / eldercare coverage.
+同一篇 2025 年报道采访了两位 22 岁的毕业生：
 
-### Worker
+- 一位助产专业毕业生选择月嫂工作，因为她的训练与岗位相关、报酬有吸引力，公司也提供保障；
+- 一位家政学专业毕业生通过校园招聘进入家庭保洁，并描述了从一线工作晋升到站点管理的未来目标。
 
-- dispatch continuity;
-- repeat clients;
-- contract;
-- insurance / social insurance;
-- recognized skill level;
-- career progression.
+这并不证明年轻毕业生普遍偏好家政服务。它证明了更窄、但具有历史意义的一点：
 
-The key word is no longer merely “convenience.” It is **reliability**.
+> **专业化的家政工作可以被想象为一条有意识的职业早期路线，而不只是走投无路时的劳动。**
+
+这改变了“防守型未来”模型。稳定可能意味着：
+
+- 不因为照护崩溃而丢掉雇主家庭的职业；
+- 不因为一个家庭结束合同而丢掉劳动者的收入；
+- 维持社会保险；
+- 留住重复客户；
+- 积累证书；
+- 有一条组织内的晋升路线。
 
 ---
 
-# 9. Overseas comparison: domestic labor predates platforms, and private-home employment remains a difficult boundary
+# 8. 通过照护市场看到的四种未来体制
 
-## 9.1 United States, 1974: legal coverage had to cross the private-home boundary
+## 2005–2012 —— 扩张型未来
 
-The U.S. Department of Labor notes that the 1938 Fair Labor Standards Act did not initially protect workers employed directly by households in domestic service. Congress explicitly extended minimum-wage and overtime coverage to domestic-service workers in **1974**, while also creating specific exemptions for some categories.
+雇佣付费照护可以让一个城市家庭同时运转好几件事：
 
-Source:
+> 两条职业 + 新生儿 / 孩子 + 养老照护 + 城市通勤。
+
+对劳动者来说，城市家政可以是一条进入现金收入与迁移的入口路线。
+
+主要约束不只是价格。还有信任、信息不对称，以及能否在需要的时间找到一名可用的劳动者。
+
+## 2015–2019 —— 拥堵型未来
+
+档案、App、分类、明码标价和预约降低了搜索摩擦。
+
+但家庭现在要比较更多的劳动者和服务类型，劳动者也在积累证书、评分和专门技能。注意力和信任仍然稀缺。
+
+数字便利可以与以下并存：
+
+- 劳动者短缺；
+- 长工时；
+- 劳动关系不明；
+- 反复更换；
+- 核验劳动。
+
+## 2020–2022 —— 偶发型未来
+
+照护市场可以完全数字可寻址，却仍然失败，因为劳动者无法实际进入住宅。
+
+照护连续性变成了一项家庭偶发性问题。
+
+## 2023–2026 —— 防守型未来
+
+双方都越来越看重连续性：
+
+### 家庭
+
+- 可靠的到达；
+- 经核验的身份 / 技能；
+- 可预期的价格；
+- 替换路径；
+- 稳定的育儿 / 养老照护覆盖。
+
+### 劳动者
+
+- 派单的连续性；
+- 重复客户；
+- 合同；
+- 保险 / 社会保险；
+- 得到承认的技能等级；
+- 职业晋升。
+
+关键词不再只是“便利”。而是**可靠性**。
+
+---
+
+# 9. 海外对照：家务劳动早于平台，而私人住宅雇佣仍然是一条难走的边界
+
+## 9.1 美国，1974：法律覆盖必须跨过私人住宅的边界
+
+美国劳工部指出，1938 年的《公平劳动标准法》最初并未保护由家庭直接雇佣的家政服务劳动者。国会在 **1974** 年把最低工资和加班的覆盖明确扩展到家政服务劳动者，同时也为某些类别创设了特定豁免。
+
+来源：
 
 - U.S. Department of Labor, Fact Sheet — Application of the FLSA to Domestic Service
 - https://www.dol.gov/agencies/whd/fact-sheets/flsa-domestic-service
 
-Evidence grade: A — current official legal / historical explanation.
+证据等级：A —— 当前的官方法律 / 历史说明。
 
-This shows a cross-national structural problem:
+这显示了一个跨国结构性问题：
 
-> work performed inside a private household can be socially indispensable while fitting awkwardly into ordinary employment institutions.
+> 在私人住宅内部完成的劳动，可以是对社会不可或缺的，却又很难嵌进普通的雇佣制度。
 
-## 9.2 Care.com, 2012–2013: digital matching did not automatically become employment or vetting
+## 9.2 Care.com，2012–2013：数字匹配没有自动变成雇佣或背景核查
 
-Care.com's 2013 S-1 described a marketplace where families could review caregiver profiles and pay a subscription to contact caregivers and access background checks.
+Care.com 2013 年的 S-1 描述了一个市场：家庭可以查看照护者档案，付费订阅以联系照护者并获取背景核查。
 
-Source:
+来源：
 
-- SEC S-1: https://www.sec.gov/Archives/edgar/data/1412270/000104746913011159/a2217607zs-1.htm
+- SEC S-1：https://www.sec.gov/Archives/edgar/data/1412270/000104746913011159/a2217607zs-1.htm
 
-Evidence grade: A for company-reported product / business model.
+证据等级：A，针对公司自述的产品 / 商业模式。
 
-A 2012 Care.com UK launch release explicitly said that Care.com connected families and caregivers but did **not** employ, recommend or endorse them, leaving users responsible for selection and required checks.
+2012 年 Care.com 英国上线的新闻稿明确说，Care.com 连接家庭与照护者，但**不**雇佣、推荐或为它们背书，把挑选和必要核查留给用户负责。
 
-Source:
+来源：
 
 - https://www.prnewswire.com/news-releases/carecom-the-largest-online-marketplace-for-finding-care-in-the-us-announces-uk-expansion-148499945.html
 
-Evidence grade: B/F2 — contemporaneous company statement.
+证据等级：B/F2 —— 同时代公司声明。
 
-### Comparative finding
+### 比较发现
 
-The common platform transition is:
+共同的平台转变是：
 
-> telephone / agency / acquaintance → searchable profiles → digital messaging / booking → background / reputation tools.
+> 电话 / 中介 / 熟人 → 可搜索的档案 → 数字消息 / 预约 → 背景 / 声誉工具。
 
-But the hard boundary persists:
+但那条硬边界依然存在：
 
-> **platform matches people; someone still has to decide whether to let a stranger into a home.**
+> **平台把人匹配起来；仍然得有人决定是否让一个陌生人进家门。**
 
-China's 1986 evidence adds a distinctive institutional layer: migration / temporary-residence and state-authorized intermediary requirements were directly embedded in the household-worker route.
-
----
-
-# 10. What the Internet actually changed
-
-The Internet did not create domestic-service labor.
-
-It changed at least six parts of the route.
-
-### 10.1 Discovery
-
-From:
-
-- acquaintance;
-- street / neighborhood intermediary;
-- service company;
-- phone hotline;
-
-to searchable profiles and apps.
-
-### 10.2 State visibility
-
-Workers can acquire visible status fields such as:
-
-- available / busy;
-- skills;
-- service history;
-- ratings;
-- certificates;
-- location.
-
-These states can change much faster than archive captures.
-
-### 10.3 Scheduling
-
-Domestic labor becomes bookable in explicit time slots.
-
-### 10.4 Trust signaling
-
-Identity, health, insurance, training and reviews can be surfaced before arrival.
-
-### 10.5 Transaction
-
-Membership, booking, payment and wages can move into online systems.
-
-### 10.6 Reputation persistence
-
-Past service may become a portable profile or rating history rather than remaining only in one household's memory.
-
-But none of these means actual private-home labor becomes fully observable.
+中国 1986 年的证据加上一层有区别的制度层：流动 / 暂住和国家授权中介的要求，被直接嵌入到家政服务员的路线之中。
 
 ---
 
-# 11. Historical-visibility problem
+# 10. 互联网实际改变了什么
 
-Domestic service creates a severe evidence asymmetry.
+互联网没有发明家政服务劳动。
 
-Public archives may preserve:
+它至少改变了这条路线中的六个部分。
 
-- company pages;
-- worker profile templates;
-- app screenshots;
-- service categories;
-- advertised rates;
-- booking buttons;
-- public reviews.
+### 10.1 发现
 
-They usually do **not** preserve:
+从：
 
-- what time the worker actually arrived;
-- whether duties expanded beyond the advertised scope;
-- night waking;
-- unpaid standby;
-- household conflict;
-- who held the key;
-- whether the worker ate / rested normally;
-- the worker's own family-care arrangements;
-- the exact agency cut;
-- off-platform replacement;
-- informal payments;
-- quiet long-term relationships that never generated a complaint or review.
+- 熟人；
+- 街道 / 邻里中介；
+- 服务公司；
+- 电话热线；
 
-The private home is therefore a **historical dark zone inside a highly digitized market**.
+到可搜索的档案和 App。
 
----
+### 10.2 状态可见性
 
-# 12. Counterexamples and anti-romanticization rules
+劳动者可以获得可见的状态字段，例如：
 
-Do not write:
+- 可用 / 忙碌；
+- 技能；
+- 服务历史；
+- 评分；
+- 证书；
+- 位置。
 
-> paid domestic service liberated women.
+这些状态的变化，比存档抓取快得多。
 
-Instead ask **which women** and **whose time**.
+### 10.3 排期
 
-A professional mother may remain in paid employment because another woman supplies care. The worker may herself rely on relatives for her own children.
+家政劳动变得可以在明确的时间段里被预约。
 
-Do not write:
+### 10.4 信任信号
 
-> platformization formalized domestic work.
+身份、健康、保险、培训和评价可以在到岗之前被呈现出来。
 
-Platforms can coexist with ambiguous contracts, intermediary models, informal referrals and weak social insurance.
+### 10.5 交易
 
-Do not write:
+会员、预约、支付和工资可以进入在线系统。
 
-> young graduates entering the industry proves stigma disappeared.
+### 10.6 声誉的持久化
 
-A few intentional entrants prove the route became imaginable; they do not prove general occupational prestige.
+过去的服务可能变成一份可携带的档案或评分历史，而不再只留在某一个家庭的记忆里。
 
-Do not write:
-
-> shortages mean workers have bargaining power everywhere.
-
-Search friction, location, skill labeling, migration, age preferences, live-in requirements and platform ranking can produce local surplus and shortage at the same time.
-
-Do not write:
-
-> a rating or certificate proves service quality.
-
-It proves a claim / record state whose provenance must still be established.
+但这些都不意味着实际的私人住宅劳动变得完全可观察。
 
 ---
 
-# 13. Matrix implications
+# 11. 历史可见性问题
 
-| Matrix field | What this topic adds |
+家政服务制造了严重的证据不对称。
+
+公共档案可能保存：
+
+- 公司页面；
+- 劳动者档案模板；
+- App 截图；
+- 服务类别；
+- 广告价格；
+- 预约按钮；
+- 公开评价。
+
+它们通常**不**保存：
+
+- 劳动者实际几点到达；
+- 职责是否超出宣传范围；
+- 夜间起身；
+- 无偿待命；
+- 家庭冲突；
+- 钥匙在谁手里；
+- 劳动者是否正常吃饭 / 休息；
+- 劳动者自己家庭的照护安排；
+- 机构抽成的确切数额；
+- 平台之外的替换；
+- 非正式付款；
+- 从未产生投诉或评价的、安静的长期关系。
+
+因此，私人住宅是**一个高度数字化市场内部的历史暗区**。
+
+---
+
+# 12. 反例与反浪漫化规则
+
+不要写：
+
+> 付费家政解放了女性。
+
+而要问**哪些女性**、**谁的时间**。
+
+一位职业母亲可能因为有另一位女性提供照护而继续留在有酬就业中。劳动者自己也可能是依赖亲属照看自己的孩子。
+
+不要写：
+
+> 平台化使家务劳动正式化。
+
+平台可以与模糊的合同、中介模式、非正式介绍和薄弱的社会保险并存。
+
+不要写：
+
+> 年轻毕业生进入这个行业证明污名消失了。
+
+少数有意进入的人证明这条路线变得可以想象；他们不证明普遍的职业声望。
+
+不要写：
+
+> 短缺意味着劳动者在所有地方都有议价能力。
+
+搜索摩擦、位置、技能标签、迁移、年龄偏好、住家要求和平台排名，可以同时制造局部的过剩与短缺。
+
+不要写：
+
+> 评分或证书证明服务质量。
+
+它证明的是一种主张 / 记录状态，其来源仍然必须被确立。
+
+---
+
+# 13. 对重点矩阵的影响
+
+| 矩阵字段 | 本专题补充了什么 |
 |---|---|
-| education | training and certificates can create an adult re-entry route into care occupations |
-| employment | domestic service ranges from intermediary / household contract to employee-model career |
-| housing | live-in work can bundle workplace and residence; commuting cleaning separates them |
-| marriage/family | employer household can buy care capacity; worker household may lose physical presence |
-| migration | rural / intercity migration is often part of the worker route |
-| care | care can move from kin to paid stranger without leaving the private home |
-| informal labor | agency membership, direct household contract and platform matching can coexist |
-| long interruption | childcare or migration can interrupt both employer and worker careers differently |
-| credentials/records | ID, health, residence, training, insurance, ratings and contracts create layered trust |
-| communication | acquaintance → agency / telephone → Web profile → app / messaging / video interview |
-| Internet platform | discovery and status become queryable; actual service remains largely offline |
-| information access | information asymmetry falls but verification burden remains |
-| social relations | repeat households can become long-term client networks |
-| future expectation | paid care can sustain dual-career futures; careerized domestic work can sustain pension / promotion futures |
-| online/offline identity | worker profile and actual person / service must remain distinct |
-| platform disappearance | a vanished profile can erase visible work history even if years of service occurred |
+| 教育 | 培训与证书可以为成年人开辟一条重新进入照护职业的路线 |
+| 就业 | 家政从中介 / 家庭合同一直到员工制职业 |
+| 住房 | 住家工作可以把工作场所与住所打包在一起；通勤保洁则把两者分开 |
+| 婚姻家庭 | 雇主家庭可以购买照护能力；劳动者家庭可能失去身体在场 |
+| 迁移 | 农村 / 城市间迁移常常是劳动者路线的一部分 |
+| 照护 | 照护可以从亲属转向付费陌生人，而不离开私人住宅 |
+| 非正规劳动 | 机构会员、直接家庭合同和平台匹配可以并存 |
+| 长期中断 | 育儿或迁移会以不同方式打断雇主和劳动者的职业 |
+| 证件与记录 | 身份证、健康、居住、培训、保险、评分和合同共同造出分层的信任 |
+| 通信方式 | 熟人 → 中介 / 电话 → Web 档案 → App / 消息 / 视频面试 |
+| 互联网平台 | 发现与状态变得可查询；实际服务仍主要在线下 |
+| 信息获取 | 信息不对称下降，但核验负担仍在 |
+| 社交关系 | 重复的家庭可以变成长期客户网络 |
+| 未来预期 | 付费照护可以支撑双职业的未来；职业化的家政可以支撑养老金 / 晋升的未来 |
+| 线上/线下身份 | 劳动者档案与实际的人 / 服务必须保持区分 |
+| 平台消失与记忆 | 一个消失的档案可以抹去可见的工作史，即使实际服务了多年 |
 
 ---
 
-# 14. What we know
+# 14. 我们知道什么
 
-- Beijing had a large organized household-service network by 1985, before Chinese mass Internet access.
-- The 1986 Beijing route already used identity, health, residence, intermediary and contract interfaces.
-- By 2008 Guangzhou had a Web-accessible worker-registration system linked to a telephone-service layer.
-- 2009 contemporary reporting shows certificates and agency labels did not eliminate trust and employment-status problems.
-- By 2015 mobile software descriptions show domestic-worker details, reservations and worker-status claims becoming app-visible.
-- By 2017 app booking could specify service times while a signed service contract could still be absent.
-- 2020 demonstrates that online matching cannot overcome the final physical-access requirement.
-- 2025 first-person routes show domestic service can, for some workers, become a credentialed occupation with repeat clients, formal protections and promotion aspirations.
+- 到 1985 年，北京已经有大型的有组织家政服务网络，早于中国的互联网大众化。
+- 1986 年的北京路线已经使用了身份、健康、居住、中介与合同接口。
+- 到 2008 年，广州已经有一个与电话服务层相连的、可通过 Web 访问的劳动者登记系统。
+- 2009 年的同时代报道显示，证书和机构标签没有消除信任与雇佣状态问题。
+- 到 2015 年，移动软件描述显示家政服务员详情、预约和劳动者状态的主张开始变得 App 可见。
+- 到 2017 年，App 预约可以指定服务时间，而一份签署的服务合同仍可能缺席。
+- 2020 年证明，在线匹配无法克服最后的物理进入要求。
+- 2025 年的第一人称路线显示，家政服务对一些劳动者可以成为一种有凭证的职业，带有重复客户、正式保障和晋升愿望。
 
-# 15. What we can reasonably infer
+# 15. 我们能够合理推断什么
 
-- Paid domestic service should be modeled as a transfer of time between households, not a disappearance of care labor.
-- The benefit of purchased care to one household can depend on another household absorbing the worker's absence.
-- The main digital transition is from institution / telephone / acquaintance-mediated matching toward queryable labor identities and schedulable service states.
-- Reliability becomes a central defensive asset for both households and workers.
+- 付费家政应被建模为家庭之间的时间转移，而不是照护劳动的消失。
+- 购买的照护对一个家庭的好处，可能取决于另一个家庭吸收了这名劳动者的不在场。
+- 主要的数字转变，是从机构 / 电话 / 熟人中介的匹配，走向可查询的劳动身份和可排期的服务状态。
+- 可靠性成为家庭与劳动者双方的核心防守型资产。
 
-# 16. What we do not yet know
+# 16. 我们尚不知道什么
 
-- Representative longitudinal time budgets for employer households immediately before and after hiring domestic service.
-- Representative time budgets for workers' own households, especially live-in workers with children.
-- How much live-in availability was paid vs unpaid across periods.
-- The exact historical DOM / browser / charset behavior of `96909` and early domestic-service platforms without verified captures.
-- How frequently worker profiles accurately reflected current availability.
-- How often digital discovery converted to a completed, durable household relationship.
-- How platform ratings interacted with acquaintance referral and agency recommendation.
-
----
-
-# 17. Highest-value next evidence
-
-The next useful artifact is not another industry-size estimate.
-
-It is a paired **care-time ledger** covering the same period for both sides of one service relationship:
-
-### Household A
-
-- work schedules;
-- childcare / eldercare hours before hiring;
-- search time;
-- money paid;
-- direct care hours after hiring;
-- supervision / coordination time;
-- sleep / commute / paid-work changes.
-
-### Worker B
-
-- service hours;
-- commute / live-in time;
-- night interruptions;
-- unpaid standby;
-- training time;
-- wages actually received;
-- days between orders;
-- contact with own children / parents;
-- care performed by relatives in the worker's household.
-
-That paired ledger would let the repository replace the vague phrase “outsourcing saved time” with a historically measurable statement:
-
-> **whose hours moved to whom, at what price, and what new life became possible on each side.**
+- 雇主家庭在雇佣家政服务前后紧邻时期的有代表性的纵向时间预算。
+- 劳动者自己家庭的有代表性时间预算，尤其是带孩子的住家劳动者。
+- 各时期的住家可用时间里，有多少是有酬的、多少是无酬的。
+- 在没有经核实抓取的情况下，`96909` 和早期家政平台确切的历史 DOM / 浏览器 / 字符集行为。
+- 劳动者档案有多频繁地准确反映当时的可用性。
+- 数字发现有多大频率转化为一段已完成且持久的家庭关系。
+- 平台评分如何与熟人推荐和机构推荐相互作用。
 
 ---
 
-## Cross-repository link
+# 17. 下一份价值最高的证据
 
-Old-Web state reconstruction belongs in:
+下一份有用的材料不是又一个行业规模估计。
+
+而是一份覆盖同一时期、针对同一段服务关系双方的成对**照护时间账本**：
+
+### 家庭 A
+
+- 工作日程；
+- 雇佣之前的育儿 / 养老照护小时数；
+- 寻找时间；
+- 支付的金额；
+- 雇佣之后的直接照护小时数；
+- 监督 / 协调时间；
+- 睡眠 / 通勤 / 有酬工作的变化。
+
+### 劳动者 B
+
+- 服务小时数；
+- 通勤 / 住家时间；
+- 夜间被打断；
+- 无偿待命；
+- 培训时间；
+- 实际收到的工资；
+- 两单之间的天数；
+- 与自己孩子 / 父母的联系；
+- 劳动者家庭中由亲属完成的照护。
+
+这样一份成对账本，可以让仓库用一句历史上可测量的陈述，取代“外包省了时间”这个含混的说法：
+
+> **谁的钟点移给了谁，以什么价格，以及双方各自有什么新的生活成为可能。**
+
+---
+
+## 跨仓库链接
+
+旧网状态重建应放入：
 
 `tmzncty/old-web-archaeology/docs/DOMESTIC_SERVICE_PROFILE_MATCHING_BOOKING_CREDENTIAL_AND_IN_HOME_SERVICE_STATE_GAPS_2008_2015.md`
 
-The old-Web note should preserve platform / profile / booking evidence boundaries; this note remains focused on ordinary life and life-course consequences.
+旧网笔记应保留平台 / 档案 / 预约的证据边界；本笔记仍然聚焦于普通生活与人生历程后果。
