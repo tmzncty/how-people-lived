@@ -77,7 +77,7 @@ The aim is to be able to answer: **where did a person's 24 hours go?**
 
 ### Mobility
 
-- [ ] walking range
+- [x] walking range — first comparative note (gait speed studies; US street-railway census; England NTS 2023; China 2018 time-use)
 - [x] bicycles — first note (1890s US/UK prices, China ownership series, Netherlands/Denmark present-day)
 - [x] horse omnibus — initial London evidence
 - [ ] horse and carriage more broadly
