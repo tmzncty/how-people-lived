@@ -68,7 +68,7 @@ Build topic notes that can be reused across many life slices.
 - [ ] paid domestic service
 - [ ] child labor / children's household work where relevant
 - [x] weekends and days off — same note; Chinese 1994/1995 two-day-weekend rules and the 2018 diary contrast
-- [ ] retirement
+- [x] retirement — first cross-period note (UK 1908–1948, Germany 1889, US 1935–, China 1951–)
 - [ ] time-use surveys
 
 The aim is to be able to answer: **where did a person's 24 hours go?**
