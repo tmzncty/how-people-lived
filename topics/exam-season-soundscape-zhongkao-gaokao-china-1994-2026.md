@@ -159,7 +159,7 @@ It suits this repository particularly well because it pulls "graduation" back fr
 
 The report also notes that among the students who recorded the song, some were recommended for admission to domestic universities, some received offers from foreign universities, and others sat the gaokao. That is, the "parting" in the song is not a metaphor: **within a few weeks one class really was split apart by different educational systems and geographical paths.**
 
-This can be cross-referenced directly with the repository's existing [Nanjing, 2010: Future Horizons of Selective Urban High School Graduates](../places/china/nanjing-selective-high-school-graduate-future-horizons-2010.zh-CN.md).
+This can be cross-referenced directly with the repository's existing [Nanjing, 2010: Future Horizons of Selective Urban High School Graduates](../places/china/nanjing-selective-high-school-graduate-future-horizons-2010.md).
 
 Another important thing about "Days on Beijing East Road" is that it proves a "graduation song" no longer had to be supplied by the professional music industry. Students could write, record, shoot, and upload it themselves, and it could then be sung and rewritten by other schools.
 
@@ -456,7 +456,7 @@ The exam gave this change an institutional point in time; the song gave it a sou
 
 ## Related notes
 
-- [Nanjing, 2010: Future Horizons of Selective Urban High School Graduates](../places/china/nanjing-selective-high-school-graduate-future-horizons-2010.zh-CN.md)
+- [Nanjing, 2010: Future Horizons of Selective Urban High School Graduates](../places/china/nanjing-selective-high-school-graduate-future-horizons-2010.md)
 - [When Did University Become an Ordinary Life Option](when-did-university-become-an-ordinary-life-option.md)
 - [Parents and Children's Futures](parents-and-childrens-futures.md)
 - [The School-to-Work Transition as a Life Stage](school-to-work-transition-as-a-life-stage.md)

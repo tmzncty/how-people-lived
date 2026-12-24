@@ -98,7 +98,7 @@ This means the rupture of graduation is first of all a **rupture of space**: peo
 
 The repository already has a separate life slice that reconstructs the institutions and infrastructure behind this:
 
-- [Nanjing, 2010: future horizons of graduates of a selective urban high school](../places/china/nanjing-selective-high-school-graduate-future-horizons-2010.zh-CN.md)
+- [Nanjing, 2010: future horizons of graduates of a selective urban high school](../places/china/nanjing-selective-high-school-graduate-future-horizons-2010.md)
 
 That material shows that for a highly selective urban school such as Nanjing Foreign Language School, paths including domestic universities, recommendation for admission without examination, the gaokao and overseas universities were indeed simultaneously visible; but this "many futures" cannot be extrapolated to people of the same age across the whole country.
 
@@ -387,7 +387,7 @@ The investigation of "Song of the Past" has already proved that this cannot be l
 
 ## Related entries
 
-- [Nanjing, 2010: future horizons of graduates of a selective urban high school](../places/china/nanjing-selective-high-school-graduate-future-horizons-2010.zh-CN.md)
+- [Nanjing, 2010: future horizons of graduates of a selective urban high school](../places/china/nanjing-selective-high-school-graduate-future-horizons-2010.md)
 - [2003–2010 adolescence: PC Internet, QQ, Internet cafés and owned media files](../places/china/millennial/adolescence-2003-2010.md)
 - [Adolescence, c. 2012–2019: the smartphone becomes the default terminal](../places/china/gen-z/adolescence-2012-2019.md)
 - [Owned media versus platform access](owned-media-vs-platform-access.md)

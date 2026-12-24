@@ -193,10 +193,10 @@ This topic is a broader historical framework. The repository already has several
 
 - [How much work remains after a death: household winding-up, posthumous identity, online commemoration and the safety net for those with no close kin](death-as-household-work-posthumous-identity-and-kinless-administration-china-1958-2026.md)
 - [From "a person" to "a record": Nazino, administrative sorting, forced deportation and statistical disappearance (USSR, 1933)](from-person-to-record-administrative-sorting-deportation-and-statistical-disappearance-nazino-1933.md)
-- [From death certificate to "the account is still alive": death registration, remote mourning, digital posthumous identity and end-of-life interfaces](death-registration-online-mourning-digital-afterlife-and-posthumous-identity-china-1956-2026.zh-CN.md)
+- [From death certificate to "the account is still alive": death registration, remote mourning, digital posthumous identity and end-of-life interfaces](death-registration-online-mourning-digital-afterlife-and-posthumous-identity-china-1956-2026.md)
 - [From "returning to the grave" to continuing bonds: online memorials, remote mourning and posthumous memory](from-grave-return-to-continuing-bond-address-online-memorial-remote-mourning-and-posthumous-memory-china-2000-2026.md)
-- [From graves to digital afterlives: mourning addressability, memorial persistence and posthumous account governance](from-graves-to-digital-afterlives-mourning-addressability-memorial-persistence-and-posthumous-account-governance-china-1980-2026.zh-CN.md)
-- [From visiting a grave to keeping an account alive: mourning, digital remains and posthumous social presence](from-visiting-a-grave-to-keeping-an-account-alive-mourning-digital-remains-and-posthumous-social-presence-china-1980-2026.zh-CN.md)
+- [From graves to digital afterlives: mourning addressability, memorial persistence and posthumous account governance](from-graves-to-digital-afterlives-mourning-addressability-memorial-persistence-and-posthumous-account-governance-china-1980-2026.md)
+- [From visiting a grave to keeping an account alive: mourning, digital remains and posthumous social presence](from-visiting-a-grave-to-keeping-an-account-alive-mourning-digital-remains-and-posthumous-social-presence-china-1980-2026.md)
 
 These topics mainly answer "what happens after death" in modern administrative and digital life.
 
