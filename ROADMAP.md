@@ -268,7 +268,7 @@ Education belongs to ordinary life as a material fact before it is a policy: a b
 - [ ] literacy: who could read and write, by cohort and sex
 - [x] the school day and the school year — first comparative note (England 1833–1999, US 2018, China 1950s–2021)
 - [ ] compulsory schooling and the school-leaving age
-- [ ] school costs to the family: fees, books, uniforms, transport
+- [x] school costs to the family: fees, books, uniforms, transport — first note (England 1870–1918; US c.1910–1940; China 1986–2025)
 - [x] homework, tutoring and the after-school hour — first note (China CIEFR-HS 2017 and 2021 double reduction; Korea 2023; Japan 2025; PISA homework hours)
 - [ ] the classroom: class size, seating, slate and chalk, the teacher's day
 - [ ] school meals and school health

@@ -120,6 +120,7 @@ This axis treats death as part of ordinary life rather than as the point where o
 
 - [The school-day and the school year: how a timetable came to own a child's hours](school-day-and-school-year.md) — England and Wales 1833–1999 (the 380-session/190-day year rule), US state minimums in days and hours (2018), China's weekly lesson plans (2001) and 2021 school-hours and sleep caps; attendance, travel, half-time schooling and the long summer holiday
 - [Homework, tutoring and the after-school hour: who owns the hours between the last bell and bedtime, 1970s–2026](homework-tutoring-and-the-after-school-hour.md) — homework minutes, shadow education in China, Korea and Japan, who supervises and who pays; China 2017 off-campus participation 47.2% and 13.2% of household consumption
+- [What a family paid for a child to go to school: fees, books, uniforms and the road](school-costs-to-the-family.md) — school pence and free places in England, free high school and its limits in the United States, China's road from "no tuition" to the two exemptions, and the household bill that remained
 - [Mass higher education worldwide: when university became an ordinary family question, 1940–2025](mass-higher-education-expansion-worldwide.md) — US G.I. Bill and the 1945–1975 transition, Robbins 1963, Korea's 1981 graduation-quota policy, China 3.4% (1990) → 60.2% (2023), world gross enrolment 14.0% (1990) → 43.0% (2023), tuition and the degree's changing worth
 
 ### Generational comparison tools
