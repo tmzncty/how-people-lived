@@ -46,7 +46,7 @@ Build topic notes that can be reused across many life slices.
 - [x] heating — first comparative note (US/UK fuel switch and central heating; northern China district heating)
 - [x] cooling and electric fans — first note (US/China fan and air-conditioner ownership, prices; pre-machine cooling)
 - [x] lighting: candle, oil, gas, electric — first general note
-- [ ] furniture
+- [x] furniture — first note (US 1897–1900; England 1901; China 1957–2012)
 - [x] sleeping arrangements — first comparative note (England and Wales, US, northern China)
 - [x] rent and home ownership — first comparative note (US 1900–2000; England and Wales 1918–2011; China 1994–2023)
 
