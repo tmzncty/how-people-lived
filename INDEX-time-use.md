@@ -18,6 +18,7 @@ The central question is:
 - [Shopping, errands and outsourced logistics](topics/shopping-errands-and-outsourced-logistics.md)
 - [From scheduled information to ambient information](topics/from-scheduled-to-ambient-information.md)
 - [Opening hours, temporal executability and asynchronous life administration, China 1987–2026](topics/opening-hours-temporal-executability-and-asynchronous-life-administration-china-1987-2026.md)
+- [Waiting until midnight to run an experiment — two evenings in a Chinese-language technical chat, December 2026](topics/waiting-for-midnight-ai-quotas-2026.md)
 
 ## Source and data guides
 

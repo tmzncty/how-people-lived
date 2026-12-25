@@ -48,6 +48,7 @@ They are not intended to give one universal history. Their job is to provide reu
 - [From search to collaboration](from-search-to-ai-collaboration.md) — how asking, synthesizing and evaluating shift when AI joins the work
 - [How did people write reports in 'ancient times'? Future archaeology of the generative-AI transition, 2026](pre-generative-ai-report-writing-as-future-archaeology-2026.md) — a Chinese-language case note separating satire, tool capabilities and the redistribution of report-writing labor
 - [Why discuss AI subjectivity at all? An everyday human–Agent case, 2026](why-discuss-ai-subjectivity-everyday-agent-relations-2026.md) — a contemporaneous Chinese-language case note tracing the question from adaptation and dissent to autonomy, authority, responsibility and the historical conditions that make "subjectivity" worth discussing
+- [Waiting until midnight to run an experiment — two evenings in a Chinese-language technical chat, December 2026](waiting-for-midnight-ai-quotas-2026.md) — how one user divided work between two assistants, why small matrices came first and what the last message tells us about sleep
 
 ### Household survival and budget systems
 
