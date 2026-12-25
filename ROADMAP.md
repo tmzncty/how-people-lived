@@ -36,7 +36,7 @@ Build topic notes that can be reused across many life slices.
 - [x] toilets, sewage and waste removal — first general note
 - [x] bathing and hot water — first comparative note (US/UK plumbing, baths and heaters; China urban water-heater ownership)
 - [x] dishwashing — first note (US, England, China, 1850–2025)
-- [ ] food markets and shopping frequency
+- [x] food markets and shopping frequency — first comparative note (US 1929–2025; England 1948–2024; China 1985–2024)
 - [ ] canning, salting, drying, pickling and iceboxes
 
 ### Housing

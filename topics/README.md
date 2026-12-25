@@ -10,6 +10,7 @@ They are not intended to give one universal history. Their job is to provide reu
 
 - [Refrigeration](refrigeration.md) — food preservation, ice delivery, electric refrigeration, cold chains and household adoption
 - [Dishes, sink and suds: who washed up, and what the work was made of](dishwashing-and-kitchen-work.md) — the chain of washing-up tasks, sink and drainboard standards, soap and cloths, the machine from the 1850 patent to 72.7% of US homes, and who in the household did the work (US, England, China, 1850–2025)
+- [Food markets and shopping frequency: how often a household went out for food, and where it went](food-markets-and-shopping-frequency.md) — US food-away-from-home 19.9% (1929) → 56.3% (2025), FoodAPS 11 acquisition events a week, England 167 shopping trips a year (2024), China 17 minutes a day (2018) → 15 (2024), a supermarket once a week after the refrigerator and the car (US, Britain, China)
 - [Laundry and washing machines](laundry-and-washing-machines.md) — the full labor chain behind clean clothes and the gradual mechanization of individual stages
 - [Lighting and electrification](lighting-and-electrification.md) — candles, oil, gas, electric light, wiring, rural/urban electrification and the changing usable night
 - [Water, sanitation and toilets](water-sanitation-and-toilets.md) — carrying water, plumbing, shared facilities, sewers, bathing and the labor hidden behind a tap
