@@ -291,7 +291,7 @@ It focuses on: **whether an ordinary person at that time really had the practica
 - [When a song becomes an archive of an era: from "The Days on Beijing East Road" to "Songs of the Past"](songs-as-everyday-life-archives-china-2010-2020.md)
 - [Owned media versus platform access](owned-media-vs-platform-access.md)
 - [From reader letters to personal pages: self-publishing and platformed public identity](personal-homepages-self-publishing-and-platformed-public-identity-china-1980-2026.md)
-- [Stranger life scripts, forums and alternative life-course visibility](stranger-life-scripts-forums-peer-advice-and-alternative-life-course-visibility-china-1980-2026.zh-CN.md)
+- [Stranger life scripts, forums and alternative life-course visibility](stranger-life-scripts-forums-peer-advice-and-alternative-life-course-visibility-china-1980-2026.md)
 - [Adolescence, c. 2012–2019: the smartphone becomes the default terminal](../places/china/gen-z/adolescence-2012-2019.md)
 
 ---

@@ -9,9 +9,9 @@ A third layer follows from these two: literature can also provide **life scripts
 
 For the repository-wide integration with the literary-history material in `tmzncty/The-Paper-Cosmos`, see:
 
-- [文学史 × 日常生活史：整合框架](literary-history/README.zh-CN.md)
+- [文学史 × 日常生活史：整合框架](literary-history/README.md)
 - [文学史 → 日常生活史：研究映射表](literary-history/CROSSWALK.md)
-- [文学实践：人怎样写、传、读、听和记住作品](practices/README.zh-CN.md)
+- [文学实践：人怎样写、传、读、听和记住作品](practices/README.md)
 - [Fiction as ordinary-life evidence: narrative baselines, class normalization, and latent identity stacks](../topics/fiction-as-ordinary-life-evidence-narrative-baselines-and-latent-identity-stacks.md)
 
 The guiding relationship is:
@@ -99,6 +99,7 @@ The work itself is only one node. Also ask:
 
 - [*Around the World in Eighty Days*: transport infrastructure and the scheduled globe](around-the-world-in-eighty-days.md)
 - [*Dracula* (1897): the novel as a late-Victorian information machine](dracula-1897-information-machine.md)
+- [*Sherlock Holmes*: the London life-world of post, telegrams, evening papers, cabs, gaslight and lodging](sherlock-holmes-london-life-world.md)
 
 ## The rule
 

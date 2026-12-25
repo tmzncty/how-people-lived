@@ -43,7 +43,7 @@ It is also a **context companion for reading literature**. If a novel mentions a
 
 - [Living with death: mortality, bereavement, burial and ordinary life](topics/living-with-death-mortality-bereavement-burial-and-ordinary-life.md)
 - [Death as household work](topics/death-as-household-work-posthumous-identity-and-kinless-administration-china-1958-2026.md)
-- [A piano teacher, institutional evaluation, and contested memory after death: Bai Baoguo, 2026](topics/bai-baoguo-art-teaching-evaluation-public-letter-and-death-2026.zh-CN.md) — a source-separated case note on art teaching, metrics, public claims and grief
+- [A piano teacher, institutional evaluation, and contested memory after death: Bai Baoguo, 2026](topics/bai-baoguo-art-teaching-evaluation-public-letter-and-death-2026.md) — a source-separated case note on art teaching, metrics, public claims and grief
 - [From a person to a record: Nazino, administrative sorting, forced movement and statistical disappearance](topics/from-person-to-record-administrative-sorting-deportation-and-statistical-disappearance-nazino-1933.md)
 
 ### Literature
@@ -192,6 +192,12 @@ See: [`literature/around-the-world-in-eighty-days.md`](literature/around-the-wor
 The characters combine telegrams, phonograph diaries, typewriters, newspaper files, duplicate copies and railway timetables into a late-Victorian information-processing system.
 
 See: [`literature/dracula-1897-information-machine.md`](literature/dracula-1897-information-machine.md).
+
+### *Sherlock Holmes*
+
+Holmes works through a London where letters arrive six to twelve times a day, telegrams are priced by the word, evening papers compete on editions, cabs charge a shilling for two miles, the Underground runs on steam, and a million gas lamps light the streets.
+
+See: [`literature/sherlock-holmes-london-life-world.md`](literature/sherlock-holmes-london-life-world.md).
 
 The same method can be applied to modern fiction:
 

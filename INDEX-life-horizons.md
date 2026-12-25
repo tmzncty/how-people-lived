@@ -9,8 +9,10 @@ This index collects entries about what people thought a life should become.
 - [Life goals, adulthood and the expected life course](topics/life-goals-and-adulthood.md)
 - [What did a "good job" mean?](topics/what-did-a-good-job-mean.md)
 - [When did "I don't like this job" become a sufficient reason to leave?](topics/when-did-liking-your-job-become-a-reason-to-leave.md)
-- [Career gaps, holding states and re-entry](topics/career-gaps-holding-states-reentry-and-discontinuous-life-courses-china-1997-2026.zh-CN.md)
+- [Career gaps, holding states and re-entry](topics/career-gaps-holding-states-reentry-and-discontinuous-life-courses-china-1997-2026.md)
 - [When did university become an ordinary life option?](topics/when-did-university-become-an-ordinary-life-option.md)
+- [Mass higher education worldwide: when university became an ordinary family question](topics/mass-higher-education-expansion-worldwide.md)
+- [The 1999 college expansion: 1.6 million places, who paid, and the queue after graduation](topics/china-1999-college-expansion-and-its-effects.md)
 - [Education re-entry, adult continuing learning and recursive life courses](topics/education-reentry-adult-continuing-learning-and-recursive-life-courses-china-1979-2026.md) — how broadcast/TV university, self-study exams, Web learning platforms, continuing education and youth night schools let education recur after work rather than remain a one-time youth stage
 - [From paper credentials to searchable proof](topics/from-paper-credential-to-searchable-proof-education-verification-and-credential-stacking-china-1993-2026.md)
 - [Parents and children's futures](topics/parents-and-childrens-futures.md)

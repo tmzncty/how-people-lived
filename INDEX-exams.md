@@ -14,11 +14,11 @@ The current China-focused research line begins with **zhongkao / junior-secondar
 
 ## Related completed research
 
-- [南京，2010：选择性城市高中毕业生的未来地平线](places/china/nanjing-selective-high-school-graduate-future-horizons-2010.zh-CN.md) — one graduating class, multiple domestic and overseas routes, and *Beijing East Road* as a contemporary micro-source
+- [南京，2010：选择性城市高中毕业生的未来地平线](places/china/nanjing-selective-high-school-graduate-future-horizons-2010.md) — one graduating class, multiple domestic and overseas routes, and *Beijing East Road* as a contemporary micro-source
 - [When did university become an ordinary life option?](topics/when-did-university-become-an-ordinary-life-option.md)
 - [Parents and children's futures](topics/parents-and-childrens-futures.md)
 - [School-to-work transition as a life stage](topics/school-to-work-transition-as-a-life-stage.md)
-- [Career gaps, holding states and re-entry](topics/career-gaps-holding-states-reentry-and-discontinuous-life-courses-china-1997-2026.zh-CN.md) — includes exam preparation as a holding state
+- [Career gaps, holding states and re-entry](topics/career-gaps-holding-states-reentry-and-discontinuous-life-courses-china-1997-2026.md) — includes exam preparation as a holding state
 - [Education re-entry, adult continuing learning and recursive life courses](topics/education-reentry-adult-continuing-learning-and-recursive-life-courses-china-1979-2026.md)
 
 ## Research program

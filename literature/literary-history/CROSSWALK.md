@@ -1,7 +1,7 @@
 # Literary history → history of everyday life: research mapping table
 
 Status: working crosswalk / research routing map  
-Parent: [`README.zh-CN.md`](README.zh-CN.md)
+Parent: [`README.zh-CN.md`](README.md)
 
 This table is neither a new literary-history catalogue nor another copy of what is in `The-Paper-Cosmos`. Its function is: when a "human question" appears in literary history, to judge what historical question it should be converted into in `how-people-lived`, what evidence should be sought, and which kind of research page it should finally land on.
 
@@ -58,11 +58,12 @@ The four cards can be merged into one page, or split apart when there is enough 
 
 - [`../around-the-world-in-eighty-days.md`](../around-the-world-in-eighty-days.md): plot and global transport infrastructure.
 - [`../dracula-1897-information-machine.md`](../dracula-1897-information-machine.md): novel structure and the telegraph, typing, record-keeping and information aggregation.
+- [`../sherlock-holmes-london-life-world.md`](../sherlock-holmes-london-life-world.md): short-story plots and London's post, telegrams, evening papers, cabs, Underground, gaslight and lodging.
 - [`../../topics/wenzhou-family-retrospective-period-drama-mobility-family-separation-and-life-horizons-1980s-2012.zh-CN.md`](../../topics/wenzhou-family-retrospective-period-drama-mobility-family-separation-and-life-horizons-1980s-2012.md): screen representation, migration, entrepreneurship and family separation.
 
 ### Literary practice
 
-- [`../practices/README.zh-CN.md`](../practices/README.zh-CN.md): an outline of literary practice.
+- [`../practices/README.zh-CN.md`](../practices/README.md): an outline of literary practice.
 - [`../../topics/from-mail-submission-to-serialized-platform-authorship-publishing-addressability-reader-feedback-and-second-careers-china-1980-2026.zh-CN.md`](../../topics/from-mail-submission-to-serialized-platform-authorship-publishing-addressability-reader-feedback-and-second-careers-china-1980-2026.zh-CN.md): from postal submission to platform serialisation.
 
 ### Generational memory and "possible lives"

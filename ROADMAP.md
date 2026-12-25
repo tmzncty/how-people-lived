@@ -34,21 +34,21 @@ Build topic notes that can be reused across many life slices.
 - [ ] ovens, stoves and rice cookers by region
 - [x] water supply and carrying water — first general note
 - [x] toilets, sewage and waste removal — first general note
-- [ ] bathing and hot water
-- [ ] dishwashing
+- [x] bathing and hot water — first comparative note (US/UK plumbing, baths and heaters; China urban water-heater ownership)
+- [x] dishwashing — first note (US, England, China, 1850–2025)
 - [ ] food markets and shopping frequency
 - [ ] canning, salting, drying, pickling and iceboxes
 
 ### Housing
 
-- [ ] typical floor area by place and period
-- [ ] household crowding
+- [x] typical floor area by place and period — first note: US new-house size, China census floor area, 1891–2021 crowding series
+- [x] household crowding — same note: persons per room, bedroom standard, statutory space standard
 - [x] heating — first comparative note (US/UK fuel switch and central heating; northern China district heating)
 - [x] cooling and electric fans — first note (US/China fan and air-conditioner ownership, prices; pre-machine cooling)
 - [x] lighting: candle, oil, gas, electric — first general note
-- [ ] furniture
-- [ ] sleeping arrangements
-- [ ] rent and home ownership
+- [x] furniture — first note (US 1897–1900; England 1901; China 1957–2012)
+- [x] sleeping arrangements — first comparative note (England and Wales, US, northern China)
+- [x] rent and home ownership — first comparative note (US 1900–2000; England and Wales 1918–2011; China 1994–2023)
 
 ### Clothing
 
@@ -63,12 +63,12 @@ Build topic notes that can be reused across many life slices.
 
 - [x] historical working-day length — first cross-period note (England/US factory day; China statutory and measured week)
 - [ ] commuting — first Walthamstow/Liverpool Street workmen's-train micro-slice added; broader coverage still needed
-- [ ] household budgets
+- [x] household budgets — first note (US 1901–2025; China 1978–2025; Rowntree 1901; UK FYE 2025)
 - [ ] wage-to-price comparisons
 - [ ] paid domestic service
 - [ ] child labor / children's household work where relevant
 - [x] weekends and days off — same note; Chinese 1994/1995 two-day-weekend rules and the 2018 diary contrast
-- [ ] retirement
+- [x] retirement — first cross-period note (UK 1908–1948, Germany 1889, US 1935–, China 1951–)
 - [ ] time-use surveys
 
 The aim is to be able to answer: **where did a person's 24 hours go?**
@@ -77,11 +77,11 @@ The aim is to be able to answer: **where did a person's 24 hours go?**
 
 ### Mobility
 
-- [ ] walking range
+- [x] walking range — first comparative note (gait speed studies; US street-railway census; England NTS 2023; China 2018 time-use)
 - [x] bicycles — first note (1890s US/UK prices, China ownership series, Netherlands/Denmark present-day)
 - [x] horse omnibus — initial London evidence
 - [ ] horse and carriage more broadly
-- [ ] tram and streetcar
+- [x] tram and streetcar — first comparative note (US 1902 census, UK 1878–1908, Shanghai/Beijing/Tianjin/Harbin)
 - [ ] railway classes and fares — first workmen's-fare/schedule case added; broader class and fare coverage still needed
 - [ ] steamship classes and timetables
 - [ ] buses
@@ -141,7 +141,7 @@ Death should not appear only as the final endpoint of a life course. Build compa
 - [x] establish the living-with-death research framework
 - [x] connect modern death administration and digital afterlife notes
 - [ ] age-specific mortality and life-table source guide
-- [ ] infant and child death as household experience
+- [x] infant and child death as household experience — first comparative note (England and Wales, US, China, c. 1900–2024)
 - [ ] widowhood, orphanhood and replacement household labor
 - [ ] dying at home versus institutional dying
 - [ ] body handling, funeral labor and funeral cost by place/period
@@ -166,6 +166,7 @@ Build notes around works where infrastructure changes how the plot is understood
 
 - [x] Jules Verne, *Around the World in Eighty Days* — global steam/rail network
 - [x] Bram Stoker, *Dracula* — telegraph, phonograph, typewriter, press and railway information stack
+- [x] Arthur Conan Doyle, *Sherlock Holmes* — 1890s London information and mobility systems: post, telegraph, press, cabs, Underground, gaslight, lodging, police
 - [x] screen fiction as ordinary-life evidence — F1/F2/F3/F4 representation-role method plus pilot cases
 - [x] *Home with Kids / 家有儿女* — first contemporaneous family-sitcom pilot on narrative normality, household class signals and digital life
 - [x] *Wenzhou Family / 温州一家人* — retrospective-period television case on migration, entrepreneurship, family separation and life horizons
@@ -260,6 +261,24 @@ A future interface should let a reader ask questions such as:
 - "How many technological eras coexisted in one city or household?"
 - "Where did a teenager in 2005 actually watch this television series, and with whom?"
 - "When did this song become part of a graduation ritual rather than merely a released recording?"
+
+## Phase 9 — Education: the schooled day
+
+Education belongs to ordinary life as a material fact before it is a policy: a building at a distance, a timetable that owns a child's morning, a bill a family has to pay, a book held open, a teacher paid.
+
+- [x] literacy: who could read and write, by cohort and sex — first note (China 1950–2020; UK/US/global comparisons)
+- [x] the school day and the school year — first comparative note (England 1833–1999, US 2018, China 1950s–2021)
+- [x] compulsory schooling and the school-leaving age — first comparative note (England 1880–1972; US 1852–1917; China 1986)
+- [x] school costs to the family: fees, books, uniforms, transport — first note (England 1870–1918; US c.1910–1940; China 1986–2025)
+- [x] homework, tutoring and the after-school hour — first note (China CIEFR-HS 2017 and 2021 double reduction; Korea 2023; Japan 2025; PISA homework hours)
+- [ ] the classroom: class size, seating, slate and chalk, the teacher's day
+- [ ] school meals and school health
+- [ ] girls' schooling
+- [ ] rural schooling: one-room schools, multi-grade classes, the teacher who walks in
+- [ ] who did not go: absentees, harvest labor, child minders, dropouts
+- [x] higher-education expansion: China 1999 and its effects — first note (admissions, tuition, graduation queue)
+- [x] higher-education expansion worldwide: enrolment series and its consequences — first note (US, UK, France, Japan, Korea, China, India, Latin America; 1940–2025)
+- [x] credential inflation and the graduate labour market — first note (US, UK, China, 1970–2026)
 
 ## Research principle for every phase
 

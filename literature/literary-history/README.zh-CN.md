@@ -122,6 +122,7 @@ Source snapshot: `The-Paper-Cosmos@8b84bc333bb42752ebf7555db1c4434399f20560`（2
 
 - `../around-the-world-in-eighty-days.md`：交通基础设施如何决定情节可能性；
 - `../dracula-1897-information-machine.md`：通信与信息处理如何成为小说结构；
+- `../sherlock-holmes-london-life-world.md`：邮政、电报、晚报、马车、地下铁、煤气灯与寄宿如何使侦探情节成立；
 - `../../topics/fiction-as-ordinary-life-evidence-narrative-baselines-and-latent-identity-stacks.md`：虚构作品作为 ordinary-life evidence 的方法论；
 - `../../topics/from-mail-submission-to-serialized-platform-authorship-publishing-addressability-reader-feedback-and-second-careers-china-1980-2026.zh-CN.md`：投稿、出版地址性与作者—读者反馈；
 - `../../topics/songs-as-everyday-life-archives-china-2010-2020.zh-CN.md`：歌曲作为日常生活与代际记忆材料；
