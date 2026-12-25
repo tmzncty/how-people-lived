@@ -52,6 +52,7 @@
 - [文学背景笔记](literature/README.zh-CN.md)
 - [《八十天环游地球》：被时刻表组织起来的全球交通](literature/around-the-world-in-eighty-days.zh-CN.md)
 - [《德古拉》作为 1897 年的信息机器](literature/dracula-1897-information-machine.zh-CN.md)
+- [《福尔摩斯》：伦敦的邮政、电报、晚报、马车与煤气灯](literature/sherlock-holmes-london-life-world.zh-CN.md)
 
 > 当前中文化仍在推进中。中文入口、方法论、基础框架与数字生活史已经可以独立阅读；其余专题文件会逐步补充中文版本。
 
