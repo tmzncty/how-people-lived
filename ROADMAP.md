@@ -166,6 +166,7 @@ Build notes around works where infrastructure changes how the plot is understood
 
 - [x] Jules Verne, *Around the World in Eighty Days* — global steam/rail network
 - [x] Bram Stoker, *Dracula* — telegraph, phonograph, typewriter, press and railway information stack
+- [x] Arthur Conan Doyle, *Sherlock Holmes* — 1890s London information and mobility systems: post, telegraph, press, cabs, Underground, gaslight, lodging, police
 - [x] screen fiction as ordinary-life evidence — F1/F2/F3/F4 representation-role method plus pilot cases
 - [x] *Home with Kids / 家有儿女* — first contemporaneous family-sitcom pilot on narrative normality, household class signals and digital life
 - [x] *Wenzhou Family / 温州一家人* — retrospective-period television case on migration, entrepreneurship, family separation and life horizons
