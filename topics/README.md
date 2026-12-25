@@ -119,6 +119,7 @@ This axis treats death as part of ordinary life rather than as the point where o
 ### Education and the schooled day
 
 - [The school-day and the school year: how a timetable came to own a child's hours](school-day-and-school-year.md) — England and Wales 1833–1999 (the 380-session/190-day year rule), US state minimums in days and hours (2018), China's weekly lesson plans (2001) and 2021 school-hours and sleep caps; attendance, travel, half-time schooling and the long summer holiday
+- [Mass higher education worldwide: when university became an ordinary family question, 1940–2025](mass-higher-education-expansion-worldwide.md) — US G.I. Bill and the 1945–1975 transition, Robbins 1963, Korea's 1981 graduation-quota policy, China 3.4% (1990) → 60.2% (2023), world gross enrolment 14.0% (1990) → 43.0% (2023), tuition and the degree's changing worth
 
 ### Generational comparison tools
 
