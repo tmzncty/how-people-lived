@@ -265,9 +265,9 @@ A future interface should let a reader ask questions such as:
 
 Education belongs to ordinary life as a material fact before it is a policy: a building at a distance, a timetable that owns a child's morning, a bill a family has to pay, a book held open, a teacher paid.
 
-- [ ] literacy: who could read and write, by cohort and sex
+- [x] literacy: who could read and write, by cohort and sex — first note (China 1950–2020; UK/US/global comparisons)
 - [x] the school day and the school year — first comparative note (England 1833–1999, US 2018, China 1950s–2021)
-- [ ] compulsory schooling and the school-leaving age
+- [x] compulsory schooling and the school-leaving age — first comparative note (England 1880–1972; US 1852–1917; China 1986)
 - [x] school costs to the family: fees, books, uniforms, transport — first note (England 1870–1918; US c.1910–1940; China 1986–2025)
 - [x] homework, tutoring and the after-school hour — first note (China CIEFR-HS 2017 and 2021 double reduction; Korea 2023; Japan 2025; PISA homework hours)
 - [ ] the classroom: class size, seating, slate and chalk, the teacher's day
