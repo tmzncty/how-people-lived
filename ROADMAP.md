@@ -261,6 +261,21 @@ A future interface should let a reader ask questions such as:
 - "Where did a teenager in 2005 actually watch this television series, and with whom?"
 - "When did this song become part of a graduation ritual rather than merely a released recording?"
 
+## Phase 9 — Education: the schooled day
+
+Education belongs to ordinary life as a material fact before it is a policy: a building at a distance, a timetable that owns a child's morning, a bill a family has to pay, a book held open, a teacher paid.
+
+- [ ] literacy: who could read and write, by cohort and sex
+- [ ] the school day and the school year
+- [ ] compulsory schooling and the school-leaving age
+- [ ] school costs to the family: fees, books, uniforms, transport
+- [ ] homework, tutoring and the after-school hour
+- [ ] the classroom: class size, seating, slate and chalk, the teacher's day
+- [ ] school meals and school health
+- [ ] girls' schooling
+- [ ] rural schooling: one-room schools, multi-grade classes, the teacher who walks in
+- [ ] who did not go: absentees, harvest labor, child minders, dropouts
+
 ## Research principle for every phase
 
 The project should always move from:
