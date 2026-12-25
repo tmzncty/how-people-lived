@@ -100,6 +100,7 @@
 - [作为人生阶段的从学校到工作的过渡](school-to-work-transition-as-a-life-stage.zh-CN.md) — 当毕业与稳定就业不再是同一个时刻
 - [职业空档、滞留状态与重返](career-gaps-holding-states-reentry-and-discontinuous-life-courses-china-1997-2026.zh-CN.md) — 健康、失业、备考、照护、迁移与主动暂停如何造出非连续的人生；毕业滞留状态、在线简历与重返路径如何决定那些年能否重新接回教育与工作
 - [从什么时候起，大学成了普通的人生选项？](when-did-university-become-an-ordinary-life-option.zh-CN.md) — 大学存在与普通家庭围绕它做规划之间的落差
+- [1999 年高校扩招：160 万个座位、谁来付钱，以及毕业后的队伍](china-1999-college-expansion-and-its-effects.zh-CN.md) — 1999 年一年招生增 47.4%、1997 并轨后的学费、毛入学率 9.8%→61.3%（1998–2025）、宿舍与独立学院，以及毕业生从 134 万（2002）到 1,105 万（2025）
 - [教育重返、成人继续学习与递归式人生历程](education-reentry-adult-continuing-learning-and-recursive-life-courses-china-1979-2026.zh-CN.md) — 电视／广播大学、自学考试、Web 学习平台、继续教育与低门槛夜校，如何让学习在进入劳动力之后反复发生，却不让工读兼容自动成立
 - [从纸质证书到可搜索的证明](from-paper-credential-to-searchable-proof-education-verification-and-credential-stacking-china-1993-2026.zh-CN.md) — 纸质文凭、电子注册、在线核验与证书组合如何让资历更可携带，同时造出新的记录、身份与数据库边界工作
 - [父母与子女的未来](parents-and-childrens-futures.zh-CN.md) — 教育、迁移与职业作为长期的家庭项目

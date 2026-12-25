@@ -275,6 +275,9 @@ Education belongs to ordinary life as a material fact before it is a policy: a b
 - [ ] girls' schooling
 - [ ] rural schooling: one-room schools, multi-grade classes, the teacher who walks in
 - [ ] who did not go: absentees, harvest labor, child minders, dropouts
+- [x] higher-education expansion: China 1999 and its effects — first note (admissions, tuition, graduation queue)
+- [ ] higher-education expansion worldwide: enrolment series and its consequences
+- [ ] credential inflation and the graduate labour market
 
 ## Research principle for every phase
 
