@@ -116,6 +116,10 @@
 - [什么算独立？](what-counted-as-independence.zh-CN.md) — 经济、居住、职业、地理与代际的独立
 - [作为人生目标的可选性](optionality-as-a-life-goal.zh-CN.md) — 保住换工作、换城市、换教育或换家庭计划的能力
 
+### 教育与被学校安排的一天
+
+- [上学日与学年：作息表如何占据了孩子的小时](school-day-and-school-year.zh-CN.md) —— 英格兰与威尔士 1833–1999（每学年 380 课次／190 天规则）、美国各州天数与小时下限（2018）、中国每周课时方案（2001）与 2021 年上课与睡眠时点封顶；出勤、上学路、半工半读与长暑假
+
 ### 代际比较工具
 
 - [成年的问题如何跨代变化？](how-the-problem-of-adulthood-changed-across-generations.zh-CN.md)
