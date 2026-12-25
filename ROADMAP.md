@@ -48,7 +48,7 @@ Build topic notes that can be reused across many life slices.
 - [x] lighting: candle, oil, gas, electric — first general note
 - [ ] furniture
 - [x] sleeping arrangements — first comparative note (England and Wales, US, northern China)
-- [ ] rent and home ownership
+- [x] rent and home ownership — first comparative note (US 1900–2000; England and Wales 1918–2011; China 1994–2023)
 
 ### Clothing
 
@@ -63,7 +63,7 @@ Build topic notes that can be reused across many life slices.
 
 - [x] historical working-day length — first cross-period note (England/US factory day; China statutory and measured week)
 - [ ] commuting — first Walthamstow/Liverpool Street workmen's-train micro-slice added; broader coverage still needed
-- [ ] household budgets
+- [x] household budgets — first note (US 1901–2025; China 1978–2025; Rowntree 1901; UK FYE 2025)
 - [ ] wage-to-price comparisons
 - [ ] paid domestic service
 - [ ] child labor / children's household work where relevant
@@ -277,7 +277,7 @@ Education belongs to ordinary life as a material fact before it is a policy: a b
 - [ ] who did not go: absentees, harvest labor, child minders, dropouts
 - [x] higher-education expansion: China 1999 and its effects — first note (admissions, tuition, graduation queue)
 - [x] higher-education expansion worldwide: enrolment series and its consequences — first note (US, UK, France, Japan, Korea, China, India, Latin America; 1940–2025)
-- [ ] credential inflation and the graduate labour market
+- [x] credential inflation and the graduate labour market — first note (US, UK, China, 1970–2026)
 
 ## Research principle for every phase
 

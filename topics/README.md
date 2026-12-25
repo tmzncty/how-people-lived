@@ -18,6 +18,7 @@ They are not intended to give one universal history. Their job is to provide reu
 - [Heating houses and fuel](heating-houses-and-fuel.md) — open fires, stoves and central heating; coal-to-gas fuel switches; room temperatures, fuel cost and who carried the coal (United States, Britain, northern China)
 - [Sleeping arrangements: who shared the bed, the room and the kang](sleeping-arrangements.md) — bed-sharing, statutory room/space standards, the northern Chinese kang, the shift from shared rooms to spare bedrooms, and what time-use surveys do and do not record about sleep and night care (England and Wales, United States, China)
 - [Household crowding and floor area: people per room, square metres per person, 1891–2025](household-crowding-and-floor-area.md) — persons per room, rooms per person, bedroom standard and statutory space standards; US 1940–2000 crowding (20.2% → 4.5% → 5.7%), England & Wales 1891/1901 tenements and 2011/2021 bedroom standard, EU-SILC 2024, China 2010→2020 per capita floor area 31.06 → 41.76 m² and rooms per person, US new single-family house size 1,525 → 2,142 sq ft
+- [Rent and home ownership: who held the key to the front door](rent-and-home-ownership.md) — tenure (owner, private renter, social renter, work-unit), entry and running costs, and who was excluded: US ownership 43.6% (1940) → 66.2% (2000), England & Wales 23% (1918) → 69% (2001) → 64% (2011), China work-unit privatisation
 - [Cooling and electric fans](cooling-and-electric-fans.md) — shade, porches, hand fans and punkah labour, ice and cold drinks, electric fans and window air conditioners in the United States and China, with ownership and price anchors
 - [Post, telegraph and information delay](post-telegraph-and-information-delay.md) — collection schedules, last-mile delivery, telegrams and lived information speed
 - [Communication and the cost of living far away](communication-and-the-cost-of-living-far-away.md) — how telephone access, job information and family contact can make migration itself easier
@@ -48,6 +49,7 @@ They are not intended to give one universal history. Their job is to provide reu
 ### Household survival and budget systems
 
 - [When cash income shrank: household survival during the U.S. Great Depression, 1929–1939](when-cash-income-shrank-household-survival-great-depression-us-1929-1939.md) — how low-income households kept ordinary life running through delayed durable replacement, repair and reuse, home production and canning, kin transfers, unpaid bills, borrowing and drawing down savings, while preserving urban/rural and resource differences
+- [What the money went to: household budget shares and the order of spending, 1901–2025](household-budgets.md) — US food share 42.5% (1901) to 13.0% (2025), China's Engel coefficient 57.5% to 29.3%, Rowntree's York minimum budget, and budget shares by income quintile
 
 ### Movement systems
 
@@ -122,6 +124,7 @@ This axis treats death as part of ordinary life rather than as the point where o
 - [Homework, tutoring and the after-school hour: who owns the hours between the last bell and bedtime, 1970s–2026](homework-tutoring-and-the-after-school-hour.md) — homework minutes, shadow education in China, Korea and Japan, who supervises and who pays; China 2017 off-campus participation 47.2% and 13.2% of household consumption
 - [What a family paid for a child to go to school: fees, books, uniforms and the road](school-costs-to-the-family.md) — school pence and free places in England, free high school and its limits in the United States, China's road from "no tuition" to the two exemptions, and the household bill that remained
 - [Mass higher education worldwide: when university became an ordinary family question, 1940–2025](mass-higher-education-expansion-worldwide.md) — US G.I. Bill and the 1945–1975 transition, Robbins 1963, Korea's 1981 graduation-quota policy, China 3.4% (1990) → 60.2% (2023), world gross enrolment 14.0% (1990) → 43.0% (2023), tuition and the degree's changing worth
+- [Credential inflation and the graduate labour market: the queue, the underemployed degree and the next credential](credential-inflation-and-the-graduate-labour-market.md) — US recent-graduate underemployment 42.9% (1990) → 42.5% (2026), UK 41% (2002) → 49% (2017) in non-graduate jobs, the pay premium at the median and the bottom, postgraduate stacking, the graduate queue (US, UK, China, 1970–2026)
 
 ### Generational comparison tools
 
