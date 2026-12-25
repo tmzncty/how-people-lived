@@ -35,7 +35,7 @@ Build topic notes that can be reused across many life slices.
 - [x] water supply and carrying water — first general note
 - [x] toilets, sewage and waste removal — first general note
 - [x] bathing and hot water — first comparative note (US/UK plumbing, baths and heaters; China urban water-heater ownership)
-- [ ] dishwashing
+- [x] dishwashing — first note (US, England, China, 1850–2025)
 - [ ] food markets and shopping frequency
 - [ ] canning, salting, drying, pickling and iceboxes
 

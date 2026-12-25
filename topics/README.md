@@ -9,6 +9,7 @@ They are not intended to give one universal history. Their job is to provide reu
 ### Material systems
 
 - [Refrigeration](refrigeration.md) — food preservation, ice delivery, electric refrigeration, cold chains and household adoption
+- [Dishes, sink and suds: who washed up, and what the work was made of](dishwashing-and-kitchen-work.md) — the chain of washing-up tasks, sink and drainboard standards, soap and cloths, the machine from the 1850 patent to 72.7% of US homes, and who in the household did the work (US, England, China, 1850–2025)
 - [Laundry and washing machines](laundry-and-washing-machines.md) — the full labor chain behind clean clothes and the gradual mechanization of individual stages
 - [Lighting and electrification](lighting-and-electrification.md) — candles, oil, gas, electric light, wiring, rural/urban electrification and the changing usable night
 - [Water, sanitation and toilets](water-sanitation-and-toilets.md) — carrying water, plumbing, shared facilities, sewers, bathing and the labor hidden behind a tap

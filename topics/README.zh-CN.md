@@ -9,6 +9,7 @@
 ### 物质系统
 
 - [冷藏](refrigeration.zh-CN.md) — 食物保存、送冰、电制冷、冷链与家庭普及
+- [盘碗、水槽与泡沫：谁在洗碗，活儿由什么组成](dishwashing-and-kitchen-work.zh-CN.md) — 洗碗的任务链、水槽与沥水板标准、肥皂与擦碗布、从 1850 年专利到美国 72.7% 家庭拥有的洗碗机，以及家里谁在做这件事（美国、英格兰、中国，1850–2025）
 - [洗衣与洗衣机](laundry-and-washing-machines.zh-CN.md) — 干净衣服背后的完整劳动链条，以及各个阶段逐步机械化的过程
 - [照明与电气化](lighting-and-electrification.zh-CN.md) — 蜡烛、油灯、煤气、电灯、布线、城乡电气化，以及可使用的夜晚如何改变
 - [水、卫生设施与厕所](water-sanitation-and-toilets.zh-CN.md) — 挑水、管道、共用设施、下水道、洗浴，以及水龙头背后隐藏的劳动
