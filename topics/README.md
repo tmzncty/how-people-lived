@@ -116,6 +116,10 @@ This axis treats death as part of ordinary life rather than as the point where o
 - [What counted as independence?](what-counted-as-independence.md) — economic, residential, occupational, geographic and intergenerational independence
 - [Optionality as a life goal](optionality-as-a-life-goal.md) — preserving the ability to change job, city, education or household plan
 
+### Education and the schooled day
+
+- [The school-day and the school year: how a timetable came to own a child's hours](school-day-and-school-year.md) — England and Wales 1833–1999 (the 380-session/190-day year rule), US state minimums in days and hours (2018), China's weekly lesson plans (2001) and 2021 school-hours and sleep caps; attendance, travel, half-time schooling and the long summer holiday
+
 ### Generational comparison tools
 
 - [How did the problem of adulthood change across generations?](how-the-problem-of-adulthood-changed-across-generations.md)

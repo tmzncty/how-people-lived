@@ -266,7 +266,7 @@ A future interface should let a reader ask questions such as:
 Education belongs to ordinary life as a material fact before it is a policy: a building at a distance, a timetable that owns a child's morning, a bill a family has to pay, a book held open, a teacher paid.
 
 - [ ] literacy: who could read and write, by cohort and sex
-- [ ] the school day and the school year
+- [x] the school day and the school year — first comparative note (England 1833–1999, US 2018, China 1950s–2021)
 - [ ] compulsory schooling and the school-leaving age
 - [ ] school costs to the family: fees, books, uniforms, transport
 - [ ] homework, tutoring and the after-school hour
