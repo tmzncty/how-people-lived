@@ -273,7 +273,7 @@ Education belongs to ordinary life as a material fact before it is a policy: a b
 - [x] homework, tutoring and the after-school hour — first note (China CIEFR-HS 2017 and 2021 double reduction; Korea 2023; Japan 2025; PISA homework hours)
 - [ ] the classroom: class size, seating, slate and chalk, the teacher's day
 - [ ] school meals and school health
-- [ ] girls' schooling
+- [x] girls' schooling — first note (England 1869–1914; US 1869–2024; China 1907–2024; world GPI)
 - [x] rural schooling: one-room schools, multi-grade classes, the teacher who walks in — first note (US 1919–1958; England 1870–1900; China 2003–2025)
 - [x] who did not go: absentees, harvest labor, child minders, dropouts — same note
 - [x] higher-education expansion: China 1999 and its effects — first note (admissions, tuition, graduation queue)
