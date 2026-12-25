@@ -49,6 +49,7 @@ They are not intended to give one universal history. Their job is to provide reu
 - [How did people write reports in 'ancient times'? Future archaeology of the generative-AI transition, 2026](pre-generative-ai-report-writing-as-future-archaeology-2026.md) — a Chinese-language case note separating satire, tool capabilities and the redistribution of report-writing labor
 - [Why discuss AI subjectivity at all? An everyday human–Agent case, 2026](why-discuss-ai-subjectivity-everyday-agent-relations-2026.md) — a contemporaneous Chinese-language case note tracing the question from adaptation and dissent to autonomy, authority, responsibility and the historical conditions that make "subjectivity" worth discussing
 - [Waiting until midnight to run an experiment — two evenings in a Chinese-language technical chat, December 2026](waiting-for-midnight-ai-quotas-2026.md) — how one user divided work between two assistants, why small matrices came first and what the last message tells us about sleep
+- [With the drawing finished and the score in hand, why go looking for a teacher?](engineering-drawings-and-gongche-notation-2026.md) — two ways to turn a wrench, the surviving parts of a gongche score and who gets to learn alongside a skilled practitioner
 
 ### Household survival and budget systems
 
