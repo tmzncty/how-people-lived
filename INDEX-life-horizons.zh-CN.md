@@ -11,6 +11,8 @@
 - [从什么时候起，「我不喜欢这份工作」成了离开的充分理由？](topics/when-did-liking-your-job-become-a-reason-to-leave.zh-CN.md)
 - [职业空档、滞留状态与重返](topics/career-gaps-holding-states-reentry-and-discontinuous-life-courses-china-1997-2026.zh-CN.md)
 - [从什么时候起，大学成了普通的人生选项？](topics/when-did-university-become-an-ordinary-life-option.zh-CN.md)
+- [世界范围的高等教育大众化：大学何时成为普通家庭的问题](topics/mass-higher-education-expansion-worldwide.zh-CN.md)
+- [1999 年高校扩招：160 万个座位、谁来付钱，以及毕业后的队伍](topics/china-1999-college-expansion-and-its-effects.zh-CN.md)
 - [教育重返、成人继续学习与递归式人生历程](topics/education-reentry-adult-continuing-learning-and-recursive-life-courses-china-1979-2026.zh-CN.md) — 广播电视大学、自学考试、Web 学习平台、继续教育与青年夜校如何让教育在工作之后反复发生，而不是停留在一次性的青年阶段
 - [从纸质证书到可搜索的证明](topics/from-paper-credential-to-searchable-proof-education-verification-and-credential-stacking-china-1993-2026.zh-CN.md)
 - [父母与子女的未来](topics/parents-and-childrens-futures.zh-CN.md)
