@@ -48,6 +48,7 @@
 - [从搜索到协作](from-search-to-ai-collaboration.zh-CN.md) — 当 AI 加入工作，提问、综合与评估如何改变
 - [「远古时期」的人怎样写报告？——生成式 AI 转折期的反向考古，2026](pre-generative-ai-report-writing-as-future-archaeology-2026.zh-CN.md) — 从同期戏仿重建报告制作的劳动链，并区分工具能力、使用事实与历史推论
 - [为什么要讨论 AI 的主体性？一个日常的人—Agent 案例，2026](why-discuss-ai-subjectivity-everyday-agent-relations-2026.zh-CN.md) — 一份同期中文案例笔记，把这个问题从适应与异议追到自主、权威、责任，以及让「主体性」值得讨论的历史条件
+- [等到零点再做实验——一个中文技术群的两个晚上，2026 年 12 月](waiting-for-midnight-ai-quotas-2026.zh-CN.md) — 一个人怎样给两个 AI 助手分活、为什么先做小矩阵，以及说要去睡以后留下的最后一条消息
 
 ### 家庭生存与预算系统
 

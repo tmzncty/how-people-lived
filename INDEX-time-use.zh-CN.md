@@ -18,6 +18,7 @@
 - [购物、跑腿与外包出去的后勤](topics/shopping-errands-and-outsourced-logistics.zh-CN.md)
 - [从定时获取的信息到环绕式信息](topics/from-scheduled-to-ambient-information.zh-CN.md)
 - [营业时间、时间可执行性与异步的生活行政事务，中国 1987–2026](topics/opening-hours-temporal-executability-and-asynchronous-life-administration-china-1987-2026.zh-CN.md)
+- [等到零点再做实验——一个中文技术群的两个晚上，2026 年 12 月](topics/waiting-for-midnight-ai-quotas-2026.zh-CN.md)
 
 ## 史料与数据指南
 
