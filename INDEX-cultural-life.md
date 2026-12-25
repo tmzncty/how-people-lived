@@ -27,6 +27,7 @@ This is the existing literature-context method used in:
 
 - [*Around the World in Eighty Days*](literature/around-the-world-in-eighty-days.md)
 - [*Dracula* (1897)](literature/dracula-1897-information-machine.md)
+- [*Sherlock Holmes*: London's post, telegrams, evening papers, cabs and gaslight](literature/sherlock-holmes-london-life-world.md)
 
 For screen fiction, the repository already has a more explicit representation method:
 

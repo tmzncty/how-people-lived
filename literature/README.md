@@ -99,6 +99,7 @@ The work itself is only one node. Also ask:
 
 - [*Around the World in Eighty Days*: transport infrastructure and the scheduled globe](around-the-world-in-eighty-days.md)
 - [*Dracula* (1897): the novel as a late-Victorian information machine](dracula-1897-information-machine.md)
+- [*Sherlock Holmes*: the London life-world of post, telegrams, evening papers, cabs, gaslight and lodging](sherlock-holmes-london-life-world.md)
 
 ## The rule
 

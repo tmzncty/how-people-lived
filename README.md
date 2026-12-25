@@ -193,6 +193,12 @@ The characters combine telegrams, phonograph diaries, typewriters, newspaper fil
 
 See: [`literature/dracula-1897-information-machine.md`](literature/dracula-1897-information-machine.md).
 
+### *Sherlock Holmes*
+
+Holmes works through a London where letters arrive six to twelve times a day, telegrams are priced by the word, evening papers compete on editions, cabs charge a shilling for two miles, the Underground runs on steam, and a million gas lamps light the streets.
+
+See: [`literature/sherlock-holmes-london-life-world.md`](literature/sherlock-holmes-london-life-world.md).
+
 The same method can be applied to modern fiction:
 
 - bicycles and work units;

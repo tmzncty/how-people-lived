@@ -99,6 +99,7 @@
 
 - [《八十天环游地球》：交通基础设施与被排班的星球](around-the-world-in-eighty-days.zh-CN.md)
 - [《德古拉》（1897）：作为晚期维多利亚信息机器的小说](dracula-1897-information-machine.zh-CN.md)
+- [《福尔摩斯》：邮政、电报、晚报、马车、煤气灯与寄宿的伦敦生活世界](sherlock-holmes-london-life-world.zh-CN.md)
 
 ## 规则
 

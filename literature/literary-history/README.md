@@ -122,6 +122,7 @@ Existing content already forms a first batch of interfaces:
 
 - `../around-the-world-in-eighty-days.md`: how transport infrastructure determines what the plot can do;
 - `../dracula-1897-information-machine.md`: how communication and information processing become novel structure;
+- `../sherlock-holmes-london-life-world.md`: how post, telegrams, evening papers, cabs, Underground, gaslight and lodging make the detective plot possible;
 - `../../topics/fiction-as-ordinary-life-evidence-narrative-baselines-and-latent-identity-stacks.md`: methodology for fiction as ordinary-life evidence;
 - `../../topics/from-mail-submission-to-serialized-platform-authorship-publishing-addressability-reader-feedback-and-second-careers-china-1980-2026.zh-CN.md`: submission, publishing addressability, and author–reader feedback;
 - `../../topics/songs-as-everyday-life-archives-china-2010-2020.zh-CN.md`: songs as material for everyday life and generational memory;
