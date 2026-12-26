@@ -184,7 +184,7 @@
 
 因此不要轻易写“这一代人的歌”“全国都在看”，而要问：不同出生队列在什么年龄、通过什么媒介、和谁一起接触；哪些群体当时其实在覆盖之外。
 
-参见：[Cultural Life, Shared Works, and Memory Index](INDEX-cultural-life.md) 与 [`templates/cultural-work-life-slice.md`](templates/cultural-work-life-slice.md)。
+参见：[文化生活、共同作品与记忆索引](INDEX-cultural-life.zh-CN.md) 与 [`templates/cultural-work-life-slice.md`](templates/cultural-work-life-slice.md)。
 
 ## 10. 只有当制度真正改变生活模型时，政治才进入
 

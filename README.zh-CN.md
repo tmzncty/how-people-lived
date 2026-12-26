@@ -33,6 +33,10 @@
 - [互联网作为普通人生活的档案（中文版）](foundations/internet-as-an-archive-of-ordinary-life.zh-CN.md)
 - [英文原版方法论](METHODOLOGY.zh-CN.md)
 
+### 文化生活
+
+- [看戏、追剧、听评书和唱诗的日常](INDEX-cultural-life.zh-CN.md)
+
 ### 人生目标、代际与可能的人生
 
 - [Life Horizons Index](INDEX-life-horizons.zh-CN.md)

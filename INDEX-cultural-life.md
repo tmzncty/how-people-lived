@@ -10,6 +10,27 @@ A song heard before an exam, a sitcom watched with family, a film seen in a crow
 
 The goal is **not** to build an encyclopedia of famous works. The goal is to reconstruct the practical conditions under which a work entered people's lives, what people did with it, and why it later became a memory anchor.
 
+## What did it take to be there?
+
+| Start with an occasion | What the record captures |
+|---|---|
+| [Running home for radio storytelling](topics/pingshu-before-lunch-radio-and-school-time.md) | A school window, a neighbour’s set and a 2016 recollection |
+| [Home with Kids around mealtimes](topics/home-with-kids-viewing-2006-2018.md) | Three slots, a disputed rerun label and later viewing, 2006–18 |
+| [Wenzhou Family in a familiar voice](topics/wenzhou-family-dialect-and-second-viewing-2012.md) | Waiting for a serial and hesitating over a second run, 2012 |
+| [Packing up the village cinema](topics/village-cinema-chairs-and-projectionists-2021-2024.md) | Crews, chairs and the work after a screening, Shanxi and Zhejiang, 2021–24 |
+| [Bringing a stool to the opera](topics/taking-a-stool-to-village-opera-henan-hubei-2025.md) | Humming, work time and mobility, Henan and Hubei, November 2025 |
+| [Finding a companion after the play](topics/pepys-at-the-playhouse-london-february-1668.md) | Rain, seats and a disputed payment, London, February 1668 |
+| [Remembering someone with the same song](topics/shady-grove-singing-and-remembrance-alabama-2023.md) | Two singings in Walker County, Alabama, 2023 |
+
+[Compare every tune identifier at the two Alabama gatherings](data/shady-grove-singings-2023.csv). The counts come from named entries in the minutes. They measure selections, including repeats, without counting singers.
+
+### Related cases already in the atlas
+
+- [A five-cent film visit in Pittsburgh, 1905](topics/pittsburgh-nickelodeon-five-cent-film-visit-june-1905.md)
+- [Letters from listeners to The War of the Worlds, 1938](topics/war-of-the-worlds-radio-listening-letters-and-panic-measurement-us-1938.zh-CN.md)
+- [Schedules, time shifting and on-demand viewing in China](topics/broadcast-schedules-time-shifting-online-video-and-viewing-time-sovereignty-china-1980-2026.zh-CN.md)
+- [Cinema showtimes, seat selection and refunds in China](topics/cinema-showtimes-online-ticketing-seat-selection-and-reversible-leisure-china-1980-2026.zh-CN.md)
+
 ## Two complementary modes
 
 ### 1. Work as a window onto ordinary life
@@ -150,7 +171,7 @@ Use [`templates/cultural-work-life-slice.md`](templates/cultural-work-life-slice
 
 ### Television and serial drama
 
-The repository already has a representation-side foundation. The next step is **not** to redo *Home with Kids / 家有儿女* from scratch. It is to add the missing audience-use layer.
+The viewing notes above establish particular slots and viewer accounts for two series. The next step is to connect more of those records to specific households.
 
 Priority questions:
 
