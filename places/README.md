@@ -64,6 +64,12 @@ Key lesson: appliance ownership, utility infrastructure and executable consumer 
 
 ## United Kingdom
 
+### Harrow day nurseries, fees and working mothers, 1946–1948 (Chinese original)
+
+[Research note](united-kingdom/harrow-day-nurseries-fees-working-mothers-1946-1948.zh-CN.md)
+
+Local committee minutes and medical-officer reports document the transition from wartime childcare, fee disputes, and the mismatch between nursery-school hours and mothers' working days.
+
 ### Walthamstow workmen's-train commute, 1901–1903
 
 [`united-kingdom/london/walthamstow-workmens-trains-1901-1903.md`](united-kingdom/london/walthamstow-workmens-trains-1901-1903.md)
