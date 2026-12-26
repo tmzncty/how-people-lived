@@ -56,6 +56,12 @@
 
 ## 英国
 
+### 哈罗日间托儿所、收费与母亲的工作日，1946–1948
+
+[研究笔记](united-kingdom/harrow-day-nurseries-fees-working-mothers-1946-1948.zh-CN.md)
+
+使用地方卫生委员会议事录与卫生官年报，重建战后日托保留、收费争议以及幼儿学校开放时段与母亲工作日之间的冲突。
+
 ### 加的夫学校午餐与假期供餐，1947–1951
 
 [研究笔记](united-kingdom/cardiff-school-dinners-holiday-access-1947-1951.zh-CN.md)
