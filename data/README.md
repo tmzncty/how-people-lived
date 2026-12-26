@@ -44,6 +44,10 @@ python scripts/validate_repository.py
 
 The standard-library validator checks that every `data/*.csv` file is indexed exactly once, declared source columns exist, every measured row retains at least one source locator, record counts stay synchronized, CSV rows have consistent widths, and canonical inline Markdown link destinations stay inside the repository and exist. It also keeps the shipped schema aligned on its closed Draft 2020-12 root and dataset fields; full JSON Schema semantics remain the job of a dedicated implementation. Reference-style links are rejected in favor of inline links; raw HTML links and fragment identifiers are outside the validator's scope. Research scaffolds may omit row-level source columns, but must remain explicitly classified as scaffolds.
 
+## Repertory at two singings
+
+[Shady Grove counts](shady-grove-singings-2023.csv) and [how to read the minutes](../topics/shady-grove-singing-and-remembrance-alabama-2023.md). Each book identifier retains any top or bottom suffix. Date columns count listed selections, with zero for an unlisted identifier. Two positive counts indicate a shared selection.
+
 ## Data sub-indexes
 
 - [Empirical Life-Sequence Data Index](INDEX-life-sequence-data.md)

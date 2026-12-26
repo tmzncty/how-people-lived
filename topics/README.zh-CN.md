@@ -6,6 +6,10 @@
 
 ## 当前专题
 
+### 文化生活
+
+- [看戏、追剧、听评书和唱诗的日常](../INDEX-cultural-life.zh-CN.md)
+
 ### 物质系统
 
 - [冷藏](refrigeration.zh-CN.md) — 食物保存、送冰、电制冷、冷链与家庭普及
