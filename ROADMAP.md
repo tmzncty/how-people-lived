@@ -197,14 +197,15 @@ Initial research lines:
 - [x] songs as everyday-life archives — first China 2010–2020 note
 - [x] exam-season songs as documented school use events — first sourced event dataset
 - [x] grassroots VOCALOID / prosumer production — first 2016–2018 China note
-- [ ] *Home with Kids / 家有儿女* audience-use history — broadcast schedule, reruns, local stations, discs, co-viewing and later streaming; representation-side pilot already exists
-- [ ] *Wenzhou Family / 温州一家人* reception/use history — distinguish its 2012 audience from the 1980s–2000s world it retrospectively represents
-- [ ] fixed television schedules, family co-viewing and rerun audiences
-- [ ] cinema-going as a life slice: ticket, travel, venue, company and screening schedule
-- [ ] mobile / rural / factory / military film screenings
-- [ ] theatre, opera and local performance actually seen by ordinary audiences
-- [ ] hymns and sacred song as repeated practice in worship, school, funeral and home settings
-- [ ] radio drama, variety and scheduled listening
+- [x] first viewing records for *Home with Kids* and *Wenzhou Family* — local schedules, reruns, dialect dubbing and a decision about watching again
+- [ ] recover co-viewing, disc use and later streaming within the same households
+- [x] first cinema visits and mobile screenings — Pittsburgh admission and rural projection work in Shanxi and Zhejiang
+- [ ] factory and military screenings, journeys to a cinema and party budgets
+- [x] theatre and opera — three London visits and two village performances in Henan and Hubei
+- [x] sacred singing — two Alabama gatherings, their song choices and memorial dedications
+- [ ] sacred song across worship, school, funeral and home settings
+- [x] radio drama and scheduled listening — 1938 listener letters and a schoolchild's retrospective account of lunchtime pingshu
+- [ ] radio variety programmes and their listeners
 - [ ] cassette / CD / MP3 / VCD / DVD circulation and copying
 - [ ] karaoke / KTV repertories as social-use evidence
 - [ ] school, work-unit, military, congregation and community cultural events

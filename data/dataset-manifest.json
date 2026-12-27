@@ -273,6 +273,16 @@
       "description": "CHIP-based urban homeownership benchmarks, including an explicitly approximate endpoint."
     },
     {
+      "id": "shady-grove-singings-2023",
+      "path": "shady-grove-singings-2023.csv",
+      "classification": "research_scaffold",
+      "geographic_scope": ["Shady Grove, Walker County, Alabama, United States"],
+      "temporal_coverage": "2023-05-07 and 2023-09-17",
+      "record_count": 96,
+      "source_columns": ["source_url"],
+      "description": "Counts per book identifier in two dated Sacred Harp minutes entries, retaining suffixes and within-day repeats. Zero means unlisted in that entry."
+    },
+    {
       "id": "us-electric-service-1920-1940",
       "path": "us-electric-service-1920-1940.csv",
       "classification": "measured",

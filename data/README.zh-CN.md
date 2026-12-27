@@ -44,6 +44,10 @@ python scripts/validate_repository.py
 
 这个仅依赖标准库的校验器会检查：每个 `data/*.csv` 文件恰好被索引一次；声明的来源列确实存在；每条实测记录至少保留一个来源定位；记录条数与清单保持同步；CSV 各行宽度一致；以及规范形式的行内 Markdown 链接目标都留在仓库内且实际存在。它还会让随仓库发布的 schema 在其闭合的 Draft 2020-12 根结构和数据集字段上保持一致；完整的 JSON Schema 语义仍要由专门的实现来验证。引用式链接会被拒绝，必须改用行内链接；裸 HTML 链接与片段标识不在校验器的检查范围内。研究脚手架可以省略行级来源列，但必须明确归类为脚手架。
 
+## 两次唱诗会的曲目
+
+[Shady Grove 逐号计数](shady-grove-singings-2023.csv)与[会录读法](../topics/shady-grove-singing-and-remembrance-alabama-2023.zh-CN.md)。按歌本编号保留上下栏后缀，日期列统计各次会录列出该编号的次数。零表示该条未列。两列都大于零即两次都唱过。
+
 ## 数据子索引
 
 - [实证生命序列数据索引](INDEX-life-sequence-data.zh-CN.md)

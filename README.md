@@ -46,6 +46,10 @@ It is also a **context companion for reading literature**. If a novel mentions a
 - [A piano teacher, institutional evaluation, and contested memory after death: Bai Baoguo, 2026](topics/bai-baoguo-art-teaching-evaluation-public-letter-and-death-2026.md) — a source-separated case note on art teaching, metrics, public claims and grief
 - [From a person to a record: Nazino, administrative sorting, forced movement and statistical disappearance](topics/from-person-to-record-administrative-sorting-deportation-and-statistical-disappearance-nazino-1933.md)
 
+### Cultural life
+
+- [Watching, listening, singing and remembering together](INDEX-cultural-life.md)
+
 ### Literature
 
 - [Literature Context Notes](literature/README.md)
