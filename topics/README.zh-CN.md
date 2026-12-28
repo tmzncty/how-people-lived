@@ -9,6 +9,7 @@
 ### 文化生活
 
 - [看戏、追剧、听评书和唱诗的日常](../INDEX-cultural-life.zh-CN.md)
+- [后来照你说的做了，那句「你当时说得对」呢？](saving-face-and-remembering-a-change-of-mind.zh-CN.md) — 从拜寿回访、缎带失窃、旧问卷到论坛回帖，看面子怎样影响人们讲述自己的过去
 
 ### 物质系统
 
