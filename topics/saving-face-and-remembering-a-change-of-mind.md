@@ -8,6 +8,43 @@ The chat is fictional. A conversation in Chinese about AI companies and their ad
 
 **People can change what they do and stick to their old story. They can also sincerely believe they thought this way all along.** How far can the surviving records take us in telling those possibilities apart?
 
+## Bo Zong and the carter
+
+Among the summer entries for the fifth year of Duke Cheng of Lu (586 BCE), the *Spring and Autumn Annals* devotes three characters to a disaster, 梁山崩, “Mount Liang collapsed.” To find out whom an official met on his way to advise his ruler, we have to read beyond that entry. [8]
+
+In book 8 of the *Han Shi Waizhuan*, the ruler of Jin summons an official named Bo Zong. A man hauling a cart is in his way. Bo Zong orders the attendant on the right of his chariot to get down, intending to have the man whipped. Soon he is consulting the same man in private. [9]
+
+The carter knows that the landslide has blocked the river for three days. He advises the ruler to dress in plain mourning clothes, lead his officials in lamentation and then make an offering. Bo Zong asks his name. The man declines to give it. At court Bo Zong passes on his advice. The story says the ruler follows it and the river flows again. It describes a ritual response to disaster and leaves the physical clearing of the channel unexplained.
+
+Even with no name to give, Bo Zong has an opening to credit his source. The ruler specifically asks how he knew what to do.
+
+> 伯宗不言受輦者，詐以自知。
+
+Bo Zong conceals his debt to the carter and pretends to have known the answer himself. A private consultation tells us little about credit. It takes the narrator’s explicit charge of deceit to establish what Bo Zong is accused of. Whether he feared embarrassment or hoped for a reward goes unrecorded. We have no speech in which Bo Zong claims to have invented the remedy. The order matters too. **When Bo Zong wanted him whipped, the man had yet to offer any advice.** He was in the way. To say the official had ridiculed the proposal itself would be to rewrite the story ourselves.
+
+### Four accounts of the same road
+
+| Text | The encounter | What happens to the carter's part in the story at court? |
+|---|---|---|
+| *Zuo Tradition*, Duke Cheng, year 5 [8] | Bo Zong calls for a laden cart to make way for express transport. The man says it would be faster to go around him than to wait. | Bo Zong offers an introduction. The man refuses. The ruler takes the advice. There is no claim that Bo Zong pretended to know it himself. |
+| *Discourses of the States*, Jin 5 [10] | A cart has overturned in the road. The carter points out the cost of waiting for him to move. | He declines to give his name or meet the ruler. Bo Zong relays the advice on reaching Jiang. Here the three days refer to public mourning. |
+| *Guliang Tradition*, Duke Cheng, year 5 [11] | Here the official is Bo Zun. He has the man whipped for failing to yield. The carter points out how far they could have travelled in the time spent whipping him. | Bo Zun repeats the carter's answer word for word. The text attributes to Confucius the charge of 攘善, taking credit for another's good idea. Fan Ning glosses the first character as theft. |
+| *Han Shi Waizhuan*, book 8 [9] | The text specifies the intention to whip him, then a private consultation and a request for his name. | The ruler asks how Bo Zong knew. The narrator explicitly says he pretended to have known on his own. |
+
+In the *Discourses*, the first advice the carter gives concerns getting past an overturned cart. In the *Guliang*, the man being whipped keeps track of the time his assailants waste. Before either carter says anything about mountains or rivers, he has a better grasp of how to keep an urgent journey short than the official in a hurry.
+
+Four accounts do not give us four eyewitnesses. A refusal to meet the ruler leaves the question of credit open. The Qing scholar Zhang Xuecheng imagined a better outcome for Bo Zong. Recommend the gifted man as well as his advice and the official might have achieved more than meeting one emergency. [12] In the *Discourses*, though, the man wants no audience. That still leaves a simple answer.
+
+**“A man hauling a cart told me on the road. He preferred to give no name.”**
+
+We have composed that reply for Bo Zong. It would have respected the man's wishes and acknowledged the debt.
+
+### The shouting continues through a change of mind
+
+For a furious reversal in mid-speech, consider an episode in the *Records of the Grand Historian*. Han Xin sends an envoy to ask to serve as acting king of Qi. Opening the letter, Liu Bang curses him for wanting a kingship when Liu is counting on his help. Zhang Liang and Chen Ping step on Liu's foot and whisper that he should make the appointment. Liu understands and resumes scolding. A man of stature should be a real king. Why settle for acting king? He sends Zhang Liang to invest Han Xin. [13]
+
+Between the two outbursts Liu changes his mind about making Han Xin king. Keep three parties in view, the absent target of the abuse, the messenger in the room and the advisers whispering in Liu's ear. The text gives us no later claim by Liu that he came up with the idea himself. Retell only the generous second outburst and it is easy to lose the two men who stepped on his foot.
+
 ## Who crossed the threshold first?
 
 In 1842, Zeng Guofan, an official in Beijing, had fallen out with Zheng Xiaoshan, a friend from his home region. In a diary entry for the ninth day of the tenth lunar month, quoted by a later writer, Zeng reproached himself for having cursed at Zheng. On the twenty-sixth he told his younger brothers in a letter that he had wanted to call on Zheng and apologize. [1, 2]
@@ -75,9 +112,15 @@ Related notes cover [the persistence of a public identity online](personal-homep
 5. Harry P. Bahrick, Lynda K. Hall and Laura A. Da Costa, [Fifty Years of Memory of College Grades](https://pubmed.ncbi.nlm.nih.gov/18266512/), 2008, abstract. Distinguish omissions from errors of commission.
 6. Chenhao Tan et al., [Winning Arguments](https://arxiv.org/pdf/1602.01103#page=2), 2016, figure 1, original post and A.1–A.5, and section 2. The figure abridges the exchange. This account reports the participants' arguments without evaluating the proposal.
 7. Cornell ConvoKit, [Winning Arguments corpus documentation](https://convokit.cornell.edu/documentation/winning.html). The subset selected for paired comparisons cannot give a platform-wide rate of changes of mind.
+8. [*Chunqiu Zuozhuan Zhengyi*, juan 26](https://zh.wikisource.org/wiki/春秋左傳正義/卷26), Duke Cheng, year 5. Compare the annal and the narrative under 辟重 and 請見之. See [the date note](https://www.moshuyuan.com/chapter/jingbu/zuo-zhuan/cheng-gong/cheng-gong-wu-nian.html) for the BCE equivalent.
+9. Han Ying, *Han Shi Waizhuan*, book 8, [transcription of the Sibu Congkan edition](https://zh.wikisource.org/zh-hant/韓詩外傳_%28四部叢刊本%29/卷第八), under 伯宗私問之. The carter's first reply differs in [this punctuated text](https://zh.wikisource.org/zh-hant/韓詩外傳/卷第8). The account follows the former, with punctuation added.
+10. [*Guoyu*, juan 11](https://zh.wikisource.org/zh-hant/國語/卷11), 車者論梁山崩, especially the gloss on 請以見.
+11. [*Chunqiu Guliang Zhuan Zhushu*, juan 13](https://zh.wikisource.org/wiki/春秋穀梁傳注疏_%28阮元校刻本%29/卷十三), Duke Cheng, year 5. Compare both occurrences of 君親素縞. The pronunciation notes flag the variant personal name.
+12. Zhang Xuecheng, [*Wenshi Tongyi*, juan 2, Wanyou Wenku edition](https://upload.wikimedia.org/wikipedia/commons/d/d0/SSID-10513772_%E8%90%AC%E6%9C%89%E6%96%87%E5%BA%AB%E7%AC%AC%E4%B8%80%E9%9B%86%E4%B8%80%E5%8D%83%E7%A8%AE%E6%96%87%E5%8F%B2%E9%80%9A%E7%BE%A9_1.pdf#page=69), printed p. 54, scan p. 69, checked against the image at 向令伯宗薦輦者之賢. A Qing interpretation of the story.
+13. *Shiji*, [juan 92](https://zh.wikisource.org/zh-hant/史記/淮陰侯列傳), under 躡漢王足. [Juan 8](https://zh.wikisource.org/wiki/史記/卷008) and [juan 55](https://zh.wikisource.org/wiki/史記/卷055) give shorter accounts of Zhang Liang's intervention. The two outbursts and Chen Ping's presence come from juan 92.
 
 ## Limits of the evidence
 
 - **What we know.** Zeng acknowledged faults in letters. Rousseau attributed his persistence in a false charge to public shame. The questionnaires preserve answers before and after discussion. The forum preserves a reply explicitly credited with a change.
 - **What we can reasonably infer.** Birthday calls, return visits and partial concessions all leave room to keep talking. Who is listening may affect how much a speaker will concede.
-- **What we still need.** How would Zheng, Chen and Marion tell their stories? To document a particular case of rewriting the past on a Chinese forum, we still need the original post, the advice offered in between, evidence of adoption and the same person's later account, with dates, audiences and edits checked. Two screenshots may not even tell us who learned from whom.
+- **What we still need.** The accounts differ on what Bo Zong said at court. How would Zheng, Chen and Marion tell their stories? To document a particular case of rewriting the past on a Chinese forum, we still need the original post, the advice offered in between, evidence of adoption and the same person's later account, with dates, audiences and edits checked. Two screenshots may not even tell us who learned from whom.
