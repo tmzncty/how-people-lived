@@ -11,6 +11,7 @@
 - [看戏、追剧、听评书和唱诗的日常](../INDEX-cultural-life.zh-CN.md)
 - [后来照你说的做了，那句「你当时说得对」呢？](saving-face-and-remembering-a-change-of-mind.zh-CN.md) — 从伯宗攘善、拜寿回访、缎带失窃、旧问卷到论坛回帖，看面子怎样影响人们讲述自己的过去
 - [是车夫不肯留名，还是伯宗把他抹掉了？](bo-zong-and-the-carter.zh-CN.md) — 对读四种传文、《史记》表与世家，考察「攘善」的来历
+- [把三年前的亲笔答卷递给本人，他会怎么说？](seeing-your-earlier-answers.zh-CN.md) — 从手写问卷到共享屏幕，四项研究里的人怎样回应旧答案
 
 ### 物质系统
 

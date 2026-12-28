@@ -83,6 +83,8 @@ After the discussion, the students had two tasks. Give their present views. Then
 
 The researchers had kept the first set. Recollections of earlier positions had shifted toward the views students held after the discussion. Someone who has just heard a persuasive argument may come away thinking they held that view all along. The person who persuaded them can easily vanish from the account.
 
+For what happens when participants themselves see the discrepancy, see [What happens when you hand people their own answers from three years ago?](seeing-your-earlier-answers.md)
+
 A separate study checked alumni's memories against college grades, course by course. In the results published in 2008, 276 alumni, between 1 and 54 years out of college, remembered 3,025 of 3,967 grades correctly. Of the **wrong grades actually supplied**, 81% were too high. Omissions counted separately. To say that eight in ten alumni lied about their grades would get both the denominator and the motive wrong. [5]
 
 Questionnaires and transcripts reveal discrepancies. A discrepancy alone cannot tell us whether somebody was saving face or genuinely misremembered. And with a participant assigned to persuade each group, the school discussion gives us no rate for ordinary conversations among classmates.

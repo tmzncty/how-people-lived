@@ -11,6 +11,7 @@ They are not intended to give one universal history. Their job is to provide reu
 - [Watching, listening, singing and remembering together](../INDEX-cultural-life.md)
 - [I took your advice. Did I ever tell you that you were right?](saving-face-and-remembering-a-change-of-mind.md) — an unnamed carter, a return visit, a disputed ribbon, old questionnaires and a public change of mind
 - [Did the carter withhold his name, or did Bo Zong leave him out?](bo-zong-and-the-carter.md) — four accounts, two entries in the *Shiji* and the charge of taking credit
+- [What happens when you hand people their own answers from three years ago?](seeing-your-earlier-answers.md) — from handwritten surveys to shared screens, four studies of seeing an earlier answer
 
 ### Material systems
 
