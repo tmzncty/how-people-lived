@@ -22,6 +22,8 @@ Even with no name to give, Bo Zong has an opening to credit his source. The rule
 
 Bo Zong conceals his debt to the carter and pretends to have known the answer himself. A private consultation tells us little about credit. It takes the narrator’s explicit charge of deceit to establish what Bo Zong is accused of. Whether he feared embarrassment or hoped for a reward goes unrecorded. We have no speech in which Bo Zong claims to have invented the remedy. The order matters too. **When Bo Zong wanted him whipped, the man had yet to offer any advice.** He was in the way. To say the official had ridiculed the proposal itself would be to rewrite the story ourselves.
 
+**Which account comes first?** The two early candidates, the *Zuo* and the *Discourses*, may share a source. Within the *Shiji* the Jin narrative omits the carter altogether, while the chronological table says Bo Zong concealed his source. See [Did the carter withhold his name, or did Bo Zong leave him out?](bo-zong-and-the-carter.md)
+
 ### Four accounts of the same road
 
 | Text | The encounter | What happens to the carter's part in the story at court? |
