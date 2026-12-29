@@ -14,6 +14,7 @@
 - [无偿劳动、照护与隐匿的家庭转变](topics/unpaid-labor-and-care-time.zh-CN.md)
 - [通勤、交通与距离的代价](topics/commuting-and-the-price-of-distance.zh-CN.md)
 - [七点下班，八点开饭，今晚睡在哪儿？](topics/wudaokou-after-work-2023-2026.zh-CN.md) — 北京五道口及周边，2023—2026 年。实习生的床位、校园晚饭、末班车和研究员的两段睡眠
+- [七点能走，为什么还要等到十点？](topics/after-hours-meals-and-rides.zh-CN.md) — 加班餐、回家车费和西二旗司机的等客时间，兼考华为与腾讯旧例
 - [省下来的时间去了哪里？](topics/where-did-saved-time-go.zh-CN.md)
 - [闲暇、无聊与干净线下时间的消失](topics/leisure-boredom-and-the-disappearance-of-offline-time.zh-CN.md)
 - [购物、跑腿与外包出去的后勤](topics/shopping-errands-and-outsourced-logistics.zh-CN.md)
