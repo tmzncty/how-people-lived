@@ -64,6 +64,12 @@ Key lesson: appliance ownership, utility infrastructure and executable consumer 
 
 ## United Kingdom
 
+### Fulham elderly bathing and laundry, 1952–1963 (Chinese original)
+
+[Research note](united-kingdom/fulham-elderly-bathing-laundry-1952-1963.zh-CN.md)
+
+Local medical-officer reports distinguish free public bath sessions, paid staff providing home bathing, and specialized laundry with inter-borough collection. Service counts and waiting lists show why household equipment is not sufficient to establish effective access for frail people.
+
 ### Harrow day nurseries, fees and working mothers, 1946–1948 (Chinese original)
 
 [Research note](united-kingdom/harrow-day-nurseries-fees-working-mothers-1946-1948.zh-CN.md)
