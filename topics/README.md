@@ -73,6 +73,7 @@ They are not intended to give one universal history. Their job is to provide reu
 
 ### Time and labor systems
 
+- [A pot of beef ribs: everyday time during the AI transition, December 2026 (Chinese)](a-pot-of-beef-ribs-ai-transition-and-everyday-time-china-2026.zh-CN.md) — a source-separated note on public comment testimony, work, study, rest and household time
 - [The 24-hour life: time as a material resource](time-as-a-material-resource.md) — who controls the hours of the day and how technology shifts rather than simply removes labor
 - [The working day and the working year: hours, rest days and the usable day, 1600s–2026](historical-working-day-length.md) — 12–14 hour factory days, the eight-hour movement, China's 1994/1995 44-to-40-hour and two-day-weekend rules, and 49.0/48.6 measured weekly hours against a 40-hour standard
 - [Retirement, pensions and old age: Britain, Germany, the United States and China, 1889–2025](retirement.md) — statutory pension ages vs actual exit from work, contributory and non-contributory schemes, rural old age without retirement, replacement rates and family support
