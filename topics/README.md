@@ -109,6 +109,7 @@ This axis treats death as part of ordinary life rather than as the point where o
 ### Life-horizon systems
 
 - [Life goals, adulthood and the expected life course](life-goals-and-adulthood.md) — what counted as adulthood, success, failure and a complete life
+- [Her father signed. Could his adult daughter leave?](adults-taken-to-internet-addiction-centres-china-2004-2026.md) — Adult admissions, forced transfers and routes out of Chinese “internet addiction” programmes, 2004–2026
 - [Mediated partner search, personals and searchable intimacy](mediated-partner-search-personals-online-dating-and-searchable-intimacy-china-1981-2026.md) — how newspaper personals, marriage agencies and online dating widened stranger reach, serialized life-course attributes into searchable fields, and shifted partner search into screening, verification and cross-channel relationship work
 - [What did a "good job" mean?](what-did-a-good-job-mean.md) — wages, housing, welfare, stability, status, family formation and geographic mobility
 - [When did "I don't like this job" become a sufficient reason to leave?](when-did-liking-your-job-become-a-reason-to-leave.md) — from survival and security to job satisfaction, fit, calling and work-life integration

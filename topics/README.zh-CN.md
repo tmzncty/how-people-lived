@@ -109,6 +109,7 @@
 ### 生活视野系统
 
 - [人生目标、成年与预期的人生历程](life-goals-and-adulthood.zh-CN.md) — 什么算成年、成功、失败与完整的一生
+- [父亲签了字，成年女儿能自己走吗？](adults-taken-to-internet-addiction-centres-china-2004-2026.zh-CN.md) — 从宁波的自愿协议、北京的门卫到重庆的接人路费，追查成年人怎样被送进「戒网瘾」机构，又怎样离开（中国，2004–2026）
 - [中介化择偶、征友启事与可搜索的亲密](mediated-partner-search-personals-online-dating-and-searchable-intimacy-china-1981-2026.zh-CN.md) — 报纸征友、婚介所与在线约会如何扩大陌生人触达、把人生历程属性串行化为可搜索字段，并把择偶转向筛选、核实与跨渠道的关系工作
 - [「好工作」曾经意味着什么？](what-did-a-good-job-mean.zh-CN.md) — 工资、住房、福利、稳定、地位、成家与地理流动
 - [从什么时候起，「我不喜欢这份工作」成了离开的充分理由？](when-did-liking-your-job-become-a-reason-to-leave.zh-CN.md) — 从生存与保障到工作满意度、契合、使命与工作—生活的整合
