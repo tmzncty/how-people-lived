@@ -207,6 +207,8 @@ AI may make drafting faster while raising the expected volume and polish of outp
 
 So productivity gains can become a new baseline rather than leisure.
 
+[“You could finish it in a month”](one-month-for-a-research-project-2026.zh-CN.md) (in Chinese) follows an estimate in a history and literature group chat. The file shared later that evening carried an export date two weeks earlier.
+
 ## AI changes the apprenticeship problem
 
 Junior workers historically learned by doing routine tasks repeatedly.
