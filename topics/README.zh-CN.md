@@ -78,6 +78,7 @@
 - [退休、养老金与老年：英国、德国、美国与中国，1889–2025](retirement.zh-CN.md) — 法定养老金年龄与实际退出劳动、缴费型与非缴费型制度、没有退休的农村老年、替代率与家庭赡养
 - [无酬劳动、照护与隐藏的家庭班次](unpaid-labor-and-care-time.zh-CN.md) — 家务、育儿、养老照护、祖辈照护与性别化的时间预算
 - [通勤、交通与距离的代价](commuting-and-the-price-of-distance.zh-CN.md) — 门到门时间、出行体力、家庭距离，以及移动连接如何改变在途时间
+- [七点下班，八点开饭，今晚睡在哪儿？](wudaokou-after-work-2023-2026.zh-CN.md) — 北京五道口及周边，2023—2026 年。实习生的床位、校园晚饭、末班车和研究员的两段睡眠
 - [从空中邮轮到时间压缩：波音 377 与喷气时代旅行](from-airborne-ocean-liner-to-time-compression-stratocruiser-and-jet-travel-1949-1960.zh-CN.md) — 卧铺、休息厅、票价、维护负担与 707 转型，如何改变一次长途飞行是「住一晚的地方」还是「一段要压缩的时间」
 - [排队、等待与放行时间的同步](queues-waiting-release-time-synchronization-and-delegated-waiting-china-1980s-2026.zh-CN.md) — 实体排队、电话／Web 刷新劳动、后端队列、代办等待、候补名单，以及从主动等待到基础设施管理式等待的转移
 - [轮班工作、轮转日历与社会时间的失同步](shift-work-rotating-calendars-and-social-desynchronization-china-1952-2026.zh-CN.md) — 班表拓扑、夜间工作、轮休日、与资质绑定的班表，以及空闲时间与共享社会时间之间的错位

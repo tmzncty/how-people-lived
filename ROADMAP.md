@@ -62,7 +62,7 @@ Build topic notes that can be reused across many life slices.
 ## Phase 3 — Time, work and money
 
 - [x] historical working-day length — first cross-period note (England/US factory day; China statutory and measured week)
-- [ ] commuting — first Walthamstow/Liverpool Street workmen's-train micro-slice added; broader coverage still needed
+- [ ] commuting — Walthamstow/Liverpool Street workmen's trains and [getting home from Wudaokou, Beijing](topics/wudaokou-after-work-2023-2026.md) covered, with more routes still to study
 - [x] household budgets — first note (US 1901–2025; China 1978–2025; Rowntree 1901; UK FYE 2025)
 - [ ] wage-to-price comparisons
 - [ ] paid domestic service
