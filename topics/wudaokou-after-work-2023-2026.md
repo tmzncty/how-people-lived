@@ -40,6 +40,8 @@ These are scenarios based on a pre-employment budget. They exclude the separatel
 
 The student expected to work from ten to seven, with breakfast free and dinner free after eight. Two years earlier, a [self-described Baidu HR intern](https://www.nowcoder.com/discuss/693487529525264384) had given similar hours, called the evening meal a late snack and often timed visits to catch the free food. One writer was planning how to save money. The other had actually eaten on that schedule. The posts leave the intervening hour blank. Who worked, took a walk or saved a seat for a friend?
 
+[Free to leave at seven. Why wait until ten?](after-hours-meals-and-rides.md) See the hours kept by interns at Baidu Mansion and by the drivers outside.
+
 ## Taking code to bed, taking a bed to work
 
 In a [May 2024 China Youth Daily photo essay](https://qnzz.youth.cn/qckc/202405/t20240531_15285506.htm), Xu Botian, a research assistant at Tsinghua, lived in a hostel near Wudaokou for 3,000 yuan a month. He often wrote code in the common room. After staying with a friend, he returned for the company and the relief from housekeeping and utility bills. Wang Wen, a pseudonymous intern near Guomao, stayed in hostels on workdays and went home to Qinhuangdao on weekends and holidays. For Xu a bunk came with a living room full of people. For Wang it meant she could spend just the working week in Beijing.

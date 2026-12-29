@@ -14,6 +14,7 @@ The central question is:
 - [Unpaid labor, care and the hidden household shift](topics/unpaid-labor-and-care-time.md)
 - [Commuting, transport and the price of distance](topics/commuting-and-the-price-of-distance.md)
 - [Off at seven, dinner at eight. Where do you sleep tonight?](topics/wudaokou-after-work-2023-2026.md) — Wudaokou and nearby districts, Beijing, 2023–26. Intern housing, campus meals, last trains and interrupted sleep
+- [Free to leave at seven. Why wait until ten?](topics/after-hours-meals-and-rides.md) — Late meals, fares home and the drivers waiting in Xierqi, with earlier accounts from Huawei and Tencent
 - [Where did the saved time go?](topics/where-did-saved-time-go.md)
 - [Leisure, boredom and the disappearance of clean offline time](topics/leisure-boredom-and-the-disappearance-of-offline-time.md)
 - [Shopping, errands and outsourced logistics](topics/shopping-errands-and-outsourced-logistics.md)
