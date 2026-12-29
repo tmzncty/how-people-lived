@@ -32,6 +32,71 @@ An exit time alone could turn interview practice into apparent project work. A c
 
 [Another timetable, for Wudaokou and the surrounding campuses in Haidian](wudaokou-after-work-2023-2026.md), gives closing times for dining halls, bathhouses and dormitories. Someone returning to a rented room could lie down. Someone returning to campus might still have to work out whether there was time for a shower.
 
+## What happened to the people who used to leave at nine?
+
+On 8 November 2023 a job seeker weighing several offers noted two times for a mobile development position at Baidu Technology Park in Beijing. [The team usually left at nine. Free rides began after ten.](https://www.nowcoder.com/feed/main/detail/fdfdacdea5144e1da5010c3d1ba9b23a) The applicant listed the two times separately without saying how many days, if any, they had observed in person.
+
+**There are accounts of people still leaving at nine where rides were free only after ten. We cannot divide the original nine o'clock group into those who left earlier, kept their hours or stayed later.** Leaving at nine puts someone an hour ahead of the new cutoff. To say that person went home an hour earlier than before, we would need their old departure time.
+
+### How common was nine under the old rule?
+
+In April 2021 [reporter Liu Pei profiled drivers in Houchangcun](https://www.thepaper.cn/newsDetail_forward_12422352). According to the drivers, Shouqi Limousine & Chauffeur forecast demand for **over 1,600 Baidu trips between 21:00 and 21:30**. It was the kind of figure a driver could use to choose where to wait. A forecast from one platform tells us neither how many trips were completed nor how many people left the buildings. We found no comparable series covering both the nine and ten o'clock windows on that platform in the same area after the change.
+
+For a view from inside, we recounted the [9 November 2021 snapshot of the WorkingTime survey compiled by Vonng](https://github.com/Vonng/worktime/blob/c3cb07c40a873d848ed75660021d72166d4956d3/data/worktime.csv). [Contemporary reporting](https://tidenews.com.cn/news.html?id=445508) noted different finishing times even within a single Baidu department. Exact matches for internet, Baidu and Beijing in the industry, employer and location fields yielded **87 entries**. Of these, **11** explicitly named MEG in the department field. One entry may describe a whole team. Entries cannot be counted as individual workers or shifts.
+
+| Reading (entries) | Before 21:00 | Exactly 21:00 | 21:30 | Exactly 22:00 | After 22:00 | No single time assigned | Total |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Explicit single evening time only | 5 | 11 | 1 | 1 | 1 | 68 | 87 |
+| Also read shorthand hours from seven to eleven as evening | 9 | 19 | 2 | 6 | 2 | 49 | 87 |
+| MEG subset of the second row | 1 | 4 | 0 | 0 | 0 | 6 | 11 |
+
+Nine was the most common single time under both readings. The 19 in the second row make up half of the 38 classifiable entries. Extrapolating that share to all Baidu employees would discard the other 49 entries and everyone who never filled in the form.
+
+Two of those 49 are particularly revealing. Entry 2226 describes a fortnightly cycle with departures usually after ten at release time. Entry 3311 gives half past nine and mentions sometimes having to resume work at home. **When rides were still covered at nine, releases could already keep people past ten and work could follow them home.**
+
+<details>
+<summary>Recounting the 87 entries with Python 3</summary>
+
+Save the linked worktime.csv in the working directory. The [compiler's field definitions](https://github.com/Vonng/worktime) identify work_end as finishing time. The first pass accepts a single evening time in 24-hour notation or explicitly marked as evening or PM. The second also reads entries such as 9 and 09:00 as evening. Both take only simple full and half hours. The question mark includes ranges, annotations, apparent date conversions and other unmatched formats. No midpoints or missing values are imputed. The MEG subset requires those three consecutive letters in the department field, ignoring case. We infer no affiliations from product names.
+
+```python
+import csv, collections, re
+with open("worktime.csv", encoding="utf-8", newline="") as f:
+    rows = [r for r in csv.DictReader(f)
+            if (r["domain"], r["company"], r["base"]) == ("互联网", "百度", "北京")]
+meg = [r for r in rows if "meg" in r["department"].lower()]
+
+def group(value, allow_short):
+    m = re.fullmatch(r"(?:晚(?:上)?)?([0-9]{1,2})(?:点|:(00|30))?(PM)?", value)
+    if not m:
+        return "?"
+    h = int(m[1])
+    if 7 <= h <= 11 and (allow_short or m[3] or value.startswith("晚")):
+        h += 12
+    if not 18 <= h <= 23:
+        return "?"
+    return f"{h}:{m[2] or '00'}"
+
+for sample in (rows, meg):
+    for allow in (False, True):
+        print(len(sample), collections.Counter(group(r["work_end"], allow) for r in sample))
+```
+
+</details>
+
+### Who left when under the later timetable?
+
+An earlier report helps date the news. [A Maimai digest on 9 January 2023](https://maimai.cn/article/detail?efid=_5z0slCGPCLMKkmSwZUjiQ&fid=1768130589) expected implementation that week. By February the Baobian interviewee described the change as complete. [In March a Baidu employee told Jiemian](https://www.jiemian.com/article/9105517.html) that most of the team now arrived on time. That tells us about mornings only. With attendance rules tightening at the same time, even a longer day on site could reflect earlier arrivals, later departures or both.
+
+- **Leaving before ten.** Beyond the applicant's account above, on 22 July 2024 [a social media intern at Baidu Mansion](https://www.nowcoder.com/discuss/644953512786321408) reported usually finishing around half past eight and knowing rides were free after ten. [Another intern in a nontechnical role](https://www.nowcoder.com/discuss/648548450899963904) wrote in August that leaving shortly after seven was usually possible. Neither gave a complete account of when they were free to go, when they actually left and how they got home.
+- **A team finishing at ten.** [A reply on 31 October 2023](https://www.nowcoder.com/feed/main/detail/ba9a8f80c8cf42429915bb547c876fa2) put the team's regular employees at Baidu on a ten o'clock finish, earlier on quiet Fridays. The writer gave no office location, previous schedule or transport choice.
+- **An estimate from MEG.** [A November 2024 post by someone who reported spending six months in MEG](https://www.nowcoder.com/discuss/686665295796207616?sourceSSR=subject) put the usual evening work period at seven to nine and estimated that about a tenth went past ten. The post leaves both the denominator (people or days) and the dates of those six months unspecified. It cannot establish an overtime rate after the change. The writer also remembered badminton on Tuesdays from eight to ten.
+- **One person who did start leaving later.** [In August 2025 a writer posting from Beijing](https://www.nowcoder.com/feed/main/detail/3cb63316241c4fd4b871b1e66ef6bb6c?sourceSSR=subject) recalled finishing at eight or nine when new to Baidu and at nine, ten or eleven a few months later. The writer described assignments already filling the next month and gave no indication of having experienced the change in fares.
+
+The dates are publication dates. Some retrospective accounts leave the period of employment open. The social media and MEG accounts were checked against indexed text. Giving each post one vote would lump an applicant's inquiries, a personal recollection and a team's routine together.
+
+**Someone could leave at exactly the same time and only the payer would change.** A worker still leaving at nine who took the subway or paid for a cab would disappear from the company's nine o'clock records. Someone else might finish work at nine, play badminton and appear in the ten o'clock column. The expense ledger misses part of each evening.
+
 ## Why Tencent comes to mind
 
 [In September 2016 a Tencent department manager told China Youth Daily](https://www.chinanews.com/cj/2016/09-12/8001108.shtml) that a buffet was free after seven and evening cab fares were reimbursable. The report gives no hour for the ride. By the following year a joke circulating online had a full schedule. Finish at half past five, catch a shuttle at half past six, eat at eight and claim the fare at ten. Its working day ended an hour and a half earlier than the version that starts at seven.
@@ -55,4 +120,4 @@ Two earlier examples help separate the questions.
 
 Establishing which internet firm went first would take dated employee handbooks, canteen notices and expense policies from several firms in the same period. Particularly valuable versions would specify the effective date, covered staff and rule being replaced. Naming a designer would require proposals, approvals or corroborating accounts from the people involved. The first press report, first public reply and first use by a worker could fall on three different dates.
 
-One question even a handbook cannot answer is what happened to the people who used to leave at nine. When the cutoff moved, how many took the subway, paid their own fare or stayed another hour? That would take departure and ride records for the same group on both sides of the change, alongside their accounts of those evenings.
+To test the effect on former nine o’clock leavers, start with people who regularly left around nine before the change. Compare anonymised paired arrival and exit times over several weeks on either side, matching campus and weekday and retaining those who never called a car. Compare transport choices and work diaries to separate waiting, meals, exercise and work resumed at home. Attributing any shift to fares would also require verified implementation dates, comparable teams with the same morning attendance changes but unchanged ride rules, and allowances for Lunar New Year and release deadlines.
