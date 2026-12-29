@@ -79,6 +79,7 @@
 - [无酬劳动、照护与隐藏的家庭班次](unpaid-labor-and-care-time.zh-CN.md) — 家务、育儿、养老照护、祖辈照护与性别化的时间预算
 - [通勤、交通与距离的代价](commuting-and-the-price-of-distance.zh-CN.md) — 门到门时间、出行体力、家庭距离，以及移动连接如何改变在途时间
 - [七点下班，八点开饭，今晚睡在哪儿？](wudaokou-after-work-2023-2026.zh-CN.md) — 北京五道口及周边，2023—2026 年。实习生的床位、校园晚饭、末班车和研究员的两段睡眠
+- [才到十二月，他已经在怀念今年夏天](intlsy-summer-2026.zh-CN.md) — 杭州，2026 年。算子调优时的一阵欢呼、黄龙体育馆外的合奏和年底的两首歌
 - [七点能走，为什么还要等到十点？](after-hours-meals-and-rides.zh-CN.md) — 加班餐、回家车费和西二旗司机的等客时间，兼考华为与腾讯旧例
 - [从空中邮轮到时间压缩：波音 377 与喷气时代旅行](from-airborne-ocean-liner-to-time-compression-stratocruiser-and-jet-travel-1949-1960.zh-CN.md) — 卧铺、休息厅、票价、维护负担与 707 转型，如何改变一次长途飞行是「住一晚的地方」还是「一段要压缩的时间」
 - [排队、等待与放行时间的同步](queues-waiting-release-time-synchronization-and-delegated-waiting-china-1980s-2026.zh-CN.md) — 实体排队、电话／Web 刷新劳动、后端队列、代办等待、候补名单，以及从主动等待到基础设施管理式等待的转移

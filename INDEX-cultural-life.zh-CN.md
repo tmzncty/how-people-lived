@@ -13,6 +13,7 @@
 | [拎凳子看戏](topics/taking-a-stool-to-village-opera-henan-hubei-2025.zh-CN.md) | 河南与湖北，2025 年 11 月，跟唱、误工和出行 |
 | [佩皮斯散场找妻子](topics/pepys-at-the-playhouse-london-february-1668.zh-CN.md) | 伦敦，1668 年 2 月，雨天、座位和入场钱 |
 | [同一首歌记着同一个人](topics/shady-grove-singing-and-remembrance-alabama-2023.zh-CN.md) | 阿拉巴马州，2023 年，两次唱诗会逐号比较 |
+| [才到十二月，他已经在怀念今年夏天](topics/intlsy-summer-2026.zh-CN.md) | 杭州，2026 年。算子调优时的一阵欢呼、黄龙体育馆外的合奏和年底的两首歌 |
 
 [两场唱诗会的逐号对照表](data/shady-grove-singings-2023.csv)可以按列筛选只出现过一次的曲号，也能找出同一天反复唱的曲目。每行是一个歌本编号。
 
