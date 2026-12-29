@@ -21,6 +21,7 @@ The goal is **not** to build an encyclopedia of famous works. The goal is to rec
 | [Bringing a stool to the opera](topics/taking-a-stool-to-village-opera-henan-hubei-2025.md) | Humming, work time and mobility, Henan and Hubei, November 2025 |
 | [Finding a companion after the play](topics/pepys-at-the-playhouse-london-february-1668.md) | Rain, seats and a disputed payment, London, February 1668 |
 | [Remembering someone with the same song](topics/shady-grove-singing-and-remembrance-alabama-2023.md) | Two singings in Walker County, Alabama, 2023 |
+| [By December he already missed that summer](topics/intlsy-summer-2026.zh-CN.md) | Hangzhou, 2026. Cheering a speed test, a duet outside the concert hall and two songs for the year (in Chinese) |
 
 [Compare every tune identifier at the two Alabama gatherings](data/shady-grove-singings-2023.csv). The counts come from named entries in the minutes. They measure selections, including repeats, without counting singers.
 
