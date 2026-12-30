@@ -56,6 +56,12 @@
 
 ## 英国
 
+### 富勒姆老人洗浴与特殊洗衣，1952–1963
+
+[研究笔记](united-kingdom/fulham-elderly-bathing-laundry-1952-1963.zh-CN.md)
+
+依据地方卫生官年报区分免费公共浴室时段、工作人员上门洗浴和跨区集中洗衣收送；服务量、候补和人力约束显示，住房设备拥有率不足以解释身体衰弱者的实际清洁可及性。
+
 ### 哈罗日间托儿所、收费与母亲的工作日，1946–1948
 
 [研究笔记](united-kingdom/harrow-day-nurseries-fees-working-mothers-1946-1948.zh-CN.md)
