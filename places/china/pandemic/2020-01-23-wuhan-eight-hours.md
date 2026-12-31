@@ -67,4 +67,6 @@ Wang Shen’s girlfriend reached Quanzhou, Liu Ke reached Beijing and Chen Bin m
 
 These interviews cannot tell us what proportion left. Reporters at a station could more easily find people in a hurry than those who spoke briefly, put down their phones and stayed home. It would help to match the times of messages, ticket purchases or refunds and the call or text saying someone had arrived safely within one household. Where did the five friends who still wanted to go to Shenzhen eat their reunion dinner?
 
+Next · [Where do you eat reunion dinner if you only meant to change trains in Wuhan?](2020-01-24-wuhan-unplanned-reunion-dinners.md)
+
 Further reading · [Return tickets go on sale](2019-12-31-wuhan-news-and-return-tickets.md) · [Preserving pandemic memories](memory-archive-guide.md)
