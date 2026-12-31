@@ -84,4 +84,6 @@
 - **可以推想的事**是有住处可退、有家人轮流看摊带孩子、有人愿意等工程款，会改变同样一笔收入里能拿走多少去还债。
 - **还不知道的事**有王松和林峰此后的收入、两位骑手近来的本金余额、停止出摊的家庭去了哪里。还有那一家四口，什么时候能一起歇一星期去看雪。
 
+两代人的后续 · [弟弟明天要上学，哥哥还差一年毕业](2020-2026-children-school-and-family-debts.zh-CN.md) · [养老金到账那天，谁家的房贷先扣？](2020-2026-parents-pensions-and-returning-to-work.zh-CN.md)
+
 前篇 · [积蓄用完以后，哪一笔钱先还？](2020-2026-household-debt-after-the-savings-ran-out.zh-CN.md) · [疫情日常生活索引](../../../INDEX-pandemic.zh-CN.md)

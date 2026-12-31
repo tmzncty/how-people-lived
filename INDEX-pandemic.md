@@ -24,6 +24,8 @@ The focus is not political controversy. It is the practical reorganization of sc
 - [The street is busy again. What happened to the old shop?](places/china/pandemic/2020-2026-what-reopened-and-what-was-lost.md)
 - [When the savings ran out, which bill came first?](places/china/pandemic/2020-2026-household-debt-after-the-savings-ran-out.md)
 - [How many days of work would pay off a closed shop?](places/china/pandemic/2023-2026-after-closing-the-shop.md)
+- [His brother had school tomorrow. He had a year left to graduate](places/china/pandemic/2020-2026-children-school-and-family-debts.md)
+- [Whose mortgage came out of the pension?](places/china/pandemic/2020-2026-parents-pensions-and-returning-to-work.md)
 - [2020: when the home became infrastructure](places/china/pandemic/2020-home-became-infrastructure.md)
 - [2020: graduation and job search without the normal spring](places/china/pandemic/2020-graduation-and-job-search.md)
 - [2019–2023: when ordinary distance changed](places/china/pandemic/mobility-and-distance-2019-2023.md)
@@ -38,6 +40,7 @@ The focus is not political controversy. It is the practical reorganization of sc
 | Who could run an errand for someone else? | [Sorting grocery orders by building in Wuhan](places/china/pandemic/2020-across-china-going-home-and-back-to-work.md) | [Calling people unable to order in Shanghai and cooking for a neighbour living alone in Beijing](places/china/pandemic/2021-2023-across-china-three-new-years.md) |
 | When workers returned, did their wages follow? | [Coaches meeting workers from Jingzhou and orders drying up in Dongguan](places/china/pandemic/2020-across-china-going-home-and-back-to-work.md) | [Going home early from Guangzhou and weighing piece rates after the next Lantern Festival](places/china/pandemic/2021-2023-across-china-three-new-years.md) |
 | Who paid after savings ran out? | [When the savings ran out, which bill came first?](places/china/pandemic/2020-2026-household-debt-after-the-savings-ran-out.md) | [How many days of work would pay off a closed shop?](places/china/pandemic/2023-2026-after-closing-the-shop.md) |
+| Who left school or went back to work? | [His brother had school tomorrow. He had a year left to graduate](places/china/pandemic/2020-2026-children-school-and-family-debts.md) | [Whose mortgage came out of the pension?](places/china/pandemic/2020-2026-parents-pensions-and-returning-to-work.md) |
 
 ## Related life-horizon topics
 
@@ -58,6 +61,7 @@ The focus is not political controversy. It is the practical reorganization of sc
 - [`data/china-pandemic-life-after-2019-2025.csv`](data/china-pandemic-life-after-2019-2025.csv)
 - [`data/china-pandemic-household-debt-followups-2020-2026.csv`](data/china-pandemic-household-debt-followups-2020-2026.csv)
 - [`data/china-small-business-cash-coverage-2022-2026.csv`](data/china-small-business-cash-coverage-2022-2026.csv)
+- [`data/china-family-debt-across-generations-2020-2026.csv`](data/china-family-debt-across-generations-2020-2026.csv)
 
 ## Questions this archive should eventually answer
 

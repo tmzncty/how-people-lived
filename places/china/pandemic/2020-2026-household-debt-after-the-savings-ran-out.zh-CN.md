@@ -86,4 +86,6 @@
 - **可以推想的事**是有一份收入专供家用，或者有父母腾得出房间，另一份收入才比较容易按月交出去。访谈无法估计有多少人能得到这种帮助。
 - **还不知道的事**包括钱家父子后来是否卖房、邓家何时开始削减旧店本金、借钱给朋友的人有没有自己付利息，以及那些还清债的家庭多久才又存得下一笔应急钱。
 
+两代人的后续 · [弟弟明天要上学，哥哥还差一年毕业](2020-2026-children-school-and-family-debts.zh-CN.md) · [养老金到账那天，谁家的房贷先扣？](2020-2026-parents-pensions-and-returning-to-work.zh-CN.md)
+
 前篇 · [街上又有人了，原来那家店呢？](2020-2026-what-reopened-and-what-was-lost.zh-CN.md) · 后篇 · [店关了，欠的钱要做多少天工？](2023-2026-after-closing-the-shop.zh-CN.md) · [疫情日常生活索引](../../../INDEX-pandemic.zh-CN.md)

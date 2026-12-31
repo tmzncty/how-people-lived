@@ -243,6 +243,16 @@
       "description": "Dated household and business debt histories, comparison cases, payments and unresolved balances."
     },
     {
+      "id": "china-family-debt-across-generations-2020-2026",
+      "path": "china-family-debt-across-generations-2020-2026.csv",
+      "classification": "research_scaffold",
+      "geographic_scope": ["China"],
+      "temporal_coverage": "2020-2026 reports with retrospective histories",
+      "record_count": 47,
+      "source_columns": ["source_url"],
+      "description": "Earlier household cases revisited alongside education, care, pensions and work histories. Event periods and report dates are separate."
+    },
+    {
       "id": "china-small-business-cash-coverage-2022-2026",
       "path": "china-small-business-cash-coverage-2022-2026.csv",
       "classification": "measured",

@@ -383,6 +383,12 @@ CNNIC 的部分基准值，记录了从稀少的拨号上网到大众／移动�
 
 [积蓄用完以后，哪一笔钱先还？](../places/china/pandemic/2020-2026-household-debt-after-the-savings-ran-out.zh-CN.md) · [店关了，欠的钱要做多少天工？](../places/china/pandemic/2023-2026-after-closing-the-shop.zh-CN.md)
 
+## `china-family-debt-across-generations-2020-2026.csv`
+
+延续[上一张表](china-pandemic-household-debt-followups-2020-2026.csv)的 A、B 编号，原 25 条全部保留，包括无下文者。C 组另收 11 条求学和就业经历，E 组另收 11 条长辈经历。每行一户或一位讲述者。日期为采用的报道、回访或转载时间，事件另列。补充链接以竖线分隔，空白仅表示本行未另列链接。同期和早年对照单列缘由。家庭成员可能只在原报道里出现过一次，不能用 47 行计算发生率。
+
+[弟弟明天要上学，哥哥还差一年毕业](../places/china/pandemic/2020-2026-children-school-and-family-debts.zh-CN.md) · [养老金到账那天，谁家的房贷先扣？](../places/china/pandemic/2020-2026-parents-pensions-and-returning-to-work.zh-CN.md)
+
 ## `china-small-business-cash-coverage-2022-2026.csv`
 
 现有现金流可维持经营的平均月数。按北京大学等机构小微经营者调查 2024 年第三季度、2026 年第三季度报告中的现金流维持时间表各录八季，保留原表一位小数与分组。全体均值直接取自原表。活跃经营者各季调查不能追踪退出者，也不代表家庭可动用的储蓄或还债时间。

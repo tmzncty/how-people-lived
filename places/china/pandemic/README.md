@@ -32,6 +32,8 @@ This archive deliberately avoids evaluating political responsibility or public-h
 - [The street is busy again. What happened to the old shop?](2020-2026-what-reopened-and-what-was-lost.md)
 - [When the savings ran out, which bill came first?](2020-2026-household-debt-after-the-savings-ran-out.md)
 - [How many days of work would pay off a closed shop?](2023-2026-after-closing-the-shop.md)
+- [His brother had school tomorrow. He had a year left to graduate](2020-2026-children-school-and-family-debts.md)
+- [Whose mortgage came out of the pension?](2020-2026-parents-pensions-and-returning-to-work.md)
 - [Home became infrastructure](2020-home-became-infrastructure.md)
 - [Graduation and job search moved online](2020-graduation-and-job-search.md)
 - [Mobility, distance and the shrinking ordinary radius](mobility-and-distance-2019-2023.md)
