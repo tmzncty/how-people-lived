@@ -30,6 +30,8 @@
 - [儿子送我出嫁，谁来替我带孩子？](2020-2026-family-plans-weddings-births-and-farewells.zh-CN.md)
 - [毕业照上已经有人抱着孩子](2020-2026-graduates-first-jobs-and-second-starts.zh-CN.md)
 - [街上又有人了，原来那家店呢？](2020-2026-what-reopened-and-what-was-lost.zh-CN.md)
+- [积蓄用完以后，哪一笔钱先还？](2020-2026-household-debt-after-the-savings-ran-out.zh-CN.md)
+- [店关了，欠的钱要做多少天工？](2023-2026-after-closing-the-shop.zh-CN.md)
 - [家庭成为基础设施](2020-home-became-infrastructure.zh-CN.md)
 - [毕业与求职搬到线上](2020-graduation-and-job-search.zh-CN.md)
 - [流动、距离与缩小的日常半径](mobility-and-distance-2019-2023.zh-CN.md)

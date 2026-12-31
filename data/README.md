@@ -377,6 +377,18 @@ Seven national observations with separate sources for marriage registrations (10
 
 [My son saw me off at my wedding. Who would look after him?](../places/china/pandemic/2020-2026-family-plans-weddings-births-and-farewells.md) · [Taking graduation photos with children in arms](../places/china/pandemic/2020-2026-graduates-first-jobs-and-second-starts.md) · [The street is busy again. What happened to the old shop?](../places/china/pandemic/2020-2026-what-reopened-and-what-was-lost.md)
 
+## `china-pandemic-household-debt-followups-2020-2026.csv`
+
+Case register. A and B refer to the two chapters below. One person or household per row, including earlier debts and comparisons. The report period dates a publication or reprint, using the URL month where needed. Events may be earlier. See the chapters for additional sources and discrepancies. Missing balances remain unknown. Published interviews cannot estimate the fraction of households repaying in full.
+
+[When the savings ran out, which bill came first?](../places/china/pandemic/2020-2026-household-debt-after-the-savings-ran-out.md) · [How many days of work would pay off a closed shop?](../places/china/pandemic/2023-2026-after-closing-the-shop.md)
+
+## `china-small-business-cash-coverage-2022-2026.csv`
+
+Mean months of operations sustainable with current cash. Eight quarters each from the cash duration tables in the Peking University and partners surveys for 2024 Q3 and 2026 Q3. Published means including the aggregate are transcribed at one decimal place. Active operator samples do not track exits or measure household savings or time to repay debt.
+
+[How many days of work would pay off a closed shop?](../places/china/pandemic/2023-2026-after-closing-the-shop.md)
+
 ## `china-pandemic-railway-passenger-trips-2019-2023.csv`
 
 Railway passenger trips:

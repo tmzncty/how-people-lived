@@ -233,6 +233,26 @@
       "description": "Annual marriage registrations, births, nominal catering revenue and urban cinema admissions. Each measure has its own source and unit."
     },
     {
+      "id": "china-pandemic-household-debt-followups-2020-2026",
+      "path": "china-pandemic-household-debt-followups-2020-2026.csv",
+      "classification": "research_scaffold",
+      "geographic_scope": ["China"],
+      "temporal_coverage": "2020-2026",
+      "record_count": 25,
+      "source_columns": ["source_url"],
+      "description": "Dated household and business debt histories, comparison cases, payments and unresolved balances."
+    },
+    {
+      "id": "china-small-business-cash-coverage-2022-2026",
+      "path": "china-small-business-cash-coverage-2022-2026.csv",
+      "classification": "measured",
+      "geographic_scope": ["China"],
+      "temporal_coverage": "2022Q4-2026Q3",
+      "record_count": 16,
+      "source_columns": ["source_url"],
+      "description": "Mean months of cash coverage by registration type for surveyed active small businesses."
+    },
+    {
       "id": "china-pandemic-railway-passenger-trips-2019-2023",
       "path": "china-pandemic-railway-passenger-trips-2019-2023.csv",
       "classification": "measured",

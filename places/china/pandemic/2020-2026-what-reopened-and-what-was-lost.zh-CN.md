@@ -63,4 +63,6 @@
 - **可以推想。** 有些家庭用存款、房产和自己上工换来更长的营业时间。若只回访今天还挂着招牌的店，会漏掉离开得早、已换了营生的人。
 - **仍待追访。** 当年离开的伙计、档口租户、退股人，债务结清日，旧店原址的新用途，病后能否回到原来的班次，以及不再跟同一群朋友看电影的原因。
 
+续篇 · [积蓄用完以后，哪一笔钱先还？](2020-2026-household-debt-after-the-savings-ran-out.zh-CN.md) · [店关了，欠的钱要做多少天工？](2023-2026-after-closing-the-shop.zh-CN.md)
+
 前篇 · [毕业照上已经有人抱着孩子](2020-2026-graduates-first-jobs-and-second-starts.zh-CN.md) · [跨地纪事](2021-2023-across-china-three-new-years.zh-CN.md) · [疫情日常生活索引](../../../INDEX-pandemic.zh-CN.md)
