@@ -44,4 +44,6 @@ Here is one small answer to the question of who noticed. Neighbours in Wuhan wer
 - **Reasonable inference.** Someone travelling back to work by train might have to settle the day of departure before the previous year ended. That Spring Festival can feel distant in hindsight. It was already close enough to buy the return ticket.
 - **Still unknown.** Who saw the broadcast that day and who first saw a forwarded screenshot years later? Where did the group’s first message come from? Dated booking confirmations, refund or exchange receipts and a family’s discussion of when to leave could show when its plans began to change.
 
+Next · [Are we still going home? The twenty-three days before Wuhan closed its outbound routes](2020-01-wuhan-when-families-changed-plans.md)
+
 Further reading · [Mobility and distance](mobility-and-distance-2019-2023.md) · [Preserving pandemic memories](memory-archive-guide.md)
