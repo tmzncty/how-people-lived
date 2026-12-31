@@ -353,6 +353,12 @@ CNNIC 的部分基准值，记录了从稀少的拨号上网到大众／移动�
 
 用于把疫情造成的招聘中断与世代规模的长期结构性上升区分开来。
 
+## `china-wuhan-holiday-stays-2020.csv`
+
+[武汉初一至初七及后续访谈](../places/china/pandemic/2020-01-25-31-wuhan-seven-days.zh-CN.md)的金额摘记。27 行中，23 行为报道所记金额，4 行为一间房从 1 月 25 日到 31 日每晚同价的试算。每行记录一项金额，同一笔开销可能同时有单价和合计。人名沿用原报道，不能据行数、化名或报道篇数推算人数。
+
+`period` 指事情发生的时段，`source_publication` 指所引文本的公开日期。2026 年公开的一篇旧稿写于 2020 年 4 月。`status` 区分报道（`reported`）与试算（`scenario`）。`relation` 的 `>` 表示原文说“多”，`approx` 表示约数，`=` 保留所报数字或算式的结果。金额单位为当年人民币元，`unit` 记录计价对象，一斤为 500 克。`scope_zh` 保留各项限制。
+
 ## `china-pandemic-railway-passenger-trips-2019-2023.csv`
 
 铁路旅客发送量：

@@ -1,0 +1,28 @@
+account,period,item,status,relation,value_cny,unit,scope_zh,source_publication,source_url
+李智伟,before trip,rent,reported,=,200,month,广东揭阳原租金，供比较,2020-04-07,https://news.sina.cn/2020-04-07/detail-iimxxsth3991634.d.html
+李智伟,from 2020-01-24,room,reported,=,60,room_night,武昌站旁双床间，兄弟同住,2020-04-07,https://news.sina.cn/2020-04-07/detail-iimxxsth3991634.d.html
+李智伟,2020-01-25/2020-01-31,seven_nights,scenario,=,420,room_per_7_nights,每晚60元不变，含初七夜，不含除夕和餐费，无连续收据,2020-04-07,https://news.sina.cn/2020-04-07/detail-iimxxsth3991634.d.html
+李智伟,early stay,meal,reported,>,50,order,一荤一素五十多元，人数及次数不详,2020-04-07,https://news.sina.cn/2020-04-07/detail-iimxxsth3991634.d.html
+李智伟,from 2020-02-16,allowance,reported,=,200,day,安保志愿者每天补助，管食宿，自述做了二十天,2020-04-07,https://news.sina.cn/2020-04-07/detail-iimxxsth3991634.d.html
+张伟,from 2020-01-23,room,reported,=,100,room_night,2020年4月旧稿，行程与刘雯相似，勿合并或重复计户,2026-07-06,https://xiemengyao.substack.com/p/268
+刘雯,departure,funds,reported,>,1000,trip,一千多元，未说明支付形式,2020-02-19,https://www.chinanews.com/sh/2020/02-19/9096588.shtml
+刘雯,January-February 2020,room,reported,=,100,room_day,武昌，母女二人,2020-02-19,https://www.chinanews.com/sh/2020/02-19/9096588.shtml
+刘雯,2020-01-25/2020-01-31,seven_nights,scenario,=,700,room_per_7_nights,每晚100元不变，含初七夜，不含除夕和餐费，无连续收据,2020-02-19,https://www.chinanews.com/sh/2020/02-19/9096588.shtml
+刘雯,by day 23,room_bill,reported,=,2300,room_23_days,报道所列累计房费，花呗开始使用日期不详,2020-02-19,https://www.chinanews.com/sh/2020/02-19/9096588.shtml
+张如意父母,2020-02-12,room,reported,=,130,room_day,出院后找到的房间，不回填正月首周,2020-02-19,https://www.chinanews.com/sh/2020/02-19/9096588.shtml
+张文,departure,funds,reported,>,8000,trip,八千多元，非全部房费,2020-02-23,https://news.sina.cn/gn/2020-02-25/detail-iimxyqvz5368965.d.html
+张文,January-February 2020,room,reported,=,150,room_day,自述住了二十四天,2020-02-23,https://news.sina.cn/gn/2020-02-25/detail-iimxyqvz5368965.d.html
+张文,2020-01-25/2020-01-31,seven_nights,scenario,=,1050,room_per_7_nights,每晚150元不变，含初七夜，不含除夕和餐费，无连续收据,2020-02-23,https://news.sina.cn/gn/2020-02-25/detail-iimxyqvz5368965.d.html
+张文,2020-02-13,quilts,reported,=,170,pair,在地库过夜后买两床被子，合计,2020-02-23,https://news.sina.cn/gn/2020-02-25/detail-iimxyqvz5368965.d.html
+周薇,2020-01-25,room,reported,=,320,room_quote,初一找到的一间房，未披露后续房价,2020-04-07,https://news.sina.cn/2020-04-07/detail-iimxxsth3991634.d.html
+周薇,2020-01-25/2020-01-31,seven_nights,scenario,=,2240,room_per_7_nights,每晚320元不变，含初七夜，不含除夕和餐费，无连续收据,2020-04-07,https://news.sina.cn/2020-04-07/detail-iimxxsth3991634.d.html
+周薇,over one month,expenses,reported,approx,30000,stay,滞留一个多月近三万元，未分项,2020-04-07,https://news.sina.cn/2020-04-07/detail-iimxxsth3991634.d.html
+苗望春,departure,alipay_balance,reported,approx,10000,balance,出发时支付宝里约一万元,2020-04-07,https://www.infzm.com/contents/181023?source=202&source_1=181021
+苗望春,by mid-March 2020,transfer,reported,=,20000,transfer,父亲转来，具体日期不详,2020-04-07,https://www.infzm.com/contents/181023?source=202&source_1=181021
+苗望春,early stay,pork_belly,reported,=,50,jin_500g,经人代买的一次带皮五花肉，日期不详,2020-04-07,https://www.infzm.com/contents/181023?source=202&source_1=181021
+苗望春,from February 2020,rent_waiver,reported,=,0,rent_only,原订至初五，报道明确二月起免房租，水电气自付,2020-04-07,https://www.infzm.com/contents/181023?source=202&source_1=181021
+苗望春,by 2020-04-07,expenses,reported,approx,70000,extended_family_stay,大家庭总开销估计，人数有变，已含电费,2020-04-07,https://www.infzm.com/contents/181023?source=202&source_1=181021
+苗望春,by 2020-04-07,electricity,reported,=,6000,extended_family_stay,总开销中的电费，不应重复加总,2020-04-07,https://www.infzm.com/contents/181023?source=202&source_1=181021
+中商优品汇,2020-01-27,white_radish,reported,=,0.99,jin_500g,白萝卜，下午四时现场单店标价，不是全市均价,2020-01-29,https://sw.wuhan.gov.cn/xwdt/gzdt/202004/t20200423_1077499.shtml
+中商优品汇,2020-01-27,pumpkin,reported,=,0.50,jin_500g,南瓜，下午四时现场单店标价，不是全市均价,2020-01-29,https://sw.wuhan.gov.cn/xwdt/gzdt/202004/t20200423_1077499.shtml
+中商优品汇,2020-01-27,taro,reported,=,2,jin_500g,芋头，下午四时现场单店标价，不是全市均价,2020-01-29,https://sw.wuhan.gov.cn/xwdt/gzdt/202004/t20200423_1077499.shtml

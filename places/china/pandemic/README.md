@@ -23,6 +23,7 @@ This archive deliberately avoids evaluating political responsibility or public-h
 - [Are we still going home? The twenty-three days before Wuhan closed its outbound routes](2020-01-wuhan-when-families-changed-plans.md)
 - [Two people, one ticket — eight hours before Wuhan’s lockdown](2020-01-23-wuhan-eight-hours.md)
 - [Where do you eat reunion dinner if you only meant to change trains in Wuhan?](2020-01-24-wuhan-unplanned-reunion-dinners.md)
+- [We thought we would be home in a few days · Wuhan, 25–31 January 2020](2020-01-25-31-wuhan-seven-days.md)
 - [Home became infrastructure](2020-home-became-infrastructure.md)
 - [Graduation and job search moved online](2020-graduation-and-job-search.md)
 - [Mobility, distance and the shrinking ordinary radius](mobility-and-distance-2019-2023.md)
