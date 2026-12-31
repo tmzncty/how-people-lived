@@ -26,6 +26,7 @@
 
 - [AI 作为认知基础设施](topics/ai-as-cognitive-infrastructure.zh-CN.md)
 - [从搜索到协作：当第一步变成向 AI 提问，什么变了？](topics/from-search-to-ai-collaboration.zh-CN.md)
+- [后人还能看见我们是怎么想的吗？](topics/who-can-read-the-follow-up-2026.zh-CN.md)
 - [从按时的信息到环境化的信息](topics/from-scheduled-to-ambient-information.zh-CN.md)
 - [歌曲作为日常生活档案：从《北京东路》到《往日歌》，2010—2020](topics/songs-as-everyday-life-archives-china-2010-2020.zh-CN.md) —— 用歌曲找回媒介物件、青年的人生视野、平台转型，以及一代人开始把自己最近的过去当作历史的那个时刻
 - [《毕业通知》（2023）：当毕业记忆由虚拟歌手唱出来](topics/graduation-notice-2023-campus-memory-virtual-singer-case.zh-CN.md) —— 一个聚焦的案例，涉及校园记忆场景、虚拟歌手生产、平台语义、删除与重新上传，以及把一首歌当作同龄群调查的限度
