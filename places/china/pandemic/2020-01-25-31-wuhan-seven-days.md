@@ -115,4 +115,6 @@ Back in January he and his brother had scavenged cardboard to bed down there. Th
 - **Reasonable inference.** The day people expected to leave shaped how much bread, clothing and medicine they brought. As the stay lengthened, access to a pot, a key or a stream of phone messages could change the next day’s expenses.
 - **Still unknown.** Nightly receipts, first-week food bills, the first use of credit and early arrangements for showers, laundry and phone charging in the car park remain hard to date. [Li Zuqing in another account](https://news.sina.cn/gn/2020-02-25/detail-iimxyqvz5368965.d.html) also travelled from Jieyang via Wuchang towards Shaanxi and found a 60-yuan room. The similar itinerary and price cannot safely count as independent evidence. Least visible are those who never joined a group, posted online or spoke to a reporter.
 
+Next entry · [Back to earn a living, first in need of a room · Wuhan, 1–8 February 2020](2020-02-01-08-wuhan-work-rent-and-lanterns.md)
+
 Previous entry · [Where do you eat reunion dinner if you only meant to change trains in Wuhan?](2020-01-24-wuhan-unplanned-reunion-dinners.md) · [Preserving pandemic memories](memory-archive-guide.md)

@@ -359,6 +359,12 @@ CNNIC 的部分基准值，记录了从稀少的拨号上网到大众／移动�
 
 `period` 指事情发生的时段，`source_publication` 指所引文本的公开日期。2026 年公开的一篇旧稿写于 2020 年 4 月。`status` 区分报道（`reported`）与试算（`scenario`）。`relation` 的 `>` 表示原文说“多”，`approx` 表示约数，`=` 保留所报数字或算式的结果。金额单位为当年人民币元，`unit` 记录计价对象，一斤为 500 克。`scope_zh` 保留各项限制。
 
+## `china-wuhan-work-and-bills-2020.csv`
+
+[武汉初八至元宵](../places/china/pandemic/2020-02-01-08-wuhan-work-rent-and-lanterns.zh-CN.md)的 35 条金额、工时和期限记录。按 `phase` 分为 2 月 1 至 8 日发生或当时报道的 14 项（`main`）、此前或往年的 2 项（`prior`）、后续 8 项（`later`）、难以落实到某一天的 11 项（`undated`）。`time_context` 保留报道或事件时间，发表日不自动当作交易日。
+
+`reported` 为当事人或报道所述数，`rate` 为报价或费率，`estimate` 为约数，`over` 表示超过下限，`announced` 为公布的安排，`calculated` 为本书试算。单值在 `low`、`high` 两列相同，约数的方向和口径见 `scope_zh`。人民币按原年价格。单价、营业额、工资、两笔月供及其合计等有交叉，不能跨行加总或推算武汉平均家庭预算。
+
 ## `china-pandemic-railway-passenger-trips-2019-2023.csv`
 
 铁路旅客发送量：
