@@ -377,6 +377,18 @@ CNNIC 的部分基准值，记录了从稀少的拨号上网到大众／移动�
 
 [儿子送我出嫁，谁来替我带孩子？](../places/china/pandemic/2020-2026-family-plans-weddings-births-and-farewells.zh-CN.md) · [毕业照上已经有人抱着孩子](../places/china/pandemic/2020-2026-graduates-first-jobs-and-second-starts.zh-CN.md) · [街上又有人了，原来那家店呢？](../places/china/pandemic/2020-2026-what-reopened-and-what-was-lost.zh-CN.md)
 
+## `china-pandemic-household-debt-followups-2020-2026.csv`
+
+逐户查证索引。A、B 分别依下列两篇所述案例编号。每行一个受访人或家庭，包含旧债、同期及后来对照。日期为所列报道或转载年月日，原文日期不明确时只取页面路径年月。事件可能早于刊发。主链接以外的补证和异说见正文。未披露的余额一律留作问题，不推定为零。样本来自公开报道，不能计算家庭还清率。
+
+[积蓄用完以后，哪一笔钱先还？](../places/china/pandemic/2020-2026-household-debt-after-the-savings-ran-out.zh-CN.md) · [店关了，欠的钱要做多少天工？](../places/china/pandemic/2023-2026-after-closing-the-shop.zh-CN.md)
+
+## `china-small-business-cash-coverage-2022-2026.csv`
+
+现有现金流可维持经营的平均月数。按北京大学等机构小微经营者调查 2024 年第三季度、2026 年第三季度报告中的现金流维持时间表各录八季，保留原表一位小数与分组。全体均值直接取自原表。活跃经营者各季调查不能追踪退出者，也不代表家庭可动用的储蓄或还债时间。
+
+[店关了，欠的钱要做多少天工？](../places/china/pandemic/2023-2026-after-closing-the-shop.zh-CN.md)
+
 ## `china-pandemic-railway-passenger-trips-2019-2023.csv`
 
 铁路旅客发送量：

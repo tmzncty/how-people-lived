@@ -30,6 +30,8 @@ This archive deliberately avoids evaluating political responsibility or public-h
 - [My son saw me off at my wedding. Who would look after him?](2020-2026-family-plans-weddings-births-and-farewells.md)
 - [Taking graduation photos with children in arms](2020-2026-graduates-first-jobs-and-second-starts.md)
 - [The street is busy again. What happened to the old shop?](2020-2026-what-reopened-and-what-was-lost.md)
+- [When the savings ran out, which bill came first?](2020-2026-household-debt-after-the-savings-ran-out.md)
+- [How many days of work would pay off a closed shop?](2023-2026-after-closing-the-shop.md)
 - [Home became infrastructure](2020-home-became-infrastructure.md)
 - [Graduation and job search moved online](2020-graduation-and-job-search.md)
 - [Mobility, distance and the shrinking ordinary radius](mobility-and-distance-2019-2023.md)

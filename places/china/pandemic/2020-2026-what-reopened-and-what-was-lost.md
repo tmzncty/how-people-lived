@@ -63,4 +63,6 @@ Other observations need a date. The bookshop ended this run in May 2026. At the 
 - **Reasonable inference.** Some households bought time with savings, property sales and their own labour. Returning only to businesses whose signs are still up would miss those who left early and found another living.
 - **Missing.** News of former staff, kitchen tenants and partners, final repayment dates, new uses for the old premises, the ability to resume previous shifts and reasons friends stopped going to the cinema together.
 
+Continue · [When the savings ran out, which bill came first?](2020-2026-household-debt-after-the-savings-ran-out.md) · [How many days of work would pay off a closed shop?](2023-2026-after-closing-the-shop.md)
+
 Previous · [Taking graduation photos with children in arms](2020-2026-graduates-first-jobs-and-second-starts.md) · [Journeys across China](2021-2023-across-china-three-new-years.md) · [Pandemic archive index](../../../INDEX-pandemic.md)
