@@ -353,6 +353,12 @@ Graduate-cohort planning benchmarks:
 
 Use to distinguish pandemic recruitment disruption from the structural rise in cohort size.
 
+## `china-wuhan-holiday-stays-2020.csv`
+
+Amounts in [Wuhan during the first seven days of the lunar year and subsequent interviews](../places/china/pandemic/2020-01-25-31-wuhan-seven-days.md). Of 27 rows, 23 record reported figures and four apply an unchanged rate to one room for the nights of 25–31 January. Unit rates and totals can overlap. Rows, pseudonyms and publications do not count independent people.
+
+`period` dates the event. `source_publication` dates the cited text, including an April 2020 manuscript released in 2026. The `status` field separates `reported` from `scenario`. In `relation`, `>` denotes “over”, `approx` an estimate and `=` the figure as given or calculated. Values are nominal yuan. See `unit` for the denominator (one jin is 500 g) and `scope_zh` for caveats in Chinese.
+
 ## `china-pandemic-railway-passenger-trips-2019-2023.csv`
 
 Railway passenger trips:

@@ -74,4 +74,6 @@ In Nanhu, a family split dinner across a street. Ms Zhang’s father had chosen 
 - **Reasonable inference.** Turning supermarket stock into dinner takes storage, somewhere to cook and time. Reassuring someone at home could itself be a way of caring for them from a stranded traveller’s room.
 - **Still unknown.** We have no reliable follow-up on the five friends in the previous entry who still hoped to go to Shenzhen, or a delivery time for Ji Han’s first order. Grocery receipts, hotel bills, delivery timestamps and holiday messages from one household would help reconstruct how a meal came together.
 
+Next entry · [We thought we would be home in a few days · Wuhan, 25–31 January 2020](2020-01-25-31-wuhan-seven-days.md)
+
 Earlier entries · [Eight hours in Wuhan](2020-01-23-wuhan-eight-hours.md) · [Are we still going home?](2020-01-wuhan-when-families-changed-plans.md) · [Preserving pandemic memories](memory-archive-guide.md)

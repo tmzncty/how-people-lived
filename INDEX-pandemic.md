@@ -15,6 +15,7 @@ The focus is not political controversy. It is the practical reorganization of sc
 - [Are we still going home? The twenty-three days before Wuhan closed its outbound routes](places/china/pandemic/2020-01-wuhan-when-families-changed-plans.md)
 - [Two people, one ticket — eight hours before Wuhan’s lockdown](places/china/pandemic/2020-01-23-wuhan-eight-hours.md)
 - [Where do you eat reunion dinner if you only meant to change trains in Wuhan?](places/china/pandemic/2020-01-24-wuhan-unplanned-reunion-dinners.md)
+- [We thought we would be home in a few days · Wuhan, 25–31 January 2020](places/china/pandemic/2020-01-25-31-wuhan-seven-days.md)
 - [2020: when the home became infrastructure](places/china/pandemic/2020-home-became-infrastructure.md)
 - [2020: graduation and job search without the normal spring](places/china/pandemic/2020-graduation-and-job-search.md)
 - [2019–2023: when ordinary distance changed](places/china/pandemic/mobility-and-distance-2019-2023.md)

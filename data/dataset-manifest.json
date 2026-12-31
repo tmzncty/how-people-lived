@@ -273,6 +273,16 @@
       "description": "CHIP-based urban homeownership benchmarks, including an explicitly approximate endpoint."
     },
     {
+      "id": "china-wuhan-holiday-stays-2020",
+      "path": "china-wuhan-holiday-stays-2020.csv",
+      "classification": "research_scaffold",
+      "geographic_scope": ["Wuhan, China", "Jieyang, China (rent comparison)"],
+      "temporal_coverage": "25–31 January 2020 with trip context and follow-ups through April 2020",
+      "record_count": 27,
+      "source_columns": ["source_url"],
+      "description": "Reported prices, expenses and resources in Wuhan accounts, with four separate seven-night cost scenarios. Cases may overlap."
+    },
+    {
       "id": "shady-grove-singings-2023",
       "path": "shady-grove-singings-2023.csv",
       "classification": "research_scaffold",
