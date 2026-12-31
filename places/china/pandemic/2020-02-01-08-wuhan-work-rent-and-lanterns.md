@@ -140,4 +140,6 @@ Mr Yuan, a ride-hailing driver, came from Shenzhen to collect his mother-in-law.
 - **Reasonable inference.** A large shop could save trips if the household could advance the money, carry everything and store it. With daily expenses, quarterly rent, late pay and monthly instalments, someone receiving a month’s rent relief might still need a loan immediately.
 - **Still unknown.** None of these households supplied a complete eight-day ledger. We lack dates for missing or restored pay, itemised medicine costs for 1–8 February, dates of reimbursement, how arrears were cleared and which account ultimately covered the next instalment. Interviewees and online writers cannot represent the entire city. People unable to use an app, ask relatives or join a group are especially hard to see.
 
+Next entry · [The trains are running. Who can get back to work?](2020-across-china-going-home-and-back-to-work.md)
+
 Previous entry · [We thought we would be home in a few days](2020-01-25-31-wuhan-seven-days.md) · [Home became infrastructure](2020-home-became-infrastructure.md) · [Preserving pandemic memories](memory-archive-guide.md)

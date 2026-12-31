@@ -17,11 +17,21 @@ The focus is not political controversy. It is the practical reorganization of sc
 - [Where do you eat reunion dinner if you only meant to change trains in Wuhan?](places/china/pandemic/2020-01-24-wuhan-unplanned-reunion-dinners.md)
 - [We thought we would be home in a few days · Wuhan, 25–31 January 2020](places/china/pandemic/2020-01-25-31-wuhan-seven-days.md)
 - [Back to earn a living, first in need of a room · Wuhan, 1–8 February 2020](places/china/pandemic/2020-02-01-08-wuhan-work-rent-and-lanterns.md)
+- [The trains are running. Who can get back to work? · Across China, 2020](places/china/pandemic/2020-across-china-going-home-and-back-to-work.md)
+- [Three Spring Festivals. Who made it home? · Across China, 2021–23](places/china/pandemic/2021-2023-across-china-three-new-years.md)
 - [2020: when the home became infrastructure](places/china/pandemic/2020-home-became-infrastructure.md)
 - [2020: graduation and job search without the normal spring](places/china/pandemic/2020-graduation-and-job-search.md)
 - [2019–2023: when ordinary distance changed](places/china/pandemic/mobility-and-distance-2019-2023.md)
 - [Relationships, family plans and postponed milestones](places/china/pandemic/relationships-and-life-plans.md)
 - [Preserving pandemic memory before it disappears](places/china/pandemic/memory-archive-guide.md)
+
+## Follow one question across the years
+
+| Question | Where to start | What happened later |
+| --- | --- | --- |
+| How far could a ticket take you? | [Cardboard bedding outside Wuchang station on New Year’s Eve](places/china/pandemic/2020-01-24-wuhan-unplanned-reunion-dinners.md) | [Li Zhiwei reached Ankang in April. Another family left Beijing for a reunion only in late September](places/china/pandemic/2020-across-china-going-home-and-back-to-work.md) |
+| Who could run an errand for someone else? | [Sorting grocery orders by building in Wuhan](places/china/pandemic/2020-across-china-going-home-and-back-to-work.md) | [Calling people unable to order in Shanghai and cooking for a neighbour living alone in Beijing](places/china/pandemic/2021-2023-across-china-three-new-years.md) |
+| When workers returned, did their wages follow? | [Coaches meeting workers from Jingzhou and orders drying up in Dongguan](places/china/pandemic/2020-across-china-going-home-and-back-to-work.md) | [Going home early from Guangzhou and weighing piece rates after the next Lantern Festival](places/china/pandemic/2021-2023-across-china-three-new-years.md) |
 
 ## Related life-horizon topics
 
@@ -36,6 +46,9 @@ The focus is not political controversy. It is the practical reorganization of sc
 
 - [`data/china-pandemic-graduate-cohorts-2020-2023.csv`](data/china-pandemic-graduate-cohorts-2020-2023.csv)
 - [`data/china-pandemic-railway-passenger-trips-2019-2023.csv`](data/china-pandemic-railway-passenger-trips-2019-2023.csv)
+- [`data/china-wuhan-holiday-stays-2020.csv`](data/china-wuhan-holiday-stays-2020.csv)
+- [`data/china-wuhan-work-and-bills-2020.csv`](data/china-wuhan-work-and-bills-2020.csv)
+- [`data/china-pandemic-journeys-2020-2023.csv`](data/china-pandemic-journeys-2020-2023.csv)
 
 ## Questions this archive should eventually answer
 

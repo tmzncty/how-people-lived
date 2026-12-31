@@ -213,6 +213,16 @@
       "description": "Announced ordinary higher-education graduating-cohort sizes during and after the pandemic shock."
     },
     {
+      "id": "china-pandemic-journeys-2020-2023",
+      "path": "china-pandemic-journeys-2020-2023.csv",
+      "classification": "research_scaffold",
+      "geographic_scope": ["China", "United Kingdom (student journeys)"],
+      "temporal_coverage": "January 2020 to October 2023",
+      "record_count": 44,
+      "source_columns": ["source_url"],
+      "description": "Chronology of work, family travel, schooling, shopping and care across localities. Repeated accounts and aggregate context are identified, with event periods separate from publication dates."
+    },
+    {
       "id": "china-pandemic-railway-passenger-trips-2019-2023",
       "path": "china-pandemic-railway-passenger-trips-2019-2023.csv",
       "classification": "measured",
