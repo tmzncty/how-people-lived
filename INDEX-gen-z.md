@@ -26,6 +26,7 @@ For comparison across cohorts, see [Generational Life-Course Index](INDEX-genera
 
 - [AI as cognitive infrastructure](topics/ai-as-cognitive-infrastructure.md)
 - [From search to collaboration: what changes when the first step is asking AI?](topics/from-search-to-ai-collaboration.md)
+- [Who can still read the follow-up? (in Chinese)](topics/who-can-read-the-follow-up-2026.zh-CN.md)
 - [From scheduled information to ambient information](topics/from-scheduled-to-ambient-information.md)
 - [Songs as everyday-life archives: from *Beijing East Road* to *Past Song*, 2010–2020](topics/songs-as-everyday-life-archives-china-2010-2020.md) — uses songs to recover media objects, youth time horizons, platform transitions and the moment a generation begins treating its own recent past as history
 - [*Graduation Notice* (2023): when graduation memory is sung by virtual singers](topics/graduation-notice-2023-campus-memory-virtual-singer-case.md) — a focused case on campus-memory scenes, virtual-singer production, platform semantics, deletion/re-upload and the limits of treating a song as a cohort survey
