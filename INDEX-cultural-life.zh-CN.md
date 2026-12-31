@@ -9,6 +9,7 @@
 | [跑四五里赶评书](topics/pingshu-before-lunch-radio-and-school-time.zh-CN.md) | 办公室窗下、邻家和自家收音机，2016 年的回忆 |
 | [哪一顿饭赶得上《家有儿女》？](topics/home-with-kids-viewing-2006-2018.zh-CN.md) | 三种播出时段、一次有争议的重播和后来重看，2006—2018 |
 | [《温州一家人》换了口音](topics/wenzhou-family-dialect-and-second-viewing-2012.zh-CN.md) | 2012 年，等开播的人和犹豫要不要重看的人 |
+| [11:33 的武汉消息](places/china/pandemic/2019-12-31-wuhan-news-and-return-tickets.zh-CN.md) | 同一小时的跨年预告、屏幕下方的油价和当天下午的返程票，2019 年 12 月 31 日 |
 | [村口电影散场之后](topics/village-cinema-chairs-and-projectionists-2021-2024.zh-CN.md) | 山西、浙江，2021—2024 年，银幕、椅子和夫妻俩的收工时间 |
 | [拎凳子看戏](topics/taking-a-stool-to-village-opera-henan-hubei-2025.zh-CN.md) | 河南与湖北，2025 年 11 月，跟唱、误工和出行 |
 | [佩皮斯散场找妻子](topics/pepys-at-the-playhouse-london-february-1668.zh-CN.md) | 伦敦，1668 年 2 月，雨天、座位和入场钱 |

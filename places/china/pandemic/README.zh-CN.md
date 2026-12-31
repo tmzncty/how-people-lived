@@ -19,6 +19,7 @@
 
 ## 核心文件
 
+- [2019 年 12 月 31 日，初五的返程票开售了](2019-12-31-wuhan-news-and-return-tickets.zh-CN.md)
 - [家庭成为基础设施](2020-home-became-infrastructure.zh-CN.md)
 - [毕业与求职搬到线上](2020-graduation-and-job-search.zh-CN.md)
 - [流动、距离与缩小的日常半径](mobility-and-distance-2019-2023.zh-CN.md)

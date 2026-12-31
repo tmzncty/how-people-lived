@@ -11,6 +11,7 @@
 ## 详细档案
 
 - [疫情日常生活档案总览](places/china/pandemic/README.zh-CN.md)
+- [2019 年 12 月 31 日，初五的返程票开售了](places/china/pandemic/2019-12-31-wuhan-news-and-return-tickets.zh-CN.md)
 - [2020：当家庭成为基础设施](places/china/pandemic/2020-home-became-infrastructure.zh-CN.md)
 - [2020：没有正常春天的毕业与求职](places/china/pandemic/2020-graduation-and-job-search.zh-CN.md)
 - [2019—2023：当寻常的距离改变](places/china/pandemic/mobility-and-distance-2019-2023.zh-CN.md)
