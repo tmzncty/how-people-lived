@@ -359,6 +359,12 @@ Amounts in [Wuhan during the first seven days of the lunar year and subsequent i
 
 `period` dates the event. `source_publication` dates the cited text, including an April 2020 manuscript released in 2026. The `status` field separates `reported` from `scenario`. In `relation`, `>` denotes “over”, `approx` an estimate and `=` the figure as given or calculated. Values are nominal yuan. See `unit` for the denominator (one jin is 500 g) and `scope_zh` for caveats in Chinese.
 
+## `china-wuhan-work-and-bills-2020.csv`
+
+[Wuhan through the Lantern Festival](../places/china/pandemic/2020-02-01-08-wuhan-work-rent-and-lanterns.md) has 35 records of money, hours and deadlines. The `phase` field distinguishes 14 events or reports during 1–8 February (`main`), two earlier benchmarks (`prior`), eight follow-ups (`later`) and eleven observations without precise dates (`undated`). See `time_context` for the distinction between event and reporting dates.
+
+`reported` denotes an account, `rate` a quote or rate, `estimate` an approximation, `over` a strict lower bound, `announced` a published arrangement and `calculated` our arithmetic. Single values repeat in `low` and `high`. Chinese notes in `scope_zh` preserve qualifications and the direction of rounding. Money is in nominal yuan. Rates, turnover, earnings and overlapping items such as loan components and totals cannot be summed across rows or used to estimate an average Wuhan budget.
+
 ## `china-pandemic-railway-passenger-trips-2019-2023.csv`
 
 Railway passenger trips:

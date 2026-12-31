@@ -283,6 +283,16 @@
       "description": "Reported prices, expenses and resources in Wuhan accounts, with four separate seven-night cost scenarios. Cases may overlap."
     },
     {
+      "id": "china-wuhan-work-and-bills-2020",
+      "path": "china-wuhan-work-and-bills-2020.csv",
+      "classification": "research_scaffold",
+      "geographic_scope": ["Wuhan, China", "Hubei, China (one bank's terms)"],
+      "temporal_coverage": "1–8 February 2020 with earlier comparisons and follow-ups through May 2020",
+      "record_count": 35,
+      "source_columns": ["source_url"],
+      "description": "Wuhan accounts of work, food, housing, debt and medicine. Dates, units, estimates and calculations are distinguished. Entries overlap."
+    },
+    {
       "id": "shady-grove-singings-2023",
       "path": "shady-grove-singings-2023.csv",
       "classification": "research_scaffold",

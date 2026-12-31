@@ -16,6 +16,7 @@
 - [两个人只订了一张票——武汉封城前的八小时](places/china/pandemic/2020-01-23-wuhan-eight-hours.zh-CN.md)
 - [只打算在武汉换趟车的人，在哪里吃年夜饭？](places/china/pandemic/2020-01-24-wuhan-unplanned-reunion-dinners.zh-CN.md)
 - [以为再住几天就能回家 · 武汉初一至初七](places/china/pandemic/2020-01-25-31-wuhan-seven-days.zh-CN.md)
+- [初八回来挣钱，先得找间房 · 武汉初八至元宵](places/china/pandemic/2020-02-01-08-wuhan-work-rent-and-lanterns.zh-CN.md)
 - [2020：当家庭成为基础设施](places/china/pandemic/2020-home-became-infrastructure.zh-CN.md)
 - [2020：没有正常春天的毕业与求职](places/china/pandemic/2020-graduation-and-job-search.zh-CN.md)
 - [2019—2023：当寻常的距离改变](places/china/pandemic/mobility-and-distance-2019-2023.zh-CN.md)

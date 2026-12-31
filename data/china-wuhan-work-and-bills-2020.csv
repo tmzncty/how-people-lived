@@ -1,0 +1,36 @@
+phase,time_context,account,item,evidence,low,high,unit,scope_zh,source_url
+main,2020-02-01,王天明,inn,rate,50,50,CNY/day,汉口站旅馆，每日房价，连续实付天数未知,https://m.thepaper.cn/newsDetail_forward_6238991
+later,2020-02-23,王天明,funds_exhausted,reported,4000,4000,CNY/trip,带来的钱到这天花完，无法只算作房费,https://m.thepaper.cn/newsDetail_forward_6238991
+later,late February interview,黄亮,rent_arrears,reported,5,5,days,采访时欠租天数，未给金额,https://m.thepaper.cn/newsDetail_forward_6238991
+main,2020-02-02,论坛亲友,steak_quote,rate,99,99,CNY/5 steaks,亲友报的五片价，不是团购菜款,https://club.autohome.com.cn/bbs/thread/efb36dfd2082cab2/86423595-1.html
+main,2020-02-03,论坛家庭,shipping,reported,22,22,CNY/shipment,四副护目镜，只有运费,https://club.autohome.com.cn/bbs/thread/efb36dfd2082cab2/86423595-1.html
+main,2020-02-04,论坛家庭,produce_bundle,rate,99,99,CNY/bundle,蔬菜一份，是否含在当天总额内不明,https://club.autohome.com.cn/bbs/thread/efb36dfd2082cab2/86423595-1.html
+main,2020-02-04,论坛家庭,shopping,reported,1400,1400,CNY/shop,一次采购，无购物小票,https://club.autohome.com.cn/bbs/thread/efb36dfd2082cab2/86423595-1.html
+main,2020-02-05,苏明,shopping,estimate,1000,1000,CNY/shop,近千元，自估够吃一周，原文未给人数,https://k.sina.cn/article_7138030437_1a975b36500100phew.html
+undated,reported 2020-02-08,汉口张女士,vegetables,reported,500,500,CNY/order,代买菜款，不含另付的服务费,https://m.eeo.com.cn/2020/0208/375911.shtml
+undated,reported 2020-02-08,汉口张女士,courier,reported,100,100,CNY/order,同一单另付费用，不是普遍费率,https://m.eeo.com.cn/2020/0208/375911.shtml
+main,2020-02-08 report,小周,bundle_sale,rate,58,58,CNY/bundle,送往青山，每份重量未详,https://m.eeo.com.cn/2020/0208/375911.shtml
+main,2020-02-08 report,小周,bundle_profit,estimate,10,10,CNY/bundle,自述每份约数，不与日收入加总,https://m.eeo.com.cn/2020/0208/375911.shtml
+main,2020-02-08 report,小周,earnings,estimate,700,800,CNY/person-day,自报扣进货和油钱后，天数和其他成本不明,https://m.eeo.com.cn/2020/0208/375911.shtml
+prior,2019 Lantern Festival season,五芳斋,tangyuan,rate,30,30,CNY/15 pieces,上年大智路口手工叠式汤圆价，2020年同期此店未开,https://sw.wuhan.gov.cn/xwdt/gzdt/202004/t20200423_1106512.shtml
+undated,holiday stock reported 2020-02-12,吕华涛,restaurant_food_stock,estimate,200000,200000,CNY/3 restaurants,原备十天，分给留宿员工，非发放现金,https://m.huxiu.com/article/339150.html
+prior,usual lunar days 5–15,李柏稼,usual_turnover,estimate,1400000,1400000,CNY/10 outlets,正常年景的同期流水，非2020年实收或亏损,https://m.huxiu.com/article/339150.html
+main,first week of February,百步亭生鲜站,sales,estimate,10000,20000,CNY/station-day,站点营业额，非个人收入,https://static.nfnews.com/content/202002/29/c3192143.html
+undated,before rate change,百步亭生鲜站,part_time_old,rate,25,25,CNY/hour,报道未给调薪日,https://static.nfnews.com/content/202002/29/c3192143.html
+undated,after rate change,百步亭生鲜站,part_time_new,rate,35,35,CNY/hour,只适用报道中该处兼职,https://static.nfnews.com/content/202002/29/c3192143.html
+undated,after rate change,百步亭生鲜站,shift_hours,reported,6,7,hours/day,同一报道所述每班时长，不知可做几天,https://static.nfnews.com/content/202002/29/c3192143.html
+undated,after rate change,百步亭生鲜站,shift_pay,calculated,210,245,CNY/shift,35元乘6至7小时，非到账记录,https://static.nfnews.com/content/202002/29/c3192143.html
+later,2020-02-26,张红兵,medicine_advance,estimate,1500,1500,CNY/errand,近一千五百元，九人购药的垫款，非单人药费,https://www.cug.edu.cn/info/10506/92842.htm
+main,2020-02-07 announced,自如武汉,rent_reduction,announced,50,50,percent of Feb rent,三月一日后在应用领取，非当日到账,https://tech.sina.com.cn/i/2020-02-07/doc-iimxxste9631221.shtml
+main,2020-02-07 announced,自如武汉,fee_reduction,announced,100,100,percent of Feb service fee,只限服务费,https://tech.sina.com.cn/i/2020-02-07/doc-iimxxste9631221.shtml
+later,reported 2020-02-27,武昌房东,rent_waiver,reported,1,1,month,一月预缴，续缴从四月推至五月，未提现金退回,https://www.shobserver.com/ydzx/html/216798.html
+later,reported 2020-02-27,武昌房东,property_fee,over,200,,CNY,原话两百多，未给分摊,https://www.shobserver.com/ydzx/html/216798.html
+undated,closure recalled in May,余洋,rent,estimate,8000,8000,CNY/month,口述店里没有收入仍要交租，月租近八千，不另计住宅租金,https://www.jiemian.com/article/4381379.html
+undated,monthly commitments reported in March,郭惠蓉,mortgage,estimate,8400,8400,CNY/month,房贷约数,https://m.jiemian.com/article/4084030.html
+undated,monthly commitments reported in March,郭惠蓉,renovation,reported,3100,3100,CNY/month,另办的装修贷,https://m.jiemian.com/article/4084030.html
+undated,monthly commitments reported in March,郭惠蓉,combined,calculated,11500,11500,CNY/month,两笔月供相加约数，不含租金，不与分项重复计,https://m.jiemian.com/article/4084030.html
+main,2020-02-01,中国银行湖北省分行,grace_period,announced,11,11,days,当时个人贷款宽限期，限报道所述机构及范围,https://m.jiemian.com/article/4084030.html
+main,2020-02-06 report,中国银行湖北省分行,principal_deferral,announced,3,6,months,暂失收入按情况延迟还本，利息仍付，非自动适用,https://finance.qingdaonews.com/content/2020-02/06/content_21227706.htm
+later,2020-02-18,中国银行湖北省分行,grace_period,announced,28,28,days,后续调整，宽限期不逐次相加,https://m.jiemian.com/article/4084030.html
+later,2020-02-26,中国银行湖北省分行,grace_period,announced,60,60,days,后续调整，郭女士的装修贷未获相同答复,https://m.jiemian.com/article/4084030.html
+later,reported 2020-03-05,袁先生,mixed_bills,reported,8000,8000,CNY/month,房贷和保险等合计，滞留武汉，未说明房子所在地,https://www.stheadline.com/zh-hans/realtime-china/2005869/%E5%85%A8%E5%AE%B6%E6%BB%9E%E7%95%99%E6%AD%A6%E6%B1%89%E4%BA%B2%E6%88%9A%E5%AE%B68%E4%BA%BA%E6%8C%A4%E4%B8%A4%E6%88%BF%E4%B8%80%E5%8E%85-%E6%97%A0%E6%B3%95%E5%A4%8D%E5%B7%A5%E6%9C%88%E8%BF%98%E5%85%AB%E5%8D%83%E6%9E%81%E7%84%A6%E8%99%91
