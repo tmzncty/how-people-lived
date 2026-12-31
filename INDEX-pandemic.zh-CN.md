@@ -17,11 +17,21 @@
 - [只打算在武汉换趟车的人，在哪里吃年夜饭？](places/china/pandemic/2020-01-24-wuhan-unplanned-reunion-dinners.zh-CN.md)
 - [以为再住几天就能回家 · 武汉初一至初七](places/china/pandemic/2020-01-25-31-wuhan-seven-days.zh-CN.md)
 - [初八回来挣钱，先得找间房 · 武汉初八至元宵](places/china/pandemic/2020-02-01-08-wuhan-work-rent-and-lanterns.zh-CN.md)
+- [车开了，谁能去上班，谁还得留在家？ · 2020 年跨地纪事](places/china/pandemic/2020-across-china-going-home-and-back-to-work.zh-CN.md)
+- [三次春节，谁回去了？ · 2021 至 2023 年跨地纪事](places/china/pandemic/2021-2023-across-china-three-new-years.zh-CN.md)
 - [2020：当家庭成为基础设施](places/china/pandemic/2020-home-became-infrastructure.zh-CN.md)
 - [2020：没有正常春天的毕业与求职](places/china/pandemic/2020-graduation-and-job-search.zh-CN.md)
 - [2019—2023：当寻常的距离改变](places/china/pandemic/mobility-and-distance-2019-2023.zh-CN.md)
 - [关系、家庭计划与被推迟的里程碑](places/china/pandemic/relationships-and-life-plans.zh-CN.md)
 - [在疫情记忆消失之前把它保存下来](places/china/pandemic/memory-archive-guide.zh-CN.md)
+
+## 顺着同一个问题往下读
+
+| 想追的事 | 从哪里读起 | 后来怎样了 |
+| --- | --- | --- |
+| 一张票能把人送到哪里 | [除夕，武昌站广场的纸箱](places/china/pandemic/2020-01-24-wuhan-unplanned-reunion-dinners.zh-CN.md) | [四月，李智伟回到安康。九月底，另一家人才从北京动身团聚](places/china/pandemic/2020-across-china-going-home-and-back-to-work.zh-CN.md) |
+| 谁替别人跑一趟 | [武汉，给买菜接龙分楼栋](places/china/pandemic/2020-across-china-going-home-and-back-to-work.zh-CN.md) | [上海，给不会下单的人打电话。北京，给独居邻居送饭](places/china/pandemic/2021-2023-across-china-three-new-years.zh-CN.md) |
+| 人回了城，工钱回来了吗 | [广州南站接荆州工人的车和东莞厂里断掉的订单](places/china/pandemic/2020-across-china-going-home-and-back-to-work.zh-CN.md) | [广州，提前回乡的缝纫工和次年元宵后挑活的工人](places/china/pandemic/2021-2023-across-china-three-new-years.zh-CN.md) |
 
 ## 相关的人生视野主题
 
@@ -36,6 +46,9 @@
 
 - [`data/china-pandemic-graduate-cohorts-2020-2023.csv`](data/china-pandemic-graduate-cohorts-2020-2023.csv)
 - [`data/china-pandemic-railway-passenger-trips-2019-2023.csv`](data/china-pandemic-railway-passenger-trips-2019-2023.csv)
+- [`data/china-wuhan-holiday-stays-2020.csv`](data/china-wuhan-holiday-stays-2020.csv)
+- [`data/china-wuhan-work-and-bills-2020.csv`](data/china-wuhan-work-and-bills-2020.csv)
+- [`data/china-pandemic-journeys-2020-2023.csv`](data/china-pandemic-journeys-2020-2023.csv)
 
 ## 这份档案最终应当回答的问题
 

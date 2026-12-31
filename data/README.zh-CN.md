@@ -365,6 +365,12 @@ CNNIC 的部分基准值，记录了从稀少的拨号上网到大众／移动�
 
 `reported` 为当事人或报道所述数，`rate` 为报价或费率，`estimate` 为约数，`over` 表示超过下限，`announced` 为公布的安排，`calculated` 为本书试算。单值在 `low`、`high` 两列相同，约数的方向和口径见 `scope_zh`。人民币按原年价格。单价、营业额、工资、两笔月供及其合计等有交叉，不能跨行加总或推算武汉平均家庭预算。
 
+## `china-pandemic-journeys-2020-2023.csv`
+
+按生活场景编排的 44 条记录，取自 36 个来源。同一篇采访可能有几户人家，同一人也可能跨年出现。事发时间保留原有精度，刊期取链接所示版本。地点、材料类型、观察和限制可分列检索。不能按行数统计人数、发生率或平均工资。
+
+[车开了，谁能去上班，谁还得留在家？](../places/china/pandemic/2020-across-china-going-home-and-back-to-work.zh-CN.md) · [三次春节，谁回去了？](../places/china/pandemic/2021-2023-across-china-three-new-years.zh-CN.md)
+
 ## `china-pandemic-railway-passenger-trips-2019-2023.csv`
 
 铁路旅客发送量：

@@ -365,6 +365,12 @@ Amounts in [Wuhan during the first seven days of the lunar year and subsequent i
 
 `reported` denotes an account, `rate` a quote or rate, `estimate` an approximation, `over` a strict lower bound, `announced` a published arrangement and `calculated` our arithmetic. Single values repeat in `low` and `high`. Chinese notes in `scope_zh` preserve qualifications and the direction of rounding. Money is in nominal yuan. Rates, turnover, earnings and overlapping items such as loan components and totals cannot be summed across rows or used to estimate an average Wuhan budget.
 
+## `china-pandemic-journeys-2020-2023.csv`
+
+A finding aid with 44 observations drawn from 36 sources. One interview may cover several households and one person may appear across years. Event periods retain the precision available. Publication dates refer to the linked editions. Chinese fields give location or route, topic, evidence type, observation and limits. Row counts cannot support estimates of population, prevalence or mean pay.
+
+[The trains are running. Who can get back to work?](../places/china/pandemic/2020-across-china-going-home-and-back-to-work.md) · [Three Spring Festivals. Who made it home?](../places/china/pandemic/2021-2023-across-china-three-new-years.md)
+
 ## `china-pandemic-railway-passenger-trips-2019-2023.csv`
 
 Railway passenger trips:

@@ -25,6 +25,8 @@ This archive deliberately avoids evaluating political responsibility or public-h
 - [Where do you eat reunion dinner if you only meant to change trains in Wuhan?](2020-01-24-wuhan-unplanned-reunion-dinners.md)
 - [We thought we would be home in a few days · Wuhan, 25–31 January 2020](2020-01-25-31-wuhan-seven-days.md)
 - [Back to earn a living, first in need of a room · Wuhan, 1–8 February 2020](2020-02-01-08-wuhan-work-rent-and-lanterns.md)
+- [The trains are running. Who can get back to work? · Across China, 2020](2020-across-china-going-home-and-back-to-work.md)
+- [Three Spring Festivals. Who made it home? · Across China, 2021–23](2021-2023-across-china-three-new-years.md)
 - [Home became infrastructure](2020-home-became-infrastructure.md)
 - [Graduation and job search moved online](2020-graduation-and-job-search.md)
 - [Mobility, distance and the shrinking ordinary radius](mobility-and-distance-2019-2023.md)
