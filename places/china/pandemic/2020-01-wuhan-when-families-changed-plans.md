@@ -80,4 +80,6 @@ That evening, Zhong Nanshan confirmed transmission between people on [CCTV’s N
 
 **Still unknown.** The interviews deliberately sought people who had decided against going home. We would need accounts from those who travelled as planned and comparable booking, cancellation and change totals by transaction date, scheduled departure, origin and destination to estimate proportions or identify a majority. We cannot rank residents of Wuhan and people living away from Hubei by how early they became concerned.
 
+Next · [Two people, one ticket — eight hours before Wuhan’s lockdown](2020-01-23-wuhan-eight-hours.md)
+
 Further reading · [Mobility and distance](mobility-and-distance-2019-2023.md) · [Preserving pandemic memories](memory-archive-guide.md)

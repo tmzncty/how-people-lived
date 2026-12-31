@@ -21,6 +21,7 @@ This archive deliberately avoids evaluating political responsibility or public-h
 
 - [31 December 2019, the day return tickets went on sale](2019-12-31-wuhan-news-and-return-tickets.md)
 - [Are we still going home? The twenty-three days before Wuhan closed its outbound routes](2020-01-wuhan-when-families-changed-plans.md)
+- [Two people, one ticket — eight hours before Wuhan’s lockdown](2020-01-23-wuhan-eight-hours.md)
 - [Home became infrastructure](2020-home-became-infrastructure.md)
 - [Graduation and job search moved online](2020-graduation-and-job-search.md)
 - [Mobility, distance and the shrinking ordinary radius](mobility-and-distance-2019-2023.md)
