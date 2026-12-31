@@ -17,6 +17,7 @@ The goal is **not** to build an encyclopedia of famous works. The goal is to rec
 | [Running home for radio storytelling](topics/pingshu-before-lunch-radio-and-school-time.md) | A school window, a neighbour’s set and a 2016 recollection |
 | [Home with Kids around mealtimes](topics/home-with-kids-viewing-2006-2018.md) | Three slots, a disputed rerun label and later viewing, 2006–18 |
 | [Wenzhou Family in a familiar voice](topics/wenzhou-family-dialect-and-second-viewing-2012.md) | Waiting for a serial and hesitating over a second run, 2012 |
+| [Wuhan at 11:33](places/china/pandemic/2019-12-31-wuhan-news-and-return-tickets.md) | A holiday broadcast listing, a fuel-price ticker and return tickets on sale that afternoon, 31 December 2019 |
 | [Packing up the village cinema](topics/village-cinema-chairs-and-projectionists-2021-2024.md) | Crews, chairs and the work after a screening, Shanxi and Zhejiang, 2021–24 |
 | [Bringing a stool to the opera](topics/taking-a-stool-to-village-opera-henan-hubei-2025.md) | Humming, work time and mobility, Henan and Hubei, November 2025 |
 | [Finding a companion after the play](topics/pepys-at-the-playhouse-london-february-1668.md) | Rain, seats and a disputed payment, London, February 1668 |
