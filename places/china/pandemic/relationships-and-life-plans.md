@@ -1,5 +1,7 @@
 # Relationships, family plans and postponed milestones during the pandemic
 
+Later accounts and records · [My son saw me off at my wedding. Who would look after him?](2020-2026-family-plans-weddings-births-and-farewells.md)
+
 The pandemic changed relationships partly by changing **whether future dates felt schedulable**.
 
 This note avoids broad claims such as "the pandemic made people not want marriage" or "everyone became family-oriented." Different households reacted differently.

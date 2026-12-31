@@ -371,6 +371,12 @@ CNNIC 的部分基准值，记录了从稀少的拨号上网到大众／移动�
 
 [车开了，谁能去上班，谁还得留在家？](../places/china/pandemic/2020-across-china-going-home-and-back-to-work.zh-CN.md) · [三次春节，谁回去了？](../places/china/pandemic/2021-2023-across-china-three-new-years.zh-CN.md)
 
+## `china-pandemic-life-after-2019-2025.csv`
+
+全国七个年度、四项指标，各列保留独立来源。结婚登记以万对计，含再婚，出生人口以万人计，餐饮收入以当年价亿元计，城市院线以亿人次计。保留各年所引发布值，2020 年出生数为普查初步汇总，2025 年登记数取年度公报。不能据此计算个体推迟生育率、餐馆存活率或家庭观影比例。
+
+[儿子送我出嫁，谁来替我带孩子？](../places/china/pandemic/2020-2026-family-plans-weddings-births-and-farewells.zh-CN.md) · [毕业照上已经有人抱着孩子](../places/china/pandemic/2020-2026-graduates-first-jobs-and-second-starts.zh-CN.md) · [街上又有人了，原来那家店呢？](../places/china/pandemic/2020-2026-what-reopened-and-what-was-lost.zh-CN.md)
+
 ## `china-pandemic-railway-passenger-trips-2019-2023.csv`
 
 铁路旅客发送量：

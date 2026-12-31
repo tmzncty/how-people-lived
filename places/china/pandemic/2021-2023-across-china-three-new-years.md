@@ -94,4 +94,6 @@ On the same street Wang Minggang from Chongqing shared a one-bedroom flat with f
 - **Reasonable inference.** Reunion depended on a seven-day holiday, two days in transit, leave arrangements and whether work could travel. An older resident’s access to a grocery order could depend on someone making calls, collecting cash and walking upstairs.
 - **Still missing.** Did the workers ever retrieve their bedding? How many days of casual work did they find in a year? When did neighbours get back the money advanced for others? Did relatives who missed successive reunions see one another again? Annual rail and tourism totals cannot answer these questions.
 
+Next entry · [My son saw me off at my wedding. Who would look after him?](2020-2026-family-plans-weddings-births-and-farewells.md)
+
 Previous entry · [The trains are running. Who can get back to work?](2020-across-china-going-home-and-back-to-work.md) · [Chronology](../../../data/china-pandemic-journeys-2020-2023.csv) · [Annual records of distance and travel](mobility-and-distance-2019-2023.md)

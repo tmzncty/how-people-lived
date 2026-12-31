@@ -19,6 +19,9 @@ The focus is not political controversy. It is the practical reorganization of sc
 - [Back to earn a living, first in need of a room · Wuhan, 1–8 February 2020](places/china/pandemic/2020-02-01-08-wuhan-work-rent-and-lanterns.md)
 - [The trains are running. Who can get back to work? · Across China, 2020](places/china/pandemic/2020-across-china-going-home-and-back-to-work.md)
 - [Three Spring Festivals. Who made it home? · Across China, 2021–23](places/china/pandemic/2021-2023-across-china-three-new-years.md)
+- [My son saw me off at my wedding. Who would look after him?](places/china/pandemic/2020-2026-family-plans-weddings-births-and-farewells.md)
+- [Taking graduation photos with children in arms](places/china/pandemic/2020-2026-graduates-first-jobs-and-second-starts.md)
+- [The street is busy again. What happened to the old shop?](places/china/pandemic/2020-2026-what-reopened-and-what-was-lost.md)
 - [2020: when the home became infrastructure](places/china/pandemic/2020-home-became-infrastructure.md)
 - [2020: graduation and job search without the normal spring](places/china/pandemic/2020-graduation-and-job-search.md)
 - [2019–2023: when ordinary distance changed](places/china/pandemic/mobility-and-distance-2019-2023.md)
@@ -49,6 +52,7 @@ The focus is not political controversy. It is the practical reorganization of sc
 - [`data/china-wuhan-holiday-stays-2020.csv`](data/china-wuhan-holiday-stays-2020.csv)
 - [`data/china-wuhan-work-and-bills-2020.csv`](data/china-wuhan-work-and-bills-2020.csv)
 - [`data/china-pandemic-journeys-2020-2023.csv`](data/china-pandemic-journeys-2020-2023.csv)
+- [`data/china-pandemic-life-after-2019-2025.csv`](data/china-pandemic-life-after-2019-2025.csv)
 
 ## Questions this archive should eventually answer
 

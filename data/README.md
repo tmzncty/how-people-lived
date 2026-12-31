@@ -371,6 +371,12 @@ A finding aid with 44 observations drawn from 36 sources. One interview may cove
 
 [The trains are running. Who can get back to work?](../places/china/pandemic/2020-across-china-going-home-and-back-to-work.md) · [Three Spring Festivals. Who made it home?](../places/china/pandemic/2021-2023-across-china-three-new-years.md)
 
+## `china-pandemic-life-after-2019-2025.csv`
+
+Seven national observations with separate sources for marriage registrations (10,000 couples, including remarriages), births (10,000 people), catering revenue (100 million current yuan) and urban cinema attendance (100 million admissions). Values as published, including the preliminary 2020 census birth count and annual 2025 marriage bulletin. The series do not measure individual postponement, business survival or the share of households going to cinemas.
+
+[My son saw me off at my wedding. Who would look after him?](../places/china/pandemic/2020-2026-family-plans-weddings-births-and-farewells.md) · [Taking graduation photos with children in arms](../places/china/pandemic/2020-2026-graduates-first-jobs-and-second-starts.md) · [The street is busy again. What happened to the old shop?](../places/china/pandemic/2020-2026-what-reopened-and-what-was-lost.md)
+
 ## `china-pandemic-railway-passenger-trips-2019-2023.csv`
 
 Railway passenger trips:
