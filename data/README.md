@@ -383,6 +383,12 @@ Case register. A and B refer to the two chapters below. One person or household 
 
 [When the savings ran out, which bill came first?](../places/china/pandemic/2020-2026-household-debt-after-the-savings-ran-out.md) · [How many days of work would pay off a closed shop?](../places/china/pandemic/2023-2026-after-closing-the-shop.md)
 
+## `china-family-debt-across-generations-2020-2026.csv`
+
+Extends the [earlier register](china-pandemic-household-debt-followups-2020-2026.csv), keeping all 25 A and B entries including gaps. C adds 11 education and early work histories, E adds 11 older-generation accounts. One household or speaker per row. Report dates include follow-ups and reprints, with event periods separate. Supplementary links are pipe-separated where available. Context distinguishes earlier and concurrent comparisons. Some relatives appear only once. The 47 rows cannot estimate prevalence.
+
+[His brother had school tomorrow. He had a year left to graduate](../places/china/pandemic/2020-2026-children-school-and-family-debts.md) · [Whose mortgage came out of the pension?](../places/china/pandemic/2020-2026-parents-pensions-and-returning-to-work.md)
+
 ## `china-small-business-cash-coverage-2022-2026.csv`
 
 Mean months of operations sustainable with current cash. Eight quarters each from the cash duration tables in the Peking University and partners surveys for 2024 Q3 and 2026 Q3. Published means including the aggregate are transcribed at one decimal place. Active operator samples do not track exits or measure household savings or time to repay debt.

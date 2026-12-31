@@ -84,4 +84,6 @@ On the day of the visit her hands were stiff with cold. Her eight-year-old son b
 - **Plausible inference.** Somewhere to move back to, relatives taking childcare shifts and creditors able to wait for project payments can all affect what is left to remit.
 - **Still unknown** are Wang's and Lin's later earnings, the two riders' outstanding principal, where families went when their stalls disappeared and when the family of four might take a week together to see the snow.
 
+Across generations · [His brother had school tomorrow. He had a year left to graduate](2020-2026-children-school-and-family-debts.md) · [Whose mortgage came out of the pension?](2020-2026-parents-pensions-and-returning-to-work.md)
+
 Previous · [When the savings ran out, which bill came first?](2020-2026-household-debt-after-the-savings-ran-out.md) · [Pandemic archive index](../../../INDEX-pandemic.md)

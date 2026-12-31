@@ -86,4 +86,6 @@ By the time reporters caught up with them, one parent could buy a piano for a ch
 - **Plausible inference.** A second wage for expenses or a spare room at the parents' house could make regular payments from the first wage possible. These accounts cannot establish how many had such help.
 - **Still unknown** are whether the Qians sold, when the Deng household began reducing business principal, who paid interest on credit extended to friends and how long it took to rebuild an emergency reserve.
 
+Across generations · [His brother had school tomorrow. He had a year left to graduate](2020-2026-children-school-and-family-debts.md) · [Whose mortgage came out of the pension?](2020-2026-parents-pensions-and-returning-to-work.md)
+
 Previous · [The street is busy again. What happened to the old shop?](2020-2026-what-reopened-and-what-was-lost.md) · Next · [How many days of work would pay off a closed shop?](2023-2026-after-closing-the-shop.md) · [Pandemic archive index](../../../INDEX-pandemic.md)
