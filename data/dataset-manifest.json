@@ -223,6 +223,16 @@
       "description": "Chronology of work, family travel, schooling, shopping and care across localities. Repeated accounts and aggregate context are identified, with event periods separate from publication dates."
     },
     {
+      "id": "china-pandemic-life-after-2019-2025",
+      "path": "china-pandemic-life-after-2019-2025.csv",
+      "classification": "measured",
+      "geographic_scope": ["China"],
+      "temporal_coverage": "2019-2025",
+      "record_count": 7,
+      "source_columns": ["marriages_source", "births_source", "catering_source", "cinema_source"],
+      "description": "Annual marriage registrations, births, nominal catering revenue and urban cinema admissions. Each measure has its own source and unit."
+    },
+    {
       "id": "china-pandemic-railway-passenger-trips-2019-2023",
       "path": "china-pandemic-railway-passenger-trips-2019-2023.csv",
       "classification": "measured",

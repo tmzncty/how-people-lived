@@ -1,5 +1,7 @@
 # 2020: graduation and job search without the normal spring
 
+Later accounts and records · [Taking graduation photos with children in arms](2020-2026-graduates-first-jobs-and-second-starts.md)
+
 For university students graduating in 2020, the pandemic did not merely create a difficult labor market. It disrupted the **ritual and infrastructure of transition from student to worker**.
 
 ## The cohort
