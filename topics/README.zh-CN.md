@@ -88,6 +88,7 @@
 - [轮班工作、轮转日历与社会时间的失同步](shift-work-rotating-calendars-and-social-desynchronization-china-1952-2026.zh-CN.md) — 班表拓扑、夜间工作、轮休日、与资质绑定的班表，以及空闲时间与共享社会时间之间的错位
 - [有偿家政服务与跨家庭的时间转移](paid-domestic-service-care-time-substitution-and-cross-household-time-transfer-china-1985-2025.zh-CN.md) — 一个家庭如何购买另一个劳动者的时间、信任／资质栈、照护市场的可执行性，以及两个家庭的时钟
 - [修理时间、维护欠账与家庭在线](repair-time-maintenance-debt-remote-diagnosis-and-household-uptime-china-1987-2025.zh-CN.md) — 故障、维修记录、服务连续性、支持／下载路径、远程诊断，以及「修还是换」的阈值
+- [还在保修期，处理器寄给谁？](who-takes-the-tray-cpu-intel-warranty-and-repair-2024-2026.zh-CN.md) — 散片、盒装与两位买家的换货经历，2024—2026
 
 相关索引：
 
