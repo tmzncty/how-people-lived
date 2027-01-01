@@ -88,6 +88,7 @@ They are not intended to give one universal history. Their job is to provide reu
 - [Shift work, rotating calendars and social-time desynchronization](shift-work-rotating-calendars-and-social-desynchronization-china-1952-2026.md) — schedule topology, night work, rotating rest days, credential-bound schedules and the mismatch between free hours and shared social time
 - [Paid domestic service and cross-household time transfer](paid-domestic-service-care-time-substitution-and-cross-household-time-transfer-china-1985-2025.md) — how one household purchases another worker's time, trust/credential stacks, care-market executability and the two-household clock
 - [Repair time, maintenance debt and household uptime](repair-time-maintenance-debt-remote-diagnosis-and-household-uptime-china-1987-2025.md) — breakdowns, repair records, service continuity, support/download routes, remote diagnosis and repair-versus-replace thresholds
+- [Who takes a tray CPU under warranty?](who-takes-the-tray-cpu-intel-warranty-and-repair-2024-2026.zh-CN.md) (Chinese) — retail channels, repair requests and two buyers’ accounts, 2024–2026
 
 Related indexes:
 
