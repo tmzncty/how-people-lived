@@ -63,6 +63,16 @@
       "description": "Curated, sourced use-event sample linking exam stage, school ritual, song, actor and function; this is not a popularity or prevalence dataset."
     },
     {
+      "id": "china-first-job-help-1995-2025",
+      "path": "china-first-job-help-1995-2025.csv",
+      "classification": "research_scaffold",
+      "geographic_scope": ["China"],
+      "temporal_coverage": "Entry experiences from 1995 onward, reported in 2021-2025",
+      "record_count": 10,
+      "source_columns": ["source_url"],
+      "description": "Workplace learning, shared meals and help with tasks. Selected accounts and a secondhand anecdote, with event timing distinguished from publication."
+    },
+    {
       "id": "china-first-marriage-age-selected-1990-2021",
       "path": "china-first-marriage-age-selected-1990-2021.csv",
       "classification": "measured",

@@ -25,6 +25,7 @@ For comparison across cohorts, see [Generational Life-Course Index](INDEX-genera
 - [Gaokao Love 100 Days: decadal afterlife and youth agency in China, 2014–2026 (Chinese)](topics/gaokao-love-decadal-afterlife-and-youth-agency-china-2014-2026.md) — anti-success rhetoric, actionable futures, versioned endings, and multiple historical clocks.
 
 - [AI as cognitive infrastructure](topics/ai-as-cognitive-infrastructure.md)
+- [Why bring lunch after colleagues paid on day one?](topics/first-lunch-and-first-question-china-1995-2026.zh-CN.md) — China, 1995–2026. How new hires met colleagues, read office messages and got help with a first assignment. In Chinese.
 - [From search to collaboration: what changes when the first step is asking AI?](topics/from-search-to-ai-collaboration.md)
 - [Who can still read the follow-up? (in Chinese)](topics/who-can-read-the-follow-up-2026.zh-CN.md)
 - [From scheduled information to ambient information](topics/from-scheduled-to-ambient-information.md)

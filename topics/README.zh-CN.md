@@ -52,6 +52,7 @@
 ### 认知基础设施与 AI 关系
 
 - [AI 作为认知基础设施](ai-as-cognitive-infrastructure.zh-CN.md) — 生成式 AI 如何成为解释、起草、核实与日常工作的默认一层
+- [第一天有人请吃饭，第二天为什么自己带饭？](first-lunch-and-first-question-china-1995-2026.zh-CN.md) — 中国，1995—2026 年。新人怎样认识同事、读懂工作消息、请人看第一份作业。
 - [从搜索到协作](from-search-to-ai-collaboration.zh-CN.md) — 当 AI 加入工作，提问、综合与评估如何改变
 - [后人还能看见我们是怎么想的吗？](who-can-read-the-follow-up-2026.zh-CN.md) — 一张知乎封面、一次私人 AI 会话和九年前没问完的反向传播
 - [「远古时期」的人怎样写报告？——生成式 AI 转折期的反向考古，2026](pre-generative-ai-report-writing-as-future-archaeology-2026.zh-CN.md) — 从同期戏仿重建报告制作的劳动链，并区分工具能力、使用事实与历史推论
