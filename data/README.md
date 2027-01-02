@@ -426,6 +426,10 @@ Adoption is not proof of skill, dependence or cognitive change by itself.
 
 # China — cohort research scaffolds
 
+## [`china-first-job-help-1995-2025.csv`](china-first-job-help-1995-2025.csv)
+
+**Research scaffold** with ten published accounts, including one secondhand story about an abbreviation. Event and publication times are separate. Blanks denote missing details. These accounts cannot establish prevalence. [Why bring lunch after colleagues paid on day one?](../topics/first-lunch-and-first-question-china-1995-2026.zh-CN.md)
+
 ## `china-cohort-age-anchors-1955-2005.csv`
 
 Arithmetic age anchors for c.1955 / 1965 / 1975 / 1985 / 1995 / 2005.

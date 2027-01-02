@@ -52,6 +52,7 @@ They are not intended to give one universal history. Their job is to provide reu
 ### Cognitive infrastructure and AI relations
 
 - [AI as cognitive infrastructure](ai-as-cognitive-infrastructure.md) — how generative AI becomes a default layer of explanation, drafting, verification and everyday work
+- [Why bring lunch after colleagues paid on day one?](first-lunch-and-first-question-china-1995-2026.zh-CN.md) — China, 1995–2026. How new hires met colleagues, read office messages and got help with a first assignment. In Chinese.
 - [From search to collaboration](from-search-to-ai-collaboration.md) — how asking, synthesizing and evaluating shift when AI joins the work
 - [Who can still read the follow-up? (in Chinese)](who-can-read-the-follow-up-2026.zh-CN.md) — a Zhihu video cover, a private AI chat and a question still open after a word of thanks
 - [How did people write reports in 'ancient times'? Future archaeology of the generative-AI transition, 2026](pre-generative-ai-report-writing-as-future-archaeology-2026.md) — a Chinese-language case note separating satire, tool capabilities and the redistribution of report-writing labor
